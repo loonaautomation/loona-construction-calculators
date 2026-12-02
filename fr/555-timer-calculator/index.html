@@ -19,7 +19,7 @@
 <meta name="twitter:title" content="Calculateur de temporisateur 555 — Fréquence astable et rapport cyclique, largeur d'impulsion monostable | Loona Construction Calculators">
 <meta name="twitter:description" content="Calculateur de temporisateur 555 gratuit : le mode astable donne la fréquence, le rapport cyclique et les temps HAUT/BAS à partir de R1, R2 et C ; le mode monostable donne la largeur d'impulsion à partir de R et C — formules standard 1.44 et 1.1.">
 <meta name="twitter:image" content="https://construction.loonaautomation.com/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Calculateur de temporisateur 555 Loona","url":"https://construction.loonaautomation.com/fr/555-timer-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Calculateur de temporisateur 555 Loona","url":"https://construction.loonaautomation.com/fr/555-timer-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Pourquoi le circuit astable standard ne peut-il pas descendre sous 50% de rapport cyclique ?","acceptedAnswer":{"@type":"Answer","text":"Le condensateur de temporisation se charge à travers R1 + R2 mais se décharge à travers R2 uniquement, donc le temps HAUT est toujours le plus long des deux. Les solutions classiques : une diode en parallèle sur R2 pour que la charge la contourne, prélever la sortie à un autre point, ou faire suivre le 555 d'un inverseur si vous avez simplement besoin de la polarité opposée."}},{"@type":"Question","name":"Quelles plages de résistance et de condensateur fonctionnent bien ?","acceptedAnswer":{"@type":"Answer","text":"Gardez R1 et R2 à peu près entre 1 kΩ et 1 MΩ, et le condensateur entre environ 100 pF (0.0001 µF) et quelques centaines de µF. Les électrolytiques très grands fuient assez pour ruiner les longues temporisations ; les très petits condensateurs sont noyés par la capacité parasite de la carte."}},{"@type":"Question","name":"La tension d'alimentation change-t-elle la fréquence ?","acceptedAnswer":{"@type":"Answer","text":"Presque pas — le 555 compare la tension du condensateur à ⅓ et ⅔ de l'alimentation qu'on lui donne, donc les fractions s'annulent. La température et les tolérances des composants (les électrolytiques sont souvent à ±20%) comptent bien davantage en pratique."}},{"@type":"Question","name":"Quelle est la précision de ces formules ?","acceptedAnswer":{"@type":"Answer","text":"Ce sont les formules de la fiche technique (avec 1.44 / 0.693 / 1.1) et elles sont aussi précises que vos composants : une résistance à 1% avec un condensateur film à 10% donne un résultat à quelques pour cent près ; un électrolytique à ±20% donne un résultat à ±20%. Pour une temporisation de précision, mesurez et ajustez, ou utilisez un temporisateur à quartz."}},{"@type":"Question","name":"Quelle est la différence entre le 555 bipolaire et les versions CMOS ?","acceptedAnswer":{"@type":"Answer","text":"Les versions CMOS (TLC555, LMC555, ICM7555) fonctionnent à plus faible puissance et plus haute fréquence et ont un comportement de sortie plus doux, mais les formules de temporisation sont identiques. Le NE555 bipolaire peut fournir/absorber environ 200 mA en sortie ; les types CMOS en donnent moins — vérifiez la fiche technique du vôtre."}},{"@type":"Question","name":"Un 555 peut-il commander directement un relais ou un moteur ?","acceptedAnswer":{"@type":"Answer","text":"La sortie d'un 555 bipolaire supporte jusqu'à environ 200 mA, assez pour la bobine d'un petit relais (avec une diode de roue libre en parallèle). Les moteurs et les charges plus grandes demandent un étage à transistor ou MOSFET — le 555 donne la temporisation, le transistor donne la puissance."}}]}</script>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -29,7 +29,7 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/"
     },
     {
       "@type": "ListItem",
@@ -130,7 +130,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <div class="brand">Loona <span>Calculateurs de construction</span></div>
 <nav>
 <a href="../">Accueil</a>
-<a href="https://loonaautomation.github.io/">Loona Automation</a>
+<a href="https://loonaautomation.com/">Loona Automation</a>
 <a href="../about.html">À propos</a>
 <a href="../contact.html">Contact</a>
 </nav>
@@ -178,17 +178,17 @@ t<sub>HAUT</sub> = 0.693 × (R1 + R2) × C &nbsp;·&nbsp; t<sub>BAS</sub> = 0.69
 <li><a href="../roof-pitch-calculator/">Calculateur de pente de toit</a></li>
 <li><a href="../stairs-calculator/">Calculateur d'escaliers</a></li></ul></div>
 <div><h4>Plus d'outils Loona</h4><ul>
-<li><a href="https://loonaautomation.github.io/loona-calculators/">Loona Calculators</a></li>
-<li><a href="https://loonaautomation.github.io/loona-qr-codes/">Loona QR Codes</a></li>
-<li><a href="https://loonaautomation.github.io/loona-image-compressor/">Loona Image Compressor</a></li>
-<li><a href="https://loonaautomation.github.io/">Tous les outils Loona</a></li></ul></div>
+<li><a href="https://calculators.loonaautomation.com/fr/">Loona Calculators</a></li>
+<li><a href="https://qr.loonaautomation.com/">Loona QR Codes</a></li>
+<li><a href="https://image.loonaautomation.com/">Loona Image Compressor</a></li><li><a href="https://design.loonaautomation.com/fr/">Loona Design Studio</a></li>
+<li><a href="https://loonaautomation.com/fr/">Tous les outils Loona</a></li></ul></div>
 <div><h4>Loona Construction Calculators</h4><ul>
 <li><a href="../about.html">À propos</a></li>
 <li><a href="../contact.html">Contact</a></li>
 <li><a href="../privacy-policy.html">Politique de confidentialité</a></li>
 <li><a href="../terms.html">Conditions d'utilisation</a></li></ul></div>
 </div>
-<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; un projet de <a href="https://loonaautomation.github.io/">Loona Automation</a> . Calculateurs de construction gratuits en unités métriques et impériales, sans inscription.
+<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; un projet de <a href="https://loonaautomation.com/">Loona Automation</a> . Calculateurs de construction gratuits en unités métriques et impériales, sans inscription.
 Contact : <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
 </div></footer>
 <script>

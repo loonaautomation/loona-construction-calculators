@@ -19,7 +19,7 @@
 <meta name="twitter:title" content="Calculateur de réactance — Réactance capacitive et inductive + fréquence de résonance | Loona Construction Calculators">
 <meta name="twitter:description" content="Calculateur gratuit de réactance : la fréquence avec la capacité (µF) donne la réactance capacitive Xc, avec l'inductance (mH) donne la réactance inductive Xl — saisissez les deux pour la réactance nette et la fréquence de résonance LC.">
 <meta name="twitter:image" content="https://construction.loonaautomation.com/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Calculateur de réactance Loona","url":"https://construction.loonaautomation.com/fr/reactance-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Calculateur de réactance Loona","url":"https://construction.loonaautomation.com/fr/reactance-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Quelle est la différence entre réactance et résistance ?","acceptedAnswer":{"@type":"Answer","text":"Les deux se mesurent en ohms et les deux s'opposent au courant, mais la résistance convertit l'énergie électrique en chaleur, tandis que la réactance idéale stocke l'énergie (dans un champ électrique ou magnétique) et la restitue à chaque cycle. Dans un vrai circuit CA, les deux se combinent en impédance, Z = √(R² + X²)."}},{"@type":"Question","name":"Pourquoi un condensateur bloque-t-il le CC mais laisse-t-il passer le CA ?","acceptedAnswer":{"@type":"Answer","text":"En CC (f = 0), la formule donne Xc = infini — une fois chargé, aucun courant ne circule. Quand la fréquence augmente, le condensateur se charge et se décharge toujours plus vite, donc son opposition effective tombe vers zéro. C'est pourquoi les condensateurs couplent l'audio entre étages d'amplificateur tout en bloquant leurs différentes tensions CC."}},{"@type":"Question","name":"Que se passe-t-il à la fréquence de résonance ?","acceptedAnswer":{"@type":"Answer","text":"Dans un circuit LC série, les réactances s'annulent et seule la résistance limite le courant — le courant atteint un pic marqué. Dans un circuit LC parallèle, l'inverse se produit et l'impédance atteint un pic. Tuners, filtres, chauffages à induction et détecteurs de métaux exploitent tous l'un des deux comportements."}},{"@type":"Question","name":"Comment gérer les valeurs en nF, pF ou µH ?","acceptedAnswer":{"@type":"Answer","text":"Convertissez d'abord : 1 µF = 1,000 nF = 1,000,000 pF, donc 10 nF = 0.01 µF. Pour l'inductance, 1 mH = 1,000 µH, donc 100 µH = 0.1 mH. Saisissez le chiffre converti dans les champs µF / mH."}},{"@type":"Question","name":"La réactance explique-t-elle le facteur de puissance des moteurs ?","acceptedAnswer":{"@type":"Answer","text":"En grande partie, oui : les enroulements d'un moteur sont des inductances, donc son courant est en retard sur la tension — ce retard est l'histoire du facteur de puissance racontée par le calculateur de facteur de puissance. Les condensateurs sont délibérément ajoutés pour annuler la réactance inductive à la fréquence d'alimentation."}},{"@type":"Question","name":"Les condensateurs et inductances réels sont-ils idéaux ?","acceptedAnswer":{"@type":"Answer","text":"Non — les composants réels ajoutent une résistance série équivalente (ESR), et les inductances ont une résistance d'enroulement et des pertes de noyau. Pour les calculs rapides et la plupart des travaux de conception en première passe, les formules idéales ici sont le point de départ standard."}}]}</script>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -29,7 +29,7 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/"
     },
     {
       "@type": "ListItem",
@@ -130,7 +130,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <div class="brand">Loona <span>Calculateurs de construction</span></div>
 <nav>
 <a href="../">Accueil</a>
-<a href="https://loonaautomation.github.io/">Loona Automation</a>
+<a href="https://loonaautomation.com/">Loona Automation</a>
 <a href="../about.html">À propos</a>
 <a href="../contact.html">Contact</a>
 </nav>
@@ -178,17 +178,17 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <li><a href="../roof-pitch-calculator/">Calculateur de pente de toit</a></li>
 <li><a href="../stairs-calculator/">Calculateur d'escaliers</a></li></ul></div>
 <div><h4>Plus d'outils Loona</h4><ul>
-<li><a href="https://loonaautomation.github.io/loona-calculators/">Loona Calculators</a></li>
-<li><a href="https://loonaautomation.github.io/loona-qr-codes/">Loona QR Codes</a></li>
-<li><a href="https://loonaautomation.github.io/loona-image-compressor/">Loona Image Compressor</a></li>
-<li><a href="https://loonaautomation.github.io/">Tous les outils Loona</a></li></ul></div>
+<li><a href="https://calculators.loonaautomation.com/fr/">Loona Calculators</a></li>
+<li><a href="https://qr.loonaautomation.com/">Loona QR Codes</a></li>
+<li><a href="https://image.loonaautomation.com/">Loona Image Compressor</a></li><li><a href="https://design.loonaautomation.com/fr/">Loona Design Studio</a></li>
+<li><a href="https://loonaautomation.com/fr/">Tous les outils Loona</a></li></ul></div>
 <div><h4>Loona Construction Calculators</h4><ul>
 <li><a href="../about.html">À propos</a></li>
 <li><a href="../contact.html">Contact</a></li>
 <li><a href="../privacy-policy.html">Politique de confidentialité</a></li>
 <li><a href="../terms.html">Conditions d'utilisation</a></li></ul></div>
 </div>
-<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; un projet de <a href="https://loonaautomation.github.io/">Loona Automation</a> . Calculateurs de construction gratuits en unités métriques et impériales, sans inscription.
+<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; un projet de <a href="https://loonaautomation.com/">Loona Automation</a> . Calculateurs de construction gratuits en unités métriques et impériales, sans inscription.
 Contact : <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
 </div></footer>
 <script>

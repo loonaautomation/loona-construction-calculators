@@ -19,7 +19,7 @@
 <meta name="twitter:title" content="Calculateur de puissance triphasée — kW, kVA et kvar depuis volts, ampères et facteur de puissance | Loona Construction Calculators">
 <meta name="twitter:description" content="Calculateur gratuit de puissance triphasée : la tension entre phases, le courant de ligne et le facteur de puissance donnent la puissance réelle en kW, la puissance apparente en kVA et la puissance réactive en kvar pour les charges équilibrées.">
 <meta name="twitter:image" content="https://construction.loonaautomation.com/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Calculateur de puissance triphasée Loona","url":"https://construction.loonaautomation.com/fr/three-phase-power-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Calculateur de puissance triphasée Loona","url":"https://construction.loonaautomation.com/fr/three-phase-power-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Pourquoi √3 et pas simplement 3 ?","acceptedAnswer":{"@type":"Answer","text":"Parce que la tension entre phases est elle-même √3 fois la tension ligne-neutre (400 V = √3 × 230 V). Utiliser √3 × V(ligne-ligne) × I compte les trois phases exactement une fois. Si vous utilisez par erreur 3 × 400 × I, vous surestimez la puissance de 73%."}},{"@type":"Question","name":"Et si ma charge est déséquilibrée ?","acceptedAnswer":{"@type":"Answer","text":"Alors un seul calcul en √3 ne s'applique plus — calculez chaque phase séparément comme une charge monophasée (V ligne-neutre × le courant de cette phase × son FP) et additionnez les trois. Le déséquilibre charge aussi le neutre, que les mathématiques de charge équilibrée supposent au repos."}},{"@type":"Question","name":"Quel facteur de puissance ont les moteurs triphasés ?","acceptedAnswer":{"@type":"Answer","text":"Un moteur à induction chargé fonctionne typiquement à 0.8–0.9 ; peu chargé, il peut tomber à 0.6 ou moins. La plaque signalétique ou un analyseur de qualité d'énergie donne le chiffre réel — le courant change beaucoup avec le FP, les kW beaucoup moins."}},{"@type":"Question","name":"Comment revenir en arrière — kW vers ampères ?","acceptedAnswer":{"@type":"Answer","text":"Réarrangez : I = kW × 1,000 ÷ (√3 × V × FP). Le calculateur watts vers ampères a une option triphasée qui fait exactement cela, et le calculateur de courant moteur ajoute le rendement du moteur en plus."}},{"@type":"Question","name":"Qu'est-ce que le kvar en termes simples ?","acceptedAnswer":{"@type":"Answer","text":"La puissance magnétisante que moteurs et transformateurs empruntent et restituent à chaque cycle. Elle ne fait aucun travail mais elle occupe une capacité de transport de courant — c'est pourquoi la corriger avec des condensateurs (voir le calculateur de facteur de puissance) libère de la capacité d'alimentation."}},{"@type":"Question","name":"400 V est-il la tension de phase ou de ligne ?","acceptedAnswer":{"@type":"Answer","text":"400 V est entre phases ; chaque phase est à 230 V par rapport au neutre sur ce système. Ce calculateur veut le chiffre entre phases avec le courant de ligne — le couple qu'une pince ampèremétrique et le nom du système vous donnent."}}]}</script>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -29,7 +29,7 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/"
     },
     {
       "@type": "ListItem",
@@ -130,7 +130,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <div class="brand">Loona <span>Calculateurs de construction</span></div>
 <nav>
 <a href="../">Accueil</a>
-<a href="https://loonaautomation.github.io/">Loona Automation</a>
+<a href="https://loonaautomation.com/">Loona Automation</a>
 <a href="../about.html">À propos</a>
 <a href="../contact.html">Contact</a>
 </nav>
@@ -178,17 +178,17 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <li><a href="../roof-pitch-calculator/">Calculateur de pente de toit</a></li>
 <li><a href="../stairs-calculator/">Calculateur d'escaliers</a></li></ul></div>
 <div><h4>Plus d'outils Loona</h4><ul>
-<li><a href="https://loonaautomation.github.io/loona-calculators/">Loona Calculators</a></li>
-<li><a href="https://loonaautomation.github.io/loona-qr-codes/">Loona QR Codes</a></li>
-<li><a href="https://loonaautomation.github.io/loona-image-compressor/">Loona Image Compressor</a></li>
-<li><a href="https://loonaautomation.github.io/">Tous les outils Loona</a></li></ul></div>
+<li><a href="https://calculators.loonaautomation.com/fr/">Loona Calculators</a></li>
+<li><a href="https://qr.loonaautomation.com/">Loona QR Codes</a></li>
+<li><a href="https://image.loonaautomation.com/">Loona Image Compressor</a></li><li><a href="https://design.loonaautomation.com/fr/">Loona Design Studio</a></li>
+<li><a href="https://loonaautomation.com/fr/">Tous les outils Loona</a></li></ul></div>
 <div><h4>Loona Construction Calculators</h4><ul>
 <li><a href="../about.html">À propos</a></li>
 <li><a href="../contact.html">Contact</a></li>
 <li><a href="../privacy-policy.html">Politique de confidentialité</a></li>
 <li><a href="../terms.html">Conditions d'utilisation</a></li></ul></div>
 </div>
-<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; un projet de <a href="https://loonaautomation.github.io/">Loona Automation</a> . Calculateurs de construction gratuits en unités métriques et impériales, sans inscription.
+<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; un projet de <a href="https://loonaautomation.com/">Loona Automation</a> . Calculateurs de construction gratuits en unités métriques et impériales, sans inscription.
 Contact : <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
 </div></footer>
 <script>
