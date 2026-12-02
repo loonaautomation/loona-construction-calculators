@@ -19,7 +19,7 @@
 <meta name="twitter:title" content="Drehstrom-Rechner — kW, kVA & kvar aus Volt, Ampere & Leistungsfaktor | Loona Construction Calculators">
 <meta name="twitter:description" content="Kostenloser Drehstrom-Rechner: Leiter-Leiter-Spannung, Leiterstrom und Leistungsfaktor geben Wirkleistung in kW, Scheinleistung in kVA und Blindleistung in kvar für symmetrische Lasten.">
 <meta name="twitter:image" content="https://construction.loonaautomation.com/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona Drehstrom-Rechner","url":"https://construction.loonaautomation.com/de/three-phase-power-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona Drehstrom-Rechner","url":"https://construction.loonaautomation.com/de/three-phase-power-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Warum √3 und nicht einfach 3?","acceptedAnswer":{"@type":"Answer","text":"Weil die Leiter-Leiter-Spannung selbst √3-mal die Leiter-Neutral-Spannung ist (400 V = √3 × 230 V). Mit √3 × V(Leiter-Leiter) × I zählen Sie alle drei Phasen exakt einmal. Wenn Sie fälschlicherweise 3 × 400 × I nutzen, übertreiben Sie die Leistung um 73%."}},{"@type":"Question","name":"Was, wenn meine Last unsymmetrisch ist?","acceptedAnswer":{"@type":"Answer","text":"Dann gilt eine einzelne √3-Berechnung nicht mehr — rechnen Sie jede Phase separat als einphasige Last (V Leiter-Neutral × den Strom dieser Phase × ihren PF) und addieren Sie die drei. Unsymmetrie belastet auch den Neutralleiter, den die Mathematik für symmetrische Lasten als untätig annimmt."}},{"@type":"Question","name":"Welchen Leistungsfaktor haben Drehstrommotoren?","acceptedAnswer":{"@type":"Answer","text":"Ein belasteter Induktionsmotor läuft typischerweise bei 0.8–0.9; leicht belastet kann er auf 0.6 oder darunter fallen. Das Typenschild oder ein Netzqualitätsmessgerät gibt die echte Zahl — der Strom ändert sich stark mit dem PF, die kW viel weniger."}},{"@type":"Question","name":"Wie gehe ich rückwärts — kW zu Ampere?","acceptedAnswer":{"@type":"Answer","text":"Umstellen: I = kW × 1,000 ÷ (√3 × V × PF). Der Watt-zu-Ampere-Rechner hat eine Drehstrom-Option, die genau dies tut, und der Motorstrom-Rechner fügt oben drauf den Motorwirkungsgrad hinzu."}},{"@type":"Question","name":"Was ist kvar in einfachen Worten?","acceptedAnswer":{"@type":"Answer","text":"Die magnetisierende Leistung, die Motoren und Transformatoren jeden Zyklus ausleihen und zurückgeben. Sie leistet keine Arbeit, aber sie belegt stromführende Kapazität — darum gibt ihre Korrektur mit Kondensatoren (siehe den Leistungsfaktor-Rechner) Versorgungskapazität frei."}},{"@type":"Question","name":"Ist 400 V die Phasen- oder die Leiterspannung?","acceptedAnswer":{"@type":"Answer","text":"400 V ist Leiter-Leiter; jede Phase sitzt bei 230 V gegen Neutral in diesem System. Dieser Rechner will die Leiter-Leiter-Zahl mit dem Leiterstrom — das Paar, das eine Stromzange und der Systemname Ihnen geben."}}]}</script>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -29,7 +29,7 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/"
     },
     {
       "@type": "ListItem",
@@ -130,7 +130,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <div class="brand">Loona <span>Baurechner</span></div>
 <nav>
 <a href="../">Startseite</a>
-<a href="https://loonaautomation.github.io/">Loona Automation</a>
+<a href="https://loonaautomation.com/">Loona Automation</a>
 <a href="../about.html">Über uns</a>
 <a href="../contact.html">Kontakt</a>
 </nav>
@@ -178,17 +178,17 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <li><a href="../roof-pitch-calculator/">Dachneigungs-Rechner</a></li>
 <li><a href="../stairs-calculator/">Treppen-Rechner</a></li></ul></div>
 <div><h4>Mehr Loona-Tools</h4><ul>
-<li><a href="https://loonaautomation.github.io/loona-calculators/">Loona Calculators</a></li>
-<li><a href="https://loonaautomation.github.io/loona-qr-codes/">Loona QR Codes</a></li>
-<li><a href="https://loonaautomation.github.io/loona-image-compressor/">Loona Image Compressor</a></li>
-<li><a href="https://loonaautomation.github.io/">Alle Loona-Tools</a></li></ul></div>
+<li><a href="https://calculators.loonaautomation.com/de/">Loona Calculators</a></li>
+<li><a href="https://qr.loonaautomation.com/">Loona QR Codes</a></li>
+<li><a href="https://image.loonaautomation.com/">Loona Image Compressor</a></li><li><a href="https://design.loonaautomation.com/de/">Loona Design Studio</a></li>
+<li><a href="https://loonaautomation.com/de/">Alle Loona-Tools</a></li></ul></div>
 <div><h4>Loona Construction Calculators</h4><ul>
 <li><a href="../about.html">Über uns</a></li>
 <li><a href="../contact.html">Kontakt</a></li>
 <li><a href="../privacy-policy.html">Datenschutzerklärung</a></li>
 <li><a href="../terms.html">Nutzungsbedingungen</a></li></ul></div>
 </div>
-<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; ein <a href="https://loonaautomation.github.io/">Loona Automation</a>  Projekt. Kostenlose Baurechner in metrischen und imperialen Einheiten, ohne Anmeldung.
+<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; ein <a href="https://loonaautomation.com/">Loona Automation</a>  Projekt. Kostenlose Baurechner in metrischen und imperialen Einheiten, ohne Anmeldung.
 Kontakt: <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
 </div></footer>
 <script>

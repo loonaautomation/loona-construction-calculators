@@ -19,7 +19,7 @@
 <meta name="twitter:title" content="Batterielaufzeit-Rechner — Wie lange versorgt eine Batterie eine Last? (Ah, Wh, Stunden) | Loona Construction Calculators">
 <meta name="twitter:description" content="Kostenloser Batterielaufzeit-Rechner: Batteriespannung und Amperestunden, Last in Watt, Entladetiefe und Wechselrichter-Wirkungsgrad ergeben nutzbare Wattstunden und Laufzeit in Stunden — für Solar-, USV- und Inselanlagen-Planung.">
 <meta name="twitter:image" content="https://construction.loonaautomation.com/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona Batterielaufzeit-Rechner","url":"https://construction.loonaautomation.com/de/battery-runtime-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona Batterielaufzeit-Rechner","url":"https://construction.loonaautomation.com/de/battery-runtime-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Warum nicht einfach Ah durch die Last-Ampere teilen?","acceptedAnswer":{"@type":"Answer","text":"Weil die Last auf der AC-Seite meist in Watt angegeben wird und zwei reale Faktoren dazwischenkommen: die Entladetiefe, auf die Sie sich beschränken sollten, und die Verluste des Wechselrichters. Beides zu ignorieren überschätzt die Laufzeit bei einem Blei-Säure-System um 40% oder mehr."}},{"@type":"Question","name":"Welche Entladetiefe sollte ich verwenden?","acceptedAnswer":{"@type":"Answer","text":"Blei-Säure (einschließlich AGM und Gel): 50% für eine vernünftige Lebensdauer. LiFePO4-Lithium: 80–90% werden routinemäßig verwendet. Prüfen Sie das Datenblatt Ihres Batterieherstellers — die Zyklenlebensdauer wird bei einer angegebenen DoD genannt, und tieferes Zyklieren verkürzt die Lebensdauer stark."}},{"@type":"Question","name":"Wie kombiniere ich mehrere Batterien?","acceptedAnswer":{"@type":"Answer","text":"In Reihe addieren sich die Spannungen und die Ah bleiben gleich (zwei 12 V 100 Ah in Reihe = 24 V 100 Ah). Parallel addieren sich die Ah und die Spannung bleibt (zwei parallel = 12 V 200 Ah). So oder so sind die gesamten Wattstunden gleich — geben Sie die kombinierten Volt und Ah der Bank ein."}},{"@type":"Question","name":"Warum fiel meine reale Laufzeit kürzer aus?","acceptedAnswer":{"@type":"Answer","text":"Häufige Gründe: Die Ah-Angabe der Batterie wird bei einer langsamen 20-stündigen Entladung gemessen — entnehmen Sie schneller, liefert Blei-Säure weniger (Peukert-Effekt); kalte Batterien halten weniger; alte Batterien lassen nach; und der Standby-Verbrauch des Wechselrichters addiert sich zur Last. Betrachten Sie das Ergebnis als Bestfall."}},{"@type":"Question","name":"Kann ich die Last direkt mit DC betreiben und den Wechselrichterverlust überspringen?","acceptedAnswer":{"@type":"Answer","text":"Wenn die Last die Batteriespannung akzeptiert (Lampen, viele 12-V-Geräte), stellen Sie den Wirkungsgrad auf 100% — eigentlich 95–98% wegen der Verkabelung — und die Laufzeit steigt entsprechend. Schließen Sie niemals ein reines AC-Gerät direkt an eine Batterie an."}},{"@type":"Question","name":"Wie passt das zum Solarpanel-Rechner?","acceptedAnswer":{"@type":"Answer","text":"Bemessen Sie das Array mit dem Solarpanel-Rechner, um die Energie zu ersetzen, die Sie täglich verbrauchen, und prüfen Sie mit diesem Tool, ob die Batteriebank die benötigten Stunden abdeckt — die zwei Hälften einer Inselanlagen-Auslegung."}}]}</script>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -29,7 +29,7 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/"
     },
     {
       "@type": "ListItem",
@@ -130,7 +130,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <div class="brand">Loona <span>Baurechner</span></div>
 <nav>
 <a href="../">Startseite</a>
-<a href="https://loonaautomation.github.io/">Loona Automation</a>
+<a href="https://loonaautomation.com/">Loona Automation</a>
 <a href="../about.html">Über uns</a>
 <a href="../contact.html">Kontakt</a>
 </nav>
@@ -179,17 +179,17 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <li><a href="../roof-pitch-calculator/">Dachneigungs-Rechner</a></li>
 <li><a href="../stairs-calculator/">Treppen-Rechner</a></li></ul></div>
 <div><h4>Mehr Loona-Tools</h4><ul>
-<li><a href="https://loonaautomation.github.io/loona-calculators/">Loona Calculators</a></li>
-<li><a href="https://loonaautomation.github.io/loona-qr-codes/">Loona QR Codes</a></li>
-<li><a href="https://loonaautomation.github.io/loona-image-compressor/">Loona Image Compressor</a></li>
-<li><a href="https://loonaautomation.github.io/">Alle Loona-Tools</a></li></ul></div>
+<li><a href="https://calculators.loonaautomation.com/de/">Loona Calculators</a></li>
+<li><a href="https://qr.loonaautomation.com/">Loona QR Codes</a></li>
+<li><a href="https://image.loonaautomation.com/">Loona Image Compressor</a></li><li><a href="https://design.loonaautomation.com/de/">Loona Design Studio</a></li>
+<li><a href="https://loonaautomation.com/de/">Alle Loona-Tools</a></li></ul></div>
 <div><h4>Loona Construction Calculators</h4><ul>
 <li><a href="../about.html">Über uns</a></li>
 <li><a href="../contact.html">Kontakt</a></li>
 <li><a href="../privacy-policy.html">Datenschutzerklärung</a></li>
 <li><a href="../terms.html">Nutzungsbedingungen</a></li></ul></div>
 </div>
-<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; ein <a href="https://loonaautomation.github.io/">Loona Automation</a>  Projekt. Kostenlose Baurechner in metrischen und imperialen Einheiten, ohne Anmeldung.
+<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; ein <a href="https://loonaautomation.com/">Loona Automation</a>  Projekt. Kostenlose Baurechner in metrischen und imperialen Einheiten, ohne Anmeldung.
 Kontakt: <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
 </div></footer>
 <script>
