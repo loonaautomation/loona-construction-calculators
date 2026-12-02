@@ -19,7 +19,7 @@
 <meta name="twitter:title" content="555 Timer Calculator — Astable Frequency & Duty Cycle, Monostable Pulse Width | Loona Construction Calculators">
 <meta name="twitter:description" content="Free 555 timer calculator: astable mode gives frequency, duty cycle and HIGH/LOW times from R1, R2 and C; monostable mode gives the pulse width from R and C — standard 1.44 and 1.1 formulas.">
 <meta name="twitter:image" content="https://construction.loonaautomation.com/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona 555 Timer Calculator","url":"https://construction.loonaautomation.com/en-gb/555-timer-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona 555 Timer Calculator","url":"https://construction.loonaautomation.com/en-gb/555-timer-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Why can't the standard astable circuit go below 50% duty?","acceptedAnswer":{"@type":"Answer","text":"The timing capacitor charges through R1 + R2 but discharges through R2 only, so the HIGH time is always the longer of the two. The classic fixes: a diode across R2 so charge bypasses it, taking the output from a different point, or following the 555 with an inverter if you simply need the opposite polarity."}},{"@type":"Question","name":"What resistor and capacitor ranges work well?","acceptedAnswer":{"@type":"Answer","text":"Keep R1 and R2 roughly between 1 kΩ and 1 MΩ, and the capacitor between about 100 pF (0.0001 µF) and a few hundred µF. Very large electrolytics leak enough to ruin long timings; very small capacitors are swamped by stray capacitance on the board."}},{"@type":"Question","name":"Does the supply voltage change the frequency?","acceptedAnswer":{"@type":"Answer","text":"Almost not at all — the 555 compares the capacitor voltage against ⅓ and ⅔ of whatever supply it is given, so the fractions cancel. Temperature and component tolerances (electrolytics are often ±20%) matter far more in practice."}},{"@type":"Question","name":"How accurate are these formulas?","acceptedAnswer":{"@type":"Answer","text":"They are the datasheet formulas (using 1.44 / 0.693 / 1.1) and are as accurate as your components: a 1% resistor with a 10% film capacitor gives a few-percent result; a ±20% electrolytic gives a ±20% result. For precision timing, measure and trim, or use a crystal-based timer."}},{"@type":"Question","name":"What is the difference between the bipolar 555 and CMOS versions?","acceptedAnswer":{"@type":"Answer","text":"CMOS versions (TLC555, LMC555, ICM7555) run at lower power and higher frequency and have gentler output behaviour, but the timing formulas are identical. The bipolar NE555 can source/sink about 200 mA at the output; CMOS types manage less — check the datasheet for yours."}},{"@type":"Question","name":"Can a 555 drive a relay or motor directly?","acceptedAnswer":{"@type":"Answer","text":"A bipolar 555 output handles up to roughly 200 mA, enough for a small relay coil (with a flyback diode across it). Motors and bigger loads need a transistor or MOSFET stage — the 555 provides the timing, the transistor provides the muscle."}}]}</script>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -29,7 +29,7 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/"
     },
     {
       "@type": "ListItem",
@@ -130,7 +130,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <div class="brand">Loona <span>Construction Calculators</span></div>
 <nav>
 <a href="../">Home</a>
-<a href="https://loonaautomation.github.io/">Loona Automation</a>
+<a href="https://loonaautomation.com/">Loona Automation</a>
 <a href="../about.html">About</a>
 <a href="../contact.html">Contact</a>
 </nav>
@@ -178,17 +178,17 @@ t<sub>HIGH</sub> = 0.693 × (R1 + R2) × C &nbsp;·&nbsp; t<sub>LOW</sub> = 0.69
 <li><a href="../roof-pitch-calculator/">Roof Pitch Calculator</a></li>
 <li><a href="../stairs-calculator/">Stairs Calculator</a></li></ul></div>
 <div><h4>More Loona Tools</h4><ul>
-<li><a href="https://loonaautomation.github.io/loona-calculators/">Loona Calculators</a></li>
-<li><a href="https://loonaautomation.github.io/loona-qr-codes/">Loona QR Codes</a></li>
-<li><a href="https://loonaautomation.github.io/loona-image-compressor/">Loona Image Compressor</a></li>
-<li><a href="https://loonaautomation.github.io/">All Loona Tools</a></li></ul></div>
+<li><a href="https://calculators.loonaautomation.com/en-gb/">Loona Calculators</a></li>
+<li><a href="https://qr.loonaautomation.com/">Loona QR Codes</a></li>
+<li><a href="https://image.loonaautomation.com/">Loona Image Compressor</a></li><li><a href="https://design.loonaautomation.com/en-gb/">Loona Design Studio</a></li>
+<li><a href="https://loonaautomation.com/en-gb/">All Loona Tools</a></li></ul></div>
 <div><h4>Loona Construction Calculators</h4><ul>
 <li><a href="../about.html">About</a></li>
 <li><a href="../contact.html">Contact</a></li>
 <li><a href="../privacy-policy.html">Privacy Policy</a></li>
 <li><a href="../terms.html">Terms of Use</a></li></ul></div>
 </div>
-<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; a <a href="https://loonaautomation.github.io/">Loona Automation</a> project. Free construction calculators in metric and imperial units, no signup.
+<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; a <a href="https://loonaautomation.com/">Loona Automation</a> project. Free construction calculators in metric and imperial units, no signup.
 Contact: <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
 </div></footer>
 <script>

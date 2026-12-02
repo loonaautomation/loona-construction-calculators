@@ -19,7 +19,7 @@
 <meta name="twitter:title" content="Three-Phase Power Calculator — kW, kVA & kvar from Volts, Amps & Power Factor | Loona Construction Calculators">
 <meta name="twitter:description" content="Free three-phase power calculator: line-to-line voltage, line current and power factor give real power in kW, apparent power in kVA and reactive power in kvar for balanced loads.">
 <meta name="twitter:image" content="https://construction.loonaautomation.com/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona Three-Phase Power Calculator","url":"https://construction.loonaautomation.com/en-gb/three-phase-power-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona Three-Phase Power Calculator","url":"https://construction.loonaautomation.com/en-gb/three-phase-power-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Why √3 and not just 3?","acceptedAnswer":{"@type":"Answer","text":"Because the line-to-line voltage is itself √3 times the line-to-neutral voltage (400 V = √3 × 230 V). Using √3 × V(line-line) × I counts all three phases exactly once. If you mistakenly use 3 × 400 × I you overstate the power by 73%."}},{"@type":"Question","name":"What if my load is unbalanced?","acceptedAnswer":{"@type":"Answer","text":"Then a single √3 calculation no longer applies — work out each phase separately as a single-phase load (V line-to-neutral × that phase's current × its PF) and add the three. Unbalance also loads the neutral, which balanced-load maths assumes is idle."}},{"@type":"Question","name":"What power factor do three-phase motors have?","acceptedAnswer":{"@type":"Answer","text":"A loaded induction motor typically runs at 0.8–0.9; lightly loaded it can fall to 0.6 or below. The nameplate or a power-quality meter gives the real figure — the current changes a lot with PF, the kW much less."}},{"@type":"Question","name":"How do I go backwards — kW to amps?","acceptedAnswer":{"@type":"Answer","text":"Rearrange: I = kW × 1,000 ÷ (√3 × V × PF). The Watts to Amps Calculator has a three-phase option that does exactly this, and the Motor Current Calculator adds motor efficiency on top."}},{"@type":"Question","name":"What is kvar in plain terms?","acceptedAnswer":{"@type":"Answer","text":"The magnetising power that motors and transformers borrow and return every cycle. It does no work but it does occupy current-carrying capacity — which is why correcting it with capacitors (see the Power Factor Calculator) frees up supply capacity."}},{"@type":"Question","name":"Is 400 V the phase or the line voltage?","acceptedAnswer":{"@type":"Answer","text":"400 V is line-to-line; each phase sits at 230 V to neutral on that system. This calculator wants the line-to-line figure with the line current — the pair a clamp meter and the system name give you."}}]}</script>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -29,7 +29,7 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/"
     },
     {
       "@type": "ListItem",
@@ -130,7 +130,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <div class="brand">Loona <span>Construction Calculators</span></div>
 <nav>
 <a href="../">Home</a>
-<a href="https://loonaautomation.github.io/">Loona Automation</a>
+<a href="https://loonaautomation.com/">Loona Automation</a>
 <a href="../about.html">About</a>
 <a href="../contact.html">Contact</a>
 </nav>
@@ -178,17 +178,17 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <li><a href="../roof-pitch-calculator/">Roof Pitch Calculator</a></li>
 <li><a href="../stairs-calculator/">Stairs Calculator</a></li></ul></div>
 <div><h4>More Loona Tools</h4><ul>
-<li><a href="https://loonaautomation.github.io/loona-calculators/">Loona Calculators</a></li>
-<li><a href="https://loonaautomation.github.io/loona-qr-codes/">Loona QR Codes</a></li>
-<li><a href="https://loonaautomation.github.io/loona-image-compressor/">Loona Image Compressor</a></li>
-<li><a href="https://loonaautomation.github.io/">All Loona Tools</a></li></ul></div>
+<li><a href="https://calculators.loonaautomation.com/en-gb/">Loona Calculators</a></li>
+<li><a href="https://qr.loonaautomation.com/">Loona QR Codes</a></li>
+<li><a href="https://image.loonaautomation.com/">Loona Image Compressor</a></li><li><a href="https://design.loonaautomation.com/en-gb/">Loona Design Studio</a></li>
+<li><a href="https://loonaautomation.com/en-gb/">All Loona Tools</a></li></ul></div>
 <div><h4>Loona Construction Calculators</h4><ul>
 <li><a href="../about.html">About</a></li>
 <li><a href="../contact.html">Contact</a></li>
 <li><a href="../privacy-policy.html">Privacy Policy</a></li>
 <li><a href="../terms.html">Terms of Use</a></li></ul></div>
 </div>
-<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; a <a href="https://loonaautomation.github.io/">Loona Automation</a> project. Free construction calculators in metric and imperial units, no signup.
+<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; a <a href="https://loonaautomation.com/">Loona Automation</a> project. Free construction calculators in metric and imperial units, no signup.
 Contact: <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
 </div></footer>
 <script>
