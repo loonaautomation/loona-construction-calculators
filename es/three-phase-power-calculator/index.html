@@ -19,7 +19,7 @@
 <meta name="twitter:title" content="Calculadora de potencia trifásica — kW, kVA y kvar desde voltios, amperios y factor de potencia | Loona Construction Calculators">
 <meta name="twitter:description" content="Calculadora gratuita de potencia trifásica: el voltaje línea a línea, la corriente de línea y el factor de potencia dan la potencia real en kW, la potencia aparente en kVA y la potencia reactiva en kvar para cargas equilibradas.">
 <meta name="twitter:image" content="https://construction.loonaautomation.com/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Calculadora de potencia trifásica de Loona","url":"https://construction.loonaautomation.com/es/three-phase-power-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Calculadora de potencia trifásica de Loona","url":"https://construction.loonaautomation.com/es/three-phase-power-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"¿Por qué √3 y no simplemente 3?","acceptedAnswer":{"@type":"Answer","text":"Porque el voltaje línea a línea es en sí mismo √3 veces el voltaje línea a neutro (400 V = √3 × 230 V). Usar √3 × V(línea-línea) × I cuenta las tres fases exactamente una vez. Si por error usas 3 × 400 × I sobrestimas la potencia un 73%."}},{"@type":"Question","name":"¿Y si mi carga está desequilibrada?","acceptedAnswer":{"@type":"Answer","text":"Entonces un solo cálculo con √3 ya no se aplica — calcula cada fase por separado como una carga monofásica (V línea a neutro × la corriente de esa fase × su FP) y suma las tres. El desequilibrio también carga el neutro, que las matemáticas de carga equilibrada suponen inactivo."}},{"@type":"Question","name":"¿Qué factor de potencia tienen los motores trifásicos?","acceptedAnswer":{"@type":"Answer","text":"Un motor de inducción cargado típicamente funciona a 0.8–0.9; con carga ligera puede caer a 0.6 o menos. La placa o un medidor de calidad de potencia da la cifra real — la corriente cambia mucho con el FP, los kW mucho menos."}},{"@type":"Question","name":"¿Cómo voy al revés — de kW a amperios?","acceptedAnswer":{"@type":"Answer","text":"Reordena: I = kW × 1,000 ÷ (√3 × V × FP). La calculadora de vatios a amperios tiene una opción trifásica que hace exactamente esto, y la calculadora de corriente de motor añade la eficiencia del motor encima."}},{"@type":"Question","name":"¿Qué es kvar en términos simples?","acceptedAnswer":{"@type":"Answer","text":"La potencia magnetizante que motores y transformadores toman prestada y devuelven en cada ciclo. No hace trabajo pero sí ocupa capacidad de transporte de corriente — por eso corregirla con condensadores (ver la calculadora de factor de potencia) libera capacidad de alimentación."}},{"@type":"Question","name":"¿400 V es el voltaje de fase o de línea?","acceptedAnswer":{"@type":"Answer","text":"400 V es línea a línea; cada fase está a 230 V respecto al neutro en ese sistema. Esta calculadora quiere la cifra línea a línea con la corriente de línea — el par que te dan una pinza amperimétrica y el nombre del sistema."}}]}</script>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -29,7 +29,7 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/"
     },
     {
       "@type": "ListItem",
@@ -130,7 +130,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <div class="brand">Loona <span>Calculadoras de construcción</span></div>
 <nav>
 <a href="../">Inicio</a>
-<a href="https://loonaautomation.github.io/">Loona Automation</a>
+<a href="https://loonaautomation.com/">Loona Automation</a>
 <a href="../about.html">Acerca de</a>
 <a href="../contact.html">Contacto</a>
 </nav>
@@ -178,17 +178,17 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <li><a href="../roof-pitch-calculator/">Calculadora de inclinación de techo</a></li>
 <li><a href="../stairs-calculator/">Calculadora de escaleras</a></li></ul></div>
 <div><h4>Más herramientas de Loona</h4><ul>
-<li><a href="https://loonaautomation.github.io/loona-calculators/">Loona Calculators</a></li>
-<li><a href="https://loonaautomation.github.io/loona-qr-codes/">Loona QR Codes</a></li>
-<li><a href="https://loonaautomation.github.io/loona-image-compressor/">Loona Image Compressor</a></li>
-<li><a href="https://loonaautomation.github.io/">Todas las herramientas de Loona</a></li></ul></div>
+<li><a href="https://calculators.loonaautomation.com/es/">Loona Calculators</a></li>
+<li><a href="https://qr.loonaautomation.com/">Loona QR Codes</a></li>
+<li><a href="https://image.loonaautomation.com/">Loona Image Compressor</a></li><li><a href="https://design.loonaautomation.com/es/">Loona Design Studio</a></li>
+<li><a href="https://loonaautomation.com/es/">Todas las herramientas de Loona</a></li></ul></div>
 <div><h4>Loona Construction Calculators</h4><ul>
 <li><a href="../about.html">Acerca de</a></li>
 <li><a href="../contact.html">Contacto</a></li>
 <li><a href="../privacy-policy.html">Política de privacidad</a></li>
 <li><a href="../terms.html">Términos de uso</a></li></ul></div>
 </div>
-<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; un proyecto de <a href="https://loonaautomation.github.io/">Loona Automation</a> . Calculadoras de construcción gratuitas en unidades métricas e imperiales, sin registro.
+<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; un proyecto de <a href="https://loonaautomation.com/">Loona Automation</a> . Calculadoras de construcción gratuitas en unidades métricas e imperiales, sin registro.
 Contacto: <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
 </div></footer>
 <script>
