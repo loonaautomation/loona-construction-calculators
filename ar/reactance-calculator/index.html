@@ -19,7 +19,7 @@
 <meta name="twitter:title" content="حاسبة المفاعلة — المفاعلة السعوية والحثية + تردد الرنين | Loona Construction Calculators">
 <meta name="twitter:description" content="حاسبة مفاعلة مجانية: التردد مع السعة (µF) يعطي المفاعلة السعوية Xc، ومع الحث (mH) يعطي المفاعلة الحثية Xl — أدخل كليهما للمفاعلة الصافية وتردد رنين LC.">
 <meta name="twitter:image" content="https://construction.loonaautomation.com/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"حاسبة المفاعلة من Loona","url":"https://construction.loonaautomation.com/ar/reactance-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"حاسبة المفاعلة من Loona","url":"https://construction.loonaautomation.com/ar/reactance-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"ما الفرق بين المفاعلة والمقاومة؟","acceptedAnswer":{"@type":"Answer","text":"كلتاهما تُقاسان بالأوم وتعارضان التيار، لكن المقاومة تحوّل الطاقة الكهربائية إلى حرارة، بينما المفاعلة المثالية تخزّن الطاقة (في مجال كهربائي أو مغناطيسي) وتعيدها كل دورة. في دائرة تيار متردد حقيقية تجتمع الاثنتان كمعاوقة، Z = √(R² + X²)."}},{"@type":"Question","name":"لماذا يحجب مكثف التيار المستمر لكنه يمرّر المتردد؟","acceptedAnswer":{"@type":"Answer","text":"عند التيار المستمر (f = 0) تعطي الصيغة Xc = ما لا نهاية — بمجرد شحنه، لا يتدفق تيار. مع ارتفاع التردد يشحن المكثف ويفرغ باستمرار أسرع، فتهبط معارضته الفعالة نحو الصفر. ولهذا تقرن المكثفات الصوت بين مراحل المضخم بينما تحجب جهود تيارها المستمر المختلفة."}},{"@type":"Question","name":"ماذا يحدث عند تردد الرنين؟","acceptedAnswer":{"@type":"Answer","text":"في دائرة LC على التوالي تلغي المفاعلات بعضها ولا يحدّ التيار إلا المقاومة — يبلغ التيار ذروته بحدة. في دائرة LC على التوازي يحدث العكس وتبلغ المعاوقة ذروتها. تستغل الموالفات والمرشحات وسخانات الحث وكاشفات المعادن أحد السلوكين."}},{"@type":"Question","name":"كيف أتعامل مع قيم nF أو pF أو µH؟","acceptedAnswer":{"@type":"Answer","text":"حوّل أولًا: 1 µF = 1,000 nF = 1,000,000 pF، لذا 10 nF = 0.01 µF. للحث، 1 mH = 1,000 µH، لذا 100 µH = 0.1 mH. أدخل الرقم المحوّل في صناديق µF / mH."}},{"@type":"Question","name":"هل تشرح المفاعلة معامل قدرة المحرك؟","acceptedAnswer":{"@type":"Answer","text":"إلى حد كبير، نعم: ملفات المحرك محثّات، لذا يتأخر تياره عن الجهد — ذلك التأخر هو قصة معامل القدرة التي ترويها حاسبة معامل القدرة. تُضاف المكثفات عمدًا لإلغاء المفاعلة الحثية عند تردد التغذية."}},{"@type":"Question","name":"هل المكثفات والمحثّات الحقيقية مثالية؟","acceptedAnswer":{"@type":"Answer","text":"لا — تضيف الأجزاء الحقيقية مقاومة توالي مكافئة (ESR)، والمحثّات فيها مقاومة ملفات وفواقد قلب. للعمل التقديري ومعظم أعمال التصميم في المرور الأول، الصيغ المثالية هنا هي نقطة البدء القياسية."}}]}</script>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -29,7 +29,7 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/"
     },
     {
       "@type": "ListItem",
@@ -130,7 +130,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <div class="brand">Loona <span>حاسبات البناء</span></div>
 <nav>
 <a href="../">الرئيسية</a>
-<a href="https://loonaautomation.github.io/">Loona Automation</a>
+<a href="https://loonaautomation.com/">Loona Automation</a>
 <a href="../about.html">حول</a>
 <a href="../contact.html">اتصل بنا</a>
 </nav>
@@ -178,17 +178,17 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <li><a href="../roof-pitch-calculator/">حاسبة ميل السقف</a></li>
 <li><a href="../stairs-calculator/">حاسبة الدرج</a></li></ul></div>
 <div><h4>المزيد من أدوات Loona</h4><ul>
-<li><a href="https://loonaautomation.github.io/loona-calculators/">Loona Calculators</a></li>
-<li><a href="https://loonaautomation.github.io/loona-qr-codes/">Loona QR Codes</a></li>
-<li><a href="https://loonaautomation.github.io/loona-image-compressor/">Loona Image Compressor</a></li>
-<li><a href="https://loonaautomation.github.io/">جميع أدوات Loona</a></li></ul></div>
+<li><a href="https://calculators.loonaautomation.com/ar/">Loona Calculators</a></li>
+<li><a href="https://qr.loonaautomation.com/">Loona QR Codes</a></li>
+<li><a href="https://image.loonaautomation.com/">Loona Image Compressor</a></li><li><a href="https://design.loonaautomation.com/ar/">Loona Design Studio</a></li>
+<li><a href="https://loonaautomation.com/ar/">جميع أدوات Loona</a></li></ul></div>
 <div><h4>Loona Construction Calculators</h4><ul>
 <li><a href="../about.html">حول</a></li>
 <li><a href="../contact.html">اتصل بنا</a></li>
 <li><a href="../privacy-policy.html">سياسة الخصوصية</a></li>
 <li><a href="../terms.html">شروط الاستخدام</a></li></ul></div>
 </div>
-<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; مشروع تابع لـ <a href="https://loonaautomation.github.io/">Loona Automation</a> . حاسبات بناء مجانية بالوحدات المترية والإمبراطورية، بدون تسجيل.
+<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; مشروع تابع لـ <a href="https://loonaautomation.com/">Loona Automation</a> . حاسبات بناء مجانية بالوحدات المترية والإمبراطورية، بدون تسجيل.
 تواصل: <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
 </div></footer>
 <script>

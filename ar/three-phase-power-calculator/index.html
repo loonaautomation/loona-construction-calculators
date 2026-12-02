@@ -19,7 +19,7 @@
 <meta name="twitter:title" content="حاسبة القدرة ثلاثية الأطوار — kW وkVA وkvar من الفولت والأمبير ومعامل القدرة | Loona Construction Calculators">
 <meta name="twitter:description" content="حاسبة قدرة ثلاثية أطوار مجانية: جهد خط إلى خط وتيار الخط ومعامل القدرة تعطي القدرة الحقيقية بـ kW والقدرة الظاهرة بـ kVA والقدرة غير الفعالة بـ kvar للأحمال المتوازنة.">
 <meta name="twitter:image" content="https://construction.loonaautomation.com/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"حاسبة القدرة ثلاثية الأطوار من Loona","url":"https://construction.loonaautomation.com/ar/three-phase-power-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"حاسبة القدرة ثلاثية الأطوار من Loona","url":"https://construction.loonaautomation.com/ar/three-phase-power-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"لماذا √3 وليس 3 فقط؟","acceptedAnswer":{"@type":"Answer","text":"لأن جهد الخط إلى الخط نفسه √3 أضعاف جهد الخط إلى المحايد (400 V = √3 × 230 V). استخدام √3 × V(خط-خط) × I يعدّ كل الأطوار الثلاثة مرة واحدة بالضبط. إذا استخدمت خطأً 3 × 400 × I فستبالغ في القدرة بنسبة 73%."}},{"@type":"Question","name":"ماذا لو كان حملي غير متوازن؟","acceptedAnswer":{"@type":"Answer","text":"عندها لا ينطبق حساب √3 واحد — احسب كل طور منفصلًا كحمل أحادي الطور (V خط إلى محايد × تيار ذلك الطور × PF له) واجمع الثلاثة. عدم التوازن يحمّل المحايد أيضًا، الذي تفترض رياضيات الحمل المتوازن أنه خامل."}},{"@type":"Question","name":"ما معامل قدرة محركات ثلاثية الأطوار؟","acceptedAnswer":{"@type":"Answer","text":"يعمل محرك حثي محمّل نموذجيًا عند 0.8–0.9؛ محمّلًا بخفة قد يهبط إلى 0.6 أو أسفل. لوحة الاسم أو عداد جودة قدرة يعطي الرقم الحقيقي — يتغير التيار كثيرًا مع PF، وkW أقل بكثير."}},{"@type":"Question","name":"كيف أذهب عكسيًا — kW إلى أمبير؟","acceptedAnswer":{"@type":"Answer","text":"أعد الترتيب: I = kW × 1,000 ÷ (√3 × V × PF). لدى حاسبة الواط إلى الأمبير خيار ثلاثي أطوار يفعل هذا بالضبط، وتضيف حاسبة تيار المحرك كفاءة المحرك في الأعلى."}},{"@type":"Question","name":"ما kvar بعبارات بسيطة؟","acceptedAnswer":{"@type":"Answer","text":"القدرة المغنطة التي تقترضها المحركات والمحولات وتعيدها كل دورة. لا تؤدي عملًا لكنها تشغل سعة حمل التيار — ولهذا تحرّر تصحيحها بالمكثفات (راجع حاسبة معامل القدرة) سعة التغذية."}},{"@type":"Question","name":"هل 400 V هو جهد الطور أم الخط؟","acceptedAnswer":{"@type":"Answer","text":"400 V خط إلى خط؛ كل طور يجلس عند 230 V إلى المحايد على ذلك النظام. تريد هذه الحاسبة رقم الخط إلى الخط مع تيار الخط — الزوج الذي يعطيك مقياس مشبك واسم النظام."}}]}</script>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -29,7 +29,7 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/"
     },
     {
       "@type": "ListItem",
@@ -130,7 +130,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <div class="brand">Loona <span>حاسبات البناء</span></div>
 <nav>
 <a href="../">الرئيسية</a>
-<a href="https://loonaautomation.github.io/">Loona Automation</a>
+<a href="https://loonaautomation.com/">Loona Automation</a>
 <a href="../about.html">حول</a>
 <a href="../contact.html">اتصل بنا</a>
 </nav>
@@ -178,17 +178,17 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <li><a href="../roof-pitch-calculator/">حاسبة ميل السقف</a></li>
 <li><a href="../stairs-calculator/">حاسبة الدرج</a></li></ul></div>
 <div><h4>المزيد من أدوات Loona</h4><ul>
-<li><a href="https://loonaautomation.github.io/loona-calculators/">Loona Calculators</a></li>
-<li><a href="https://loonaautomation.github.io/loona-qr-codes/">Loona QR Codes</a></li>
-<li><a href="https://loonaautomation.github.io/loona-image-compressor/">Loona Image Compressor</a></li>
-<li><a href="https://loonaautomation.github.io/">جميع أدوات Loona</a></li></ul></div>
+<li><a href="https://calculators.loonaautomation.com/ar/">Loona Calculators</a></li>
+<li><a href="https://qr.loonaautomation.com/">Loona QR Codes</a></li>
+<li><a href="https://image.loonaautomation.com/">Loona Image Compressor</a></li><li><a href="https://design.loonaautomation.com/ar/">Loona Design Studio</a></li>
+<li><a href="https://loonaautomation.com/ar/">جميع أدوات Loona</a></li></ul></div>
 <div><h4>Loona Construction Calculators</h4><ul>
 <li><a href="../about.html">حول</a></li>
 <li><a href="../contact.html">اتصل بنا</a></li>
 <li><a href="../privacy-policy.html">سياسة الخصوصية</a></li>
 <li><a href="../terms.html">شروط الاستخدام</a></li></ul></div>
 </div>
-<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; مشروع تابع لـ <a href="https://loonaautomation.github.io/">Loona Automation</a> . حاسبات بناء مجانية بالوحدات المترية والإمبراطورية، بدون تسجيل.
+<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; مشروع تابع لـ <a href="https://loonaautomation.com/">Loona Automation</a> . حاسبات بناء مجانية بالوحدات المترية والإمبراطورية، بدون تسجيل.
 تواصل: <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
 </div></footer>
 <script>

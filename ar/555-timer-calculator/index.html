@@ -19,7 +19,7 @@
 <meta name="twitter:title" content="حاسبة المؤقت 555 — تردد المذبذب غير المستقر ودورة التشغيل، وعرض نبضة أحادي الاستقرار | Loona Construction Calculators">
 <meta name="twitter:description" content="حاسبة مؤقت 555 مجانية: الوضع غير المستقر يعطي التردد ودورة التشغيل وزمني HIGH/LOW من R1 وR2 وC؛ والوضع أحادي الاستقرار يعطي عرض النبضة من R وC — بصيغتي 1.44 و1.1 القياسيتين.">
 <meta name="twitter:image" content="https://construction.loonaautomation.com/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"حاسبة المؤقت 555 من Loona","url":"https://construction.loonaautomation.com/ar/555-timer-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"حاسبة المؤقت 555 من Loona","url":"https://construction.loonaautomation.com/ar/555-timer-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"لماذا لا تستطيع دائرة الوضع غير المستقر القياسية النزول دون 50% في دورة التشغيل؟","acceptedAnswer":{"@type":"Answer","text":"يشحن مكثف التوقيت عبر R1 + R2 لكنه يفرغ عبر R2 وحده، لذا يكون زمن HIGH دائمًا هو الأطول بين الاثنين. الحلول الكلاسيكية: صمام ثنائي عبر R2 ليتجاوزه الشحن، أو أخذ الخرج من نقطة مختلفة، أو إتباع 555 بعاكس إذا كنت تحتاج ببساطة إلى القطبية المعاكسة."}},{"@type":"Question","name":"ما نطاقات المقاوم والمكثف التي تعمل جيدًا؟","acceptedAnswer":{"@type":"Answer","text":"أبقِ R1 وR2 تقريبًا بين 1 kΩ و1 MΩ، والمكثف بين نحو 100 pF (0.0001 µF) وبضع مئات µF. المكثفات الإلكتروليتية الكبيرة جدًا تتسرب بما يكفي لإفساد التوقيتات الطويلة؛ والمكثفات الصغيرة جدًا تغمرها السعة الشاردة على اللوحة."}},{"@type":"Question","name":"هل يغيّر جهد التغذية التردد؟","acceptedAnswer":{"@type":"Answer","text":"تقريبًا لا — فالمؤقت 555 يقارن جهد المكثف بـ ⅓ و⅔ من أي تغذية تُعطى له، فتلغي الكسور بعضها. الحرارة وتفاوتات المكونات (الإلكتروليتية غالبًا ±20%) أهم بكثير عمليًا."}},{"@type":"Question","name":"ما دقة هذه الصيغ؟","acceptedAnswer":{"@type":"Answer","text":"إنها صيغ ورقة البيانات (باستخدام 1.44 / 0.693 / 1.1) وهي بدقة مكوناتك: مقاوم 1% مع مكثف فيلمي 10% يعطي نتيجة ببضع نسب مئوية؛ وإلكتروليتي ±20% يعطي نتيجة ±20%. للتوقيت الدقيق، قِس واضبط، أو استخدم مؤقتًا بلوريًا."}},{"@type":"Question","name":"ما الفرق بين إصدارات 555 ثنائية القطب وCMOS؟","acceptedAnswer":{"@type":"Answer","text":"تعمل إصدارات CMOS (TLC555 وLMC555 وICM7555) بقدرة أقل وتردد أعلى وسلوك خرج ألطف، لكن صيغ التوقيت متطابقة. يمكن لثنائي القطب NE555 أن يزوّد/يسحب نحو 200 mA عند الخرج؛ وأنواع CMOS تدير أقل — تحقق من ورقة بيانات نوعك."}},{"@type":"Question","name":"هل يستطيع 555 تشغيل مرحّل أو محرك مباشرة؟","acceptedAnswer":{"@type":"Answer","text":"يتحمل خرج 555 ثنائي القطب حتى نحو 200 mA تقريبًا، وهو كافٍ لملف مرحّل صغير (مع صمام ثنائي للارتداد عبره). المحركات والأحمال الأكبر تحتاج إلى مرحلة ترانزستور أو MOSFET — فالمؤقت 555 يوفر التوقيت، والترانزستور يوفر العضلات."}}]}</script>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -29,7 +29,7 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/"
     },
     {
       "@type": "ListItem",
@@ -130,7 +130,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <div class="brand">Loona <span>حاسبات البناء</span></div>
 <nav>
 <a href="../">الرئيسية</a>
-<a href="https://loonaautomation.github.io/">Loona Automation</a>
+<a href="https://loonaautomation.com/">Loona Automation</a>
 <a href="../about.html">حول</a>
 <a href="../contact.html">اتصل بنا</a>
 </nav>
@@ -178,17 +178,17 @@ t<sub>HIGH</sub> = 0.693 × (R1 + R2) × C &nbsp;·&nbsp; t<sub>LOW</sub> = 0.69
 <li><a href="../roof-pitch-calculator/">حاسبة ميل السقف</a></li>
 <li><a href="../stairs-calculator/">حاسبة الدرج</a></li></ul></div>
 <div><h4>المزيد من أدوات Loona</h4><ul>
-<li><a href="https://loonaautomation.github.io/loona-calculators/">Loona Calculators</a></li>
-<li><a href="https://loonaautomation.github.io/loona-qr-codes/">Loona QR Codes</a></li>
-<li><a href="https://loonaautomation.github.io/loona-image-compressor/">Loona Image Compressor</a></li>
-<li><a href="https://loonaautomation.github.io/">جميع أدوات Loona</a></li></ul></div>
+<li><a href="https://calculators.loonaautomation.com/ar/">Loona Calculators</a></li>
+<li><a href="https://qr.loonaautomation.com/">Loona QR Codes</a></li>
+<li><a href="https://image.loonaautomation.com/">Loona Image Compressor</a></li><li><a href="https://design.loonaautomation.com/ar/">Loona Design Studio</a></li>
+<li><a href="https://loonaautomation.com/ar/">جميع أدوات Loona</a></li></ul></div>
 <div><h4>Loona Construction Calculators</h4><ul>
 <li><a href="../about.html">حول</a></li>
 <li><a href="../contact.html">اتصل بنا</a></li>
 <li><a href="../privacy-policy.html">سياسة الخصوصية</a></li>
 <li><a href="../terms.html">شروط الاستخدام</a></li></ul></div>
 </div>
-<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; مشروع تابع لـ <a href="https://loonaautomation.github.io/">Loona Automation</a> . حاسبات بناء مجانية بالوحدات المترية والإمبراطورية، بدون تسجيل.
+<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; مشروع تابع لـ <a href="https://loonaautomation.com/">Loona Automation</a> . حاسبات بناء مجانية بالوحدات المترية والإمبراطورية، بدون تسجيل.
 تواصل: <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
 </div></footer>
 <script>
