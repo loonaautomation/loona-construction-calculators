@@ -19,7 +19,7 @@
 <meta name="twitter:title" content="Kalkulator timera 555 — częstotliwość i wypełnienie trybu astabilnego, szerokość impulsu monostabilnego | Loona Construction Calculators">
 <meta name="twitter:description" content="Darmowy kalkulator timera 555: tryb astabilny daje częstotliwość, wypełnienie oraz czasy HIGH/LOW z R1, R2 i C; tryb monostabilny daje szerokość impulsu z R i C — standardowe wzory 1.44 i 1.1.">
 <meta name="twitter:image" content="https://construction.loonaautomation.com/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Kalkulator timera 555 Loona","url":"https://construction.loonaautomation.com/pl/555-timer-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Kalkulator timera 555 Loona","url":"https://construction.loonaautomation.com/pl/555-timer-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/pl/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Dlaczego standardowy obwód astabilny nie może zejść poniżej 50% wypełnienia?","acceptedAnswer":{"@type":"Answer","text":"Kondensator taktujący ładuje się przez R1 + R2, ale rozładowuje tylko przez R2, więc czas HIGH jest zawsze dłuższy z dwóch. Klasyczne poprawki: dioda równolegle do R2, aby ładunek go omijał, pobranie wyjścia z innego punktu albo poprzedzenie układu 555 inwerterem, jeśli po prostu potrzebujesz odwrotnej biegunowości."}},{"@type":"Question","name":"Jakie zakresy rezystorów i kondensatorów działają dobrze?","acceptedAnswer":{"@type":"Answer","text":"Trzymaj R1 i R2 mniej więcej między 1 kΩ a 1 MΩ, a kondensator między ok. 100 pF (0.0001 µF) a kilkuset µF. Bardzo duże elektrolity upływają na tyle, że psują długie czasy; bardzo małe kondensatory są zagłuszane pojemnością rozproszoną na płytce."}},{"@type":"Question","name":"Czy napięcie zasilania zmienia częstotliwość?","acceptedAnswer":{"@type":"Answer","text":"Prawie wcale — 555 porównuje napięcie kondensatora z ⅓ i ⅔ tego zasilania, które otrzymuje, więc ułamki się znoszą. Temperatura i tolerancje elementów (elektrolity często mają ±20%) mają w praktyce znacznie większe znaczenie."}},{"@type":"Question","name":"Jak dokładne są te wzory?","acceptedAnswer":{"@type":"Answer","text":"To wzory z karty katalogowej (używające 1.44 / 0.693 / 1.1) i są tak dokładne jak twoje elementy: rezystor 1% z kondensatorem foliowym 10% daje wynik kilkuprocentowy; elektrolit ±20% daje wynik ±20%. Dla precyzyjnego taktowania mierz i dostrajaj albo użyj timera opartego na krysztale."}},{"@type":"Question","name":"Jaka jest różnica między bipolarną a CMOS wersją układu 555?","acceptedAnswer":{"@type":"Answer","text":"Wersje CMOS (TLC555, LMC555, ICM7555) pracują przy niższej mocy i wyższej częstotliwości oraz mają łagodniejsze zachowanie wyjścia, ale wzory taktowania są identyczne. Bipolarny NE555 może na wyjściu dostarczać/pobierać ok. 200 mA; typy CMOS radzą sobie z mniejszym prądem — sprawdź kartę katalogową swojego."}},{"@type":"Question","name":"Czy 555 może bezpośrednio napędzać przekaźnik lub silnik?","acceptedAnswer":{"@type":"Answer","text":"Bipolarne wyjście 555 radzi sobie z prądem do ok. 200 mA, co wystarcza na małą cewkę przekaźnika (z diodą gaszącą podłączoną równolegle). Silniki i większe obciążenia potrzebują stopnia tranzystorowego lub MOSFET — 555 zapewnia taktowanie, tranzystor zapewnia siłę."}}]}</script>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -29,7 +29,7 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/pl/"
     },
     {
       "@type": "ListItem",
@@ -130,7 +130,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <div class="brand">Loona <span>Kalkulatory budowlane</span></div>
 <nav>
 <a href="../">Strona główna</a>
-<a href="https://loonaautomation.github.io/">Loona Automation</a>
+<a href="https://loonaautomation.com/pl/">Loona Automation</a>
 <a href="../about.html">O nas</a>
 <a href="../contact.html">Kontakt</a>
 </nav>
@@ -178,17 +178,17 @@ t<sub>HIGH</sub> = 0.693 × (R1 + R2) × C &nbsp;·&nbsp; t<sub>LOW</sub> = 0.69
 <li><a href="../roof-pitch-calculator/">Kalkulator nachylenia dachu</a></li>
 <li><a href="../stairs-calculator/">Kalkulator schodów</a></li></ul></div>
 <div><h4>Więcej narzędzi Loona</h4><ul>
-<li><a href="https://loonaautomation.github.io/loona-calculators/">Loona Calculators</a></li>
-<li><a href="https://loonaautomation.github.io/loona-qr-codes/">Loona QR Codes</a></li>
-<li><a href="https://loonaautomation.github.io/loona-image-compressor/">Loona Image Compressor</a></li>
-<li><a href="https://loonaautomation.github.io/">Wszystkie narzędzia Loona</a></li></ul></div>
+<li><a href="https://calculators.loonaautomation.com/pl/">Loona Calculators</a></li>
+<li><a href="https://qr.loonaautomation.com/">Loona QR Codes</a></li>
+<li><a href="https://image.loonaautomation.com/">Loona Image Compressor</a></li><li><a href="https://design.loonaautomation.com/pl/">Loona Design Studio</a></li>
+<li><a href="https://loonaautomation.com/pl/">Wszystkie narzędzia Loona</a></li></ul></div>
 <div><h4>Loona Construction Calculators</h4><ul>
 <li><a href="../about.html">O nas</a></li>
 <li><a href="../contact.html">Kontakt</a></li>
 <li><a href="../privacy-policy.html">Polityka prywatności</a></li>
 <li><a href="../terms.html">Warunki użytkowania</a></li></ul></div>
 </div>
-<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; a <a href="https://loonaautomation.github.io/">Loona Automation</a> projekt. Darmowe kalkulatory budowlane w jednostkach metrycznych i imperialnych, bez rejestracji.
+<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; a <a href="https://loonaautomation.com/pl/">Loona Automation</a> projekt. Darmowe kalkulatory budowlane w jednostkach metrycznych i imperialnych, bez rejestracji.
 Kontakt: <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
 </div></footer>
 <script>
