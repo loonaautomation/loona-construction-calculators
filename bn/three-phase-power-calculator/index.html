@@ -19,7 +19,7 @@
 <meta name="twitter:title" content="থ্রি-ফেজ পাওয়ার ক্যালকুলেটর — ভোল্ট, অ্যাম্প ও পাওয়ার ফ্যাক্টর থেকে kW, kVA ও kvar | Loona Construction Calculators">
 <meta name="twitter:description" content="বিনামূল্যের থ্রি-ফেজ পাওয়ার ক্যালকুলেটর: লাইন-টু-লাইন ভোল্টেজ, লাইন কারেন্ট ও পাওয়ার ফ্যাক্টর দিলে সুষম লোডের জন্য kW-তে প্রকৃত ক্ষমতা, kVA-তে আপাত ক্ষমতা ও kvar-তে প্রতিক্রিয়াশীল ক্ষমতা পাওয়া যায়।">
 <meta name="twitter:image" content="https://construction.loonaautomation.com/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona থ্রি-ফেজ পাওয়ার ক্যালকুলেটর","url":"https://construction.loonaautomation.com/bn/three-phase-power-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona থ্রি-ফেজ পাওয়ার ক্যালকুলেটর","url":"https://construction.loonaautomation.com/bn/three-phase-power-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"√3 কেন, শুধু 3 নয় কেন?","acceptedAnswer":{"@type":"Answer","text":"কারণ লাইন-টু-লাইন ভোল্টেজ নিজেই লাইন-টু-নিউট্রাল ভোল্টেজের √3 গুণ (400 V = √3 × 230 V)। √3 × V(লাইন-লাইন) × I ব্যবহার করলে তিনটি ফেজই ঠিক একবার করে গোনা হয়। ভুল করে 3 × 400 × I ব্যবহার করলে আপনি ক্ষমতা 73% বেশি দেখাবেন।"}},{"@type":"Question","name":"আমার লোড অসামঞ্জস্যপূর্ণ হলে কী হবে?","acceptedAnswer":{"@type":"Answer","text":"তাহলে একটি একক √3 হিসাব আর প্রযোজ্য নয় — প্রতিটি ফেজকে আলাদাভাবে সিঙ্গল-ফেজ লোড হিসেবে বের করুন (V লাইন-থেকে-নিউট্রাল × সেই ফেজের কারেন্ট × তার PF) এবং তিনটি যোগ করুন। অসামঞ্জস্য নিউট্রালকেও লোড করে, যা ভারসাম্যপূর্ণ-লোডের হিসাব নিষ্ক্রিয় ধরে।"}},{"@type":"Question","name":"থ্রি-ফেজ মোটরের কী পাওয়ার ফ্যাক্টর থাকে?","acceptedAnswer":{"@type":"Answer","text":"লোডযুক্ত ইন্ডাকশন মোটর সাধারণত 0.8–0.9-এ চলে; হালকা লোডে তা 0.6 বা তার নিচে নামতে পারে। নেমপ্লেট বা পাওয়ার-কোয়ালিটি মিটার প্রকৃত মান দেয় — PF-এর সঙ্গে কারেন্ট অনেক বদলায়, kW অনেক কম।"}},{"@type":"Question","name":"আমি কীভাবে উল্টো যাব — kW থেকে অ্যাম্প?","acceptedAnswer":{"@type":"Answer","text":"পুনর্বিন্যাস: I = kW × 1,000 ÷ (√3 × V × PF)। ওয়াট থেকে অ্যাম্প ক্যালকুলেটরে একটি থ্রি-ফেজ বিকল্প আছে যা ঠিক এটাই করে, এবং মোটর কারেন্ট ক্যালকুলেটর এর ওপরে মোটরের দক্ষতা যোগ করে।"}},{"@type":"Question","name":"সহজ ভাষায় kvar কী?","acceptedAnswer":{"@type":"Answer","text":"চুম্বকীয় ক্ষমতা যা মোটর ও ট্রান্সফরমার প্রতিটি চক্রে ধার করে ও ফেরত দেয়। এটি কোনো কাজ করে না কিন্তু কারেন্ট-বহন ক্ষমতা দখল করে — এই কারণেই ক্যাপাসিটর দিয়ে এটি সংশোধন (পাওয়ার ফ্যাক্টর ক্যালকুলেটর দেখুন) সরবরাহ ক্ষমতা মুক্ত করে।"}},{"@type":"Question","name":"400 V কি ফেজ না লাইন ভোল্টেজ?","acceptedAnswer":{"@type":"Answer","text":"400 V হলো লাইন-টু-লাইন; ওই সিস্টেমে প্রতিটি ফেজ নিউট্রালের সাপেক্ষে 230 V-এ থাকে। এই ক্যালকুলেটর লাইন কারেন্টসহ লাইন-টু-লাইন মানটি চায় — যে জোড়টি একটি ক্ল্যাম্প মিটার ও সিস্টেমের নাম আপনাকে দেয়।"}}]}</script>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -29,7 +29,7 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/"
     },
     {
       "@type": "ListItem",
@@ -130,7 +130,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <div class="brand">Loona <span>নির্মাণ ক্যালকুলেটর</span></div>
 <nav>
 <a href="../">হোম</a>
-<a href="https://loonaautomation.github.io/">Loona Automation</a>
+<a href="https://loonaautomation.com/">Loona Automation</a>
 <a href="../about.html">সম্পর্কে</a>
 <a href="../contact.html">যোগাযোগ</a>
 </nav>
@@ -178,17 +178,17 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <li><a href="../roof-pitch-calculator/">ছাদের ঢাল ক্যালকুলেটর</a></li>
 <li><a href="../stairs-calculator/">সিঁড়ির ক্যালকুলেটর</a></li></ul></div>
 <div><h4>আরও Loona টুল</h4><ul>
-<li><a href="https://loonaautomation.github.io/loona-calculators/">Loona Calculators</a></li>
-<li><a href="https://loonaautomation.github.io/loona-qr-codes/">Loona QR Codes</a></li>
-<li><a href="https://loonaautomation.github.io/loona-image-compressor/">Loona Image Compressor</a></li>
-<li><a href="https://loonaautomation.github.io/">সব Loona টুল</a></li></ul></div>
+<li><a href="https://calculators.loonaautomation.com/bn/">Loona Calculators</a></li>
+<li><a href="https://qr.loonaautomation.com/">Loona QR Codes</a></li>
+<li><a href="https://image.loonaautomation.com/">Loona Image Compressor</a></li><li><a href="https://design.loonaautomation.com/bn/">Loona Design Studio</a></li>
+<li><a href="https://loonaautomation.com/bn/">সব Loona টুল</a></li></ul></div>
 <div><h4>Loona Construction Calculators</h4><ul>
 <li><a href="../about.html">সম্পর্কে</a></li>
 <li><a href="../contact.html">যোগাযোগ</a></li>
 <li><a href="../privacy-policy.html">গোপনীয়তা নীতি</a></li>
 <li><a href="../terms.html">ব্যবহারের শর্তাবলি</a></li></ul></div>
 </div>
-<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; a <a href="https://loonaautomation.github.io/">Loona Automation</a> প্রকল্প। মেট্রিক ও ইম্পেরিয়াল এককে বিনামূল্যের নির্মাণ ক্যালকুলেটর, সাইনআপ ছাড়া।
+<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; a <a href="https://loonaautomation.com/">Loona Automation</a> প্রকল্প। মেট্রিক ও ইম্পেরিয়াল এককে বিনামূল্যের নির্মাণ ক্যালকুলেটর, সাইনআপ ছাড়া।
 যোগাযোগ: <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
 </div></footer>
 <script>

@@ -19,7 +19,7 @@
 <meta name="twitter:title" content="dB রূপান্তরকারী — ক্ষমতা ও ভোল্টেজ অনুপাত থেকে ডেসিবেল, dBm থেকে mW ও ওয়াট | Loona Construction Calculators">
 <meta name="twitter:description" content="বিনামূল্যের ডেসিবেল রূপান্তরকারী: আপনার নিজের প্রসঙ্গসহ ক্ষমতা অনুপাত ও ভোল্টেজ অনুপাত থেকে dB, dBm থেকে মিলিওয়াট ও ওয়াট, এবং ক্ষমতা থেকে আবার dBm ও dBW — সূত্র ও করা উদাহরণ।">
 <meta name="twitter:image" content="https://construction.loonaautomation.com/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona dB রূপান্তরকারী","url":"https://construction.loonaautomation.com/bn/db-converter/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona dB রূপান্তরকারী","url":"https://construction.loonaautomation.com/bn/db-converter/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"দুটি সূত্র কেন — 10 log ও 20 log?","acceptedAnswer":{"@type":"Answer","text":"ডেসিবেল ক্ষমতার ওপর সংজ্ঞায়িত। ক্ষমতার অনুপাতে 10 × log ব্যবহার হয়। যেহেতু ক্ষমতা ভোল্টেজের বর্গের সমানুপাতিক (একই ইম্পিড্যান্সে), বর্গটি লগে দুই গুণকে পরিণত হয় — তাই ভোল্টেজ ও কারেন্ট অনুপাতের জন্য 20 × log। এগুলো গুলিয়ে ফেলাই সবচেয়ে সাধারণ dB ভুল।"}},{"@type":"Question","name":"dBm কী, এবং এটি সাধারণ dB থেকে কীভাবে ভিন্ন?","acceptedAnswer":{"@type":"Answer","text":"সাধারণ dB একটি অনুপাত — এর একটি 'কিসের সঙ্গে তুলনা' দরকার। dBm প্রসঙ্গকে 1 মিলিওয়াটে ঠিক করে, তাই এটি একটি পরম ক্ষমতা প্রকাশ করে: +30 dBm-এ একটি ট্রান্সমিটার 1 W বের করে; −90 dBm-এ একটি প্রাপ্ত সংকেত একটি মিলিওয়াটের একশ কোটি ভাগের এক ভাগ। dBW 1 W-এর বিপরীতে একই কাজ করে।"}},{"@type":"Question","name":"একটি ঋণাত্মক dB বা dBm মান মানে কী?","acceptedAnswer":{"@type":"Answer","text":"dB-তে ঋণাত্মক অনুপাত মানে মানটি তার প্রসঙ্গের চেয়ে ছোট (অর্ধেক ক্ষমতা = −3.01 dB)। ঋণাত্মক dBm মানে 1 mW-এর নিচের ক্ষমতা — প্রাপ্ত রেডিও সংকেতের জন্য স্বাভাবিক ও প্রত্যাশিত, যা নিয়মিত −70 থেকে −110 dBm হয়।"}},{"@type":"Question","name":"dB-তে অ্যামপ্লিফায়ারের গেইন কীভাবে মিলিত হয়?","acceptedAnswer":{"@type":"Answer","text":"এগুলো যোগ হয় — এটাই লগারিদমের কথা। +20 dB সহ একটি প্রিঅ্যাম্পের পরে +26 dB সহ একটি পাওয়ার অ্যাম্প মোট +46 dB দেয়; 3 dB হারানো একটি তার 3 বিয়োগ করে। dB-তে কাজ করা গুণের একটি শৃঙ্খলকে সহজ যোগ ও বিয়োগে পরিণত করে।"}},{"@type":"Question","name":"ভোল্টেজ-অনুপাতের নিয়ম কি সবসময় বৈধ?","acceptedAnswer":{"@type":"Answer","text":"শুধু যখন দুটি ভোল্টেজই একই ইম্পিড্যান্স জুড়ে মাপা হয় — বেশিরভাগ অডিও ও RF শৃঙ্খলের ভেতরে সত্য। একটি 50 Ω বিন্দুতে ভোল্টেজকে একটি 600 Ω বিন্দুতে ভোল্টেজের সঙ্গে শুধু 20 log দিয়ে তুলনা করলে ক্ষমতার অনুপাত ভুল বোঝায়; ইম্পিড্যান্স ভিন্ন হলে ক্ষমতার মাধ্যমে রূপান্তর করুন।"}},{"@type":"Question","name":"আমি যে শব্দের স্তর উল্লেখ দেখি তার সঙ্গে dB কীভাবে সম্পর্কিত?","acceptedAnswer":{"@type":"Answer","text":"শব্দ চাপের স্তর 20 µPa (শোনার সীমা) প্রসঙ্গে dB SPL ব্যবহার করে, ভোল্টেজ-শৈলীর 20 log সহ কারণ এটি একটি চাপের অনুপাত। এই রূপান্তরকারী বৈদ্যুতিক অনুপাত ও dBm সামলায়; SPL একই হিসাব, ভিন্ন স্থির প্রসঙ্গসহ।"}}]}</script>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -29,7 +29,7 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/"
     },
     {
       "@type": "ListItem",
@@ -130,7 +130,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <div class="brand">Loona <span>নির্মাণ ক্যালকুলেটর</span></div>
 <nav>
 <a href="../">হোম</a>
-<a href="https://loonaautomation.github.io/">Loona Automation</a>
+<a href="https://loonaautomation.com/">Loona Automation</a>
 <a href="../about.html">সম্পর্কে</a>
 <a href="../contact.html">যোগাযোগ</a>
 </nav>
@@ -179,17 +179,17 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <li><a href="../roof-pitch-calculator/">ছাদের ঢাল ক্যালকুলেটর</a></li>
 <li><a href="../stairs-calculator/">সিঁড়ির ক্যালকুলেটর</a></li></ul></div>
 <div><h4>আরও Loona টুল</h4><ul>
-<li><a href="https://loonaautomation.github.io/loona-calculators/">Loona Calculators</a></li>
-<li><a href="https://loonaautomation.github.io/loona-qr-codes/">Loona QR Codes</a></li>
-<li><a href="https://loonaautomation.github.io/loona-image-compressor/">Loona Image Compressor</a></li>
-<li><a href="https://loonaautomation.github.io/">সব Loona টুল</a></li></ul></div>
+<li><a href="https://calculators.loonaautomation.com/bn/">Loona Calculators</a></li>
+<li><a href="https://qr.loonaautomation.com/">Loona QR Codes</a></li>
+<li><a href="https://image.loonaautomation.com/">Loona Image Compressor</a></li><li><a href="https://design.loonaautomation.com/bn/">Loona Design Studio</a></li>
+<li><a href="https://loonaautomation.com/bn/">সব Loona টুল</a></li></ul></div>
 <div><h4>Loona Construction Calculators</h4><ul>
 <li><a href="../about.html">সম্পর্কে</a></li>
 <li><a href="../contact.html">যোগাযোগ</a></li>
 <li><a href="../privacy-policy.html">গোপনীয়তা নীতি</a></li>
 <li><a href="../terms.html">ব্যবহারের শর্তাবলি</a></li></ul></div>
 </div>
-<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; a <a href="https://loonaautomation.github.io/">Loona Automation</a> প্রকল্প। মেট্রিক ও ইম্পেরিয়াল এককে বিনামূল্যের নির্মাণ ক্যালকুলেটর, সাইনআপ ছাড়া।
+<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; a <a href="https://loonaautomation.com/">Loona Automation</a> প্রকল্প। মেট্রিক ও ইম্পেরিয়াল এককে বিনামূল্যের নির্মাণ ক্যালকুলেটর, সাইনআপ ছাড়া।
 যোগাযোগ: <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
 </div></footer>
 <script>

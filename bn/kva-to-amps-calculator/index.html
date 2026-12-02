@@ -19,7 +19,7 @@
 <meta name="twitter:title" content="kVA থেকে অ্যাম্প ক্যালকুলেটর — সিঙ্গল-ফেজ ও থ্রি-ফেজ, সঙ্গে অ্যাম্প থেকে kVA | Loona Construction Calculators">
 <meta name="twitter:description" content="সিঙ্গল-ফেজ ও থ্রি-ফেজ সরবরাহের জন্য বিনামূল্যের kVA থেকে অ্যাম্প ক্যালকুলেটর — এবং উল্টোটি, অ্যাম্প থেকে kVA। kVA ও ভোল্টেজ থেকে জেনারেটর, ট্রান্সফরমার ও সরবরাহ কারেন্টের আকার ঠিক করুন।">
 <meta name="twitter:image" content="https://construction.loonaautomation.com/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona kVA থেকে অ্যাম্প ক্যালকুলেটর","url":"https://construction.loonaautomation.com/bn/kva-to-amps-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona kVA থেকে অ্যাম্প ক্যালকুলেটর","url":"https://construction.loonaautomation.com/bn/kva-to-amps-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"জেনারেটর ও ট্রান্সফরমার কেন kVA-তে রেটেড, kW-তে নয়?","acceptedAnswer":{"@type":"Answer","text":"কারণ তাদের সীমা কারেন্ট ও ভোল্টেজ — তাদের ওয়াইন্ডিংয়ের তাপ অ্যাম্পের ওপর নির্ভর করে, ওই কারেন্টের কতটা দরকারি কাজ করে তার ওপর নয়। একটি 50 kVA জেনারেটর একটি রোধীয় লোডকে (PF 50) 1 kW দিতে পারে কিন্তু PF 40-এ একটি লোডকে মাত্র 0.8 kW, 72 V থ্রি-ফেজ আউটপুটে একই 400 A-তে।"}},{"@type":"Question","name":"আমি kVA থেকে kW কীভাবে পাব?","acceptedAnswer":{"@type":"Answer","text":"পাওয়ার ফ্যাক্টর দিয়ে গুণ করুন: kW = kVA × PF। PF 0.8-এর সাধারণ জেনারেটর রেটিং অনুমানে, 50 kVA = 40 kW। পাওয়ার ফ্যাক্টর ক্যালকুলেটর পুরো ত্রিভুজটি কাজ করে।"}},{"@type":"Question","name":"থ্রি-ফেজের জন্য আমি কোন ভোল্টেজ ব্যবহার করব?","acceptedAnswer":{"@type":"Answer","text":"লাইন-থেকে-লাইন ভোল্টেজ — সিস্টেমের নামে থাকাটি: একটি 400/400 V সিস্টেমের জন্য 230 V, উত্তর আমেরিকায় 480 V, 208 V বা 600 V। থ্রি-ফেজ সূত্রে 230 V লাইন-থেকে-নিউট্রাল সংখ্যাটি ব্যবহার করবেন না।"}},{"@type":"Question","name":"1 kVA কত অ্যাম্প?","acceptedAnswer":{"@type":"Answer","text":"400 V থ্রি-ফেজে, 1 kVA = 1.44 A। 230 V সিঙ্গল-ফেজে, 1 kVA = 4.35 A। 120 V সিঙ্গল-ফেজে, 8.33 A। যেকোনো kVA-থেকে-অ্যাম্প সংখ্যার সঙ্গে সবসময় ভোল্টেজ উল্লেখ করুন।"}},{"@type":"Question","name":"এটি কি একটি মোটরের জন্য আমার জেনারেটরের আকার ঠিক করতে পারে?","acceptedAnswer":{"@type":"Answer","text":"এটি চলমান কারেন্ট দেয়। মোটর চালুর সময় তাদের চলমান কারেন্টের 6–8× টানে, তাই মোটর লোডের জন্য জেনারেটরের আকারে চালুর kVA-ও যাচাই করা দরকার — একটি সাধারণ নিয়ম হলো জেনারেটরের kVA মোটরের চালুর চাহিদাকে স্বাচ্ছন্দ্যে ছাড়িয়ে যাওয়া উচিত বা একটি সফট স্টার্টার বসানো উচিত।"}},{"@type":"Question","name":"kVA ও VA-এর মধ্যে পার্থক্য কী?","acceptedAnswer":{"@type":"Answer","text":"শুধু স্কেল: 1 kVA = 1,000 VA। ছোট UPS ইউনিট প্রায়ই VA-তে রেট করা হয় (যেমন 1,500 VA = 1.5 kVA); আপনি VA ÷ 1,000-কে kVA হিসেবে দিলে এখানের সূত্রগুলো কাজ করে।"}}]}</script>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -29,7 +29,7 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/"
     },
     {
       "@type": "ListItem",
@@ -130,7 +130,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <div class="brand">Loona <span>নির্মাণ ক্যালকুলেটর</span></div>
 <nav>
 <a href="../">হোম</a>
-<a href="https://loonaautomation.github.io/">Loona Automation</a>
+<a href="https://loonaautomation.com/">Loona Automation</a>
 <a href="../about.html">সম্পর্কে</a>
 <a href="../contact.html">যোগাযোগ</a>
 </nav>
@@ -177,17 +177,17 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <li><a href="../roof-pitch-calculator/">ছাদের ঢাল ক্যালকুলেটর</a></li>
 <li><a href="../stairs-calculator/">সিঁড়ির ক্যালকুলেটর</a></li></ul></div>
 <div><h4>আরও Loona টুল</h4><ul>
-<li><a href="https://loonaautomation.github.io/loona-calculators/">Loona Calculators</a></li>
-<li><a href="https://loonaautomation.github.io/loona-qr-codes/">Loona QR Codes</a></li>
-<li><a href="https://loonaautomation.github.io/loona-image-compressor/">Loona Image Compressor</a></li>
-<li><a href="https://loonaautomation.github.io/">সব Loona টুল</a></li></ul></div>
+<li><a href="https://calculators.loonaautomation.com/bn/">Loona Calculators</a></li>
+<li><a href="https://qr.loonaautomation.com/">Loona QR Codes</a></li>
+<li><a href="https://image.loonaautomation.com/">Loona Image Compressor</a></li><li><a href="https://design.loonaautomation.com/bn/">Loona Design Studio</a></li>
+<li><a href="https://loonaautomation.com/bn/">সব Loona টুল</a></li></ul></div>
 <div><h4>Loona Construction Calculators</h4><ul>
 <li><a href="../about.html">সম্পর্কে</a></li>
 <li><a href="../contact.html">যোগাযোগ</a></li>
 <li><a href="../privacy-policy.html">গোপনীয়তা নীতি</a></li>
 <li><a href="../terms.html">ব্যবহারের শর্তাবলি</a></li></ul></div>
 </div>
-<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; a <a href="https://loonaautomation.github.io/">Loona Automation</a> প্রকল্প। মেট্রিক ও ইম্পেরিয়াল এককে বিনামূল্যের নির্মাণ ক্যালকুলেটর, সাইনআপ ছাড়া।
+<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; a <a href="https://loonaautomation.com/">Loona Automation</a> প্রকল্প। মেট্রিক ও ইম্পেরিয়াল এককে বিনামূল্যের নির্মাণ ক্যালকুলেটর, সাইনআপ ছাড়া।
 যোগাযোগ: <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
 </div></footer>
 <script>
