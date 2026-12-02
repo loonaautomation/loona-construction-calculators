@@ -19,7 +19,7 @@
 <meta name="twitter:title" content="Kalkulator Timer 555 — Frekuensi & Siklus Kerja Astable, Lebar Pulsa Monostable | Loona Construction Calculators">
 <meta name="twitter:description" content="Kalkulator timer 555 gratis: mode astable memberikan frekuensi, siklus kerja, dan waktu HIGH/LOW dari R1, R2, dan C; mode monostable memberikan lebar pulsa dari R dan C — rumus standar 1.44 dan 1.1.">
 <meta name="twitter:image" content="https://construction.loonaautomation.com/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Kalkulator Timer 555 Loona","url":"https://construction.loonaautomation.com/id/555-timer-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Kalkulator Timer 555 Loona","url":"https://construction.loonaautomation.com/id/555-timer-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/id/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Mengapa rangkaian astable standar tidak bisa turun di bawah duty 50%?","acceptedAnswer":{"@type":"Answer","text":"Kapasitor pewaktu mengisi melalui R1 + R2 tetapi mengosongkan melalui R2 saja, sehingga waktu HIGH selalu lebih lama dari keduanya. Perbaikan klasiknya: dioda melintasi R2 agar muatan melewatinya, mengambil keluaran dari titik yang berbeda, atau mengikuti 555 dengan inverter jika Anda hanya memerlukan polaritas yang berlawanan."}},{"@type":"Question","name":"Rentang resistor dan kapasitor apa yang bekerja dengan baik?","acceptedAnswer":{"@type":"Answer","text":"Jaga R1 dan R2 kira-kira antara 1 kΩ dan 1 MΩ, dan kapasitor antara sekitar 100 pF (0.0001 µF) dan beberapa ratus µF. Kapasitor elektrolit yang sangat besar cukup bocor untuk merusak pewaktuan yang panjang; kapasitor yang sangat kecil tenggelam oleh kapasitansi liar pada papan."}},{"@type":"Question","name":"Apakah tegangan suplai mengubah frekuensi?","acceptedAnswer":{"@type":"Answer","text":"Hampir tidak sama sekali — 555 membandingkan tegangan kapasitor terhadap ⅓ dan ⅔ dari suplai apa pun yang diberikan, sehingga pecahannya saling meniadakan. Suhu dan toleransi komponen (kapasitor elektrolit sering kali ±20%) jauh lebih berpengaruh dalam praktik."}},{"@type":"Question","name":"Seberapa akurat rumus-rumus ini?","acceptedAnswer":{"@type":"Answer","text":"Ini adalah rumus dari lembar data (menggunakan 1.44 / 0.693 / 1.1) dan seakurat komponen Anda: resistor 1% dengan kapasitor film 10% memberikan hasil beberapa persen; kapasitor elektrolit ±20% memberikan hasil ±20%. Untuk pewaktuan presisi, ukur dan sesuaikan, atau gunakan timer berbasis kristal."}},{"@type":"Question","name":"Apa perbedaan antara 555 versi bipolar dan CMOS?","acceptedAnswer":{"@type":"Answer","text":"Versi CMOS (TLC555, LMC555, ICM7555) bekerja pada daya lebih rendah dan frekuensi lebih tinggi serta memiliki perilaku keluaran yang lebih lembut, tetapi rumus pewaktuannya identik. NE555 bipolar dapat menyuplai/menyerap sekitar 200 mA pada keluaran; tipe CMOS mampu lebih sedikit — periksa lembar data milik Anda."}},{"@type":"Question","name":"Bisakah 555 menggerakkan relai atau motor secara langsung?","acceptedAnswer":{"@type":"Answer","text":"Keluaran 555 bipolar menangani hingga kira-kira 200 mA, cukup untuk kumparan relai kecil (dengan dioda flyback melintasinya). Motor dan beban yang lebih besar memerlukan tahap transistor atau MOSFET — 555 menyediakan pewaktuan, transistor menyediakan tenaganya."}}]}</script>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -29,7 +29,7 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/id/"
     },
     {
       "@type": "ListItem",
@@ -130,7 +130,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <div class="brand">Loona <span>Kalkulator Konstruksi</span></div>
 <nav>
 <a href="../">Beranda</a>
-<a href="https://loonaautomation.github.io/">Loona Automation</a>
+<a href="https://loonaautomation.com/id/">Loona Automation</a>
 <a href="../about.html">Tentang</a>
 <a href="../contact.html">Kontak</a>
 </nav>
@@ -178,17 +178,17 @@ t<sub>HIGH</sub> = 0.693 × (R1 + R2) × C &nbsp;·&nbsp; t<sub>LOW</sub> = 0.69
 <li><a href="../roof-pitch-calculator/">Kalkulator Kemiringan Atap</a></li>
 <li><a href="../stairs-calculator/">Kalkulator Tangga</a></li></ul></div>
 <div><h4>Alat Loona Lainnya</h4><ul>
-<li><a href="https://loonaautomation.github.io/loona-calculators/">Loona Calculators</a></li>
-<li><a href="https://loonaautomation.github.io/loona-qr-codes/">Loona QR Codes</a></li>
-<li><a href="https://loonaautomation.github.io/loona-image-compressor/">Loona Image Compressor</a></li>
-<li><a href="https://loonaautomation.github.io/">Semua Alat Loona</a></li></ul></div>
+<li><a href="https://calculators.loonaautomation.com/id/">Loona Calculators</a></li>
+<li><a href="https://qr.loonaautomation.com/">Loona QR Codes</a></li>
+<li><a href="https://image.loonaautomation.com/">Loona Image Compressor</a></li><li><a href="https://design.loonaautomation.com/id/">Loona Design Studio</a></li>
+<li><a href="https://loonaautomation.com/id/">Semua Alat Loona</a></li></ul></div>
 <div><h4>Loona Construction Calculators</h4><ul>
 <li><a href="../about.html">Tentang</a></li>
 <li><a href="../contact.html">Kontak</a></li>
 <li><a href="../privacy-policy.html">Kebijakan Privasi</a></li>
 <li><a href="../terms.html">Ketentuan Penggunaan</a></li></ul></div>
 </div>
-<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; sebuah <a href="https://loonaautomation.github.io/">Loona Automation</a> project. Kalkulator konstruksi gratis dalam satuan metrik dan imperial, tanpa pendaftaran.
+<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; sebuah <a href="https://loonaautomation.com/id/">Loona Automation</a> project. Kalkulator konstruksi gratis dalam satuan metrik dan imperial, tanpa pendaftaran.
 Kontak: <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
 </div></footer>
 <script>
