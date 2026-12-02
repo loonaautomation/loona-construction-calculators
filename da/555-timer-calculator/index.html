@@ -19,7 +19,7 @@
 <meta name="twitter:title" content="555 Timer-beregner — Astabil frekvens & duty cycle, monostabil pulsbredde | Loona Construction Calculators">
 <meta name="twitter:description" content="Gratis 555-timerberegner: astabil tilstand giver frekvens, duty cycle og HØJ/LAV-tider ud fra R1, R2 og C; monostabil tilstand giver pulsbredden ud fra R og C — standard 1.44- og 1.1-formler.">
 <meta name="twitter:image" content="https://construction.loonaautomation.com/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona 555-timerberegner","url":"https://construction.loonaautomation.com/da/555-timer-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona 555-timerberegner","url":"https://construction.loonaautomation.com/da/555-timer-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Hvorfor kan det standard astabile kredsløb ikke komme under 50% duty?","acceptedAnswer":{"@type":"Answer","text":"Timingkondensatoren oplader gennem R1 + R2, men aflader kun gennem R2, så HØJ-tiden altid er den længste af de to. De klassiske rettelser: en diode på tværs af R2, så ladningen omgår den, at tage udgangen fra et andet punkt, eller at følge 555 med en inverter, hvis du ganske enkelt skal bruge den modsatte polaritet."}},{"@type":"Question","name":"Hvilke modstands- og kondensatorområder fungerer godt?","acceptedAnswer":{"@type":"Answer","text":"Hold R1 og R2 omtrent mellem 1 kΩ og 1 MΩ, og kondensatoren mellem ca. 100 pF (0.0001 µF) og nogle hundrede µF. Meget store elektrolytter lækker nok til at ødelægge lange timinger; meget små kondensatorer oversvømmes af strøkapacitans på printet."}},{"@type":"Question","name":"Ændrer forsyningsspændingen frekvensen?","acceptedAnswer":{"@type":"Answer","text":"Næsten slet ikke — 555'en sammenligner kondensatorspændingen mod ⅓ og ⅔ af den forsyning, den får, så brøkerne ophæver hinanden. Temperatur og komponenttolerancer (elektrolytter er ofte ±20%) betyder langt mere i praksis."}},{"@type":"Question","name":"Hvor nøjagtige er disse formler?","acceptedAnswer":{"@type":"Answer","text":"De er databladformlerne (med 1.44 / 0.693 / 1.1) og er så nøjagtige som dine komponenter: en 1%-modstand med en 10%-filmkondensator giver et resultat på få procent; en ±20%-elektrolyt giver et ±20%-resultat. Til præcisionstiming måles og trimmes, eller brug en krystalbaseret timer."}},{"@type":"Question","name":"Hvad er forskellen på den bipolære 555 og CMOS-versionerne?","acceptedAnswer":{"@type":"Answer","text":"CMOS-versioner (TLC555, LMC555, ICM7555) kører ved lavere effekt og højere frekvens og har blidere udgangsadfærd, men timingformlerne er identiske. Den bipolare NE555 kan levere/trække ca. 200 mA ved udgangen; CMOS-typer klarer mindre — tjek databladet for din."}},{"@type":"Question","name":"Kan en 555 drive et relæ eller en motor direkte?","acceptedAnswer":{"@type":"Answer","text":"En bipolær 555-udgang klarer op til ca. 200 mA, nok til en lille relæspole (med en friløbsdiode på tværs af den). Motorer og større belastninger kræver et transistor- eller MOSFET-trin — 555'en leverer timingen, transistoren leverer musklerne."}}]}</script>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -29,7 +29,7 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/"
     },
     {
       "@type": "ListItem",
@@ -130,7 +130,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <div class="brand">Loona <span>Byggeberegnere</span></div>
 <nav>
 <a href="../">Forside</a>
-<a href="https://loonaautomation.github.io/">Loona Automation</a>
+<a href="https://loonaautomation.com/">Loona Automation</a>
 <a href="../about.html">Om os</a>
 <a href="../contact.html">Kontakt</a>
 </nav>
@@ -178,17 +178,17 @@ t<sub>HIGH</sub> = 0.693 × (R1 + R2) × C &nbsp;·&nbsp; t<sub>LOW</sub> = 0.69
 <li><a href="../roof-pitch-calculator/">Taghældningsberegner</a></li>
 <li><a href="../stairs-calculator/">Trappeberegner</a></li></ul></div>
 <div><h4>Flere Loona-værktøjer</h4><ul>
-<li><a href="https://loonaautomation.github.io/loona-calculators/">Loona Calculators</a></li>
-<li><a href="https://loonaautomation.github.io/loona-qr-codes/">Loona QR Codes</a></li>
-<li><a href="https://loonaautomation.github.io/loona-image-compressor/">Loona Image Compressor</a></li>
-<li><a href="https://loonaautomation.github.io/">Alle Loona-værktøjer</a></li></ul></div>
+<li><a href="https://calculators.loonaautomation.com/da/">Loona Calculators</a></li>
+<li><a href="https://qr.loonaautomation.com/">Loona QR Codes</a></li>
+<li><a href="https://image.loonaautomation.com/">Loona Image Compressor</a></li><li><a href="https://design.loonaautomation.com/da/">Loona Design Studio</a></li>
+<li><a href="https://loonaautomation.com/da/">Alle Loona-værktøjer</a></li></ul></div>
 <div><h4>Loona Construction Calculators</h4><ul>
 <li><a href="../about.html">Om os</a></li>
 <li><a href="../contact.html">Kontakt</a></li>
 <li><a href="../privacy-policy.html">Privatlivspolitik</a></li>
 <li><a href="../terms.html">Brugsvilkår</a></li></ul></div>
 </div>
-<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; et <a href="https://loonaautomation.github.io/">Loona Automation</a>-projekt. Gratis byggeberegnere i metriske og imperiale enheder, ingen tilmelding.
+<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; et <a href="https://loonaautomation.com/">Loona Automation</a>-projekt. Gratis byggeberegnere i metriske og imperiale enheder, ingen tilmelding.
 Kontakt: <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
 </div></footer>
 <script>
