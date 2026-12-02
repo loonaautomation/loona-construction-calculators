@@ -19,7 +19,7 @@
 <meta name="twitter:title" content="Kalkulator 555 timera — frekvencija i radni ciklus astabila, širina impulsa monostabila | Loona Construction Calculators">
 <meta name="twitter:description" content="Besplatni kalkulator mjerača vremena 555: astabilni način daje frekvenciju, radni ciklus i vremena VISOKO/NISKO iz R1, R2 i C; monostabilni način daje širinu impulsa iz R i C — standardne formule 1.44 i 1.1.">
 <meta name="twitter:image" content="https://construction.loonaautomation.com/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona Kalkulator mjerača vremena 555","url":"https://construction.loonaautomation.com/hr/555-timer-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona Kalkulator mjerača vremena 555","url":"https://construction.loonaautomation.com/hr/555-timer-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/hr/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Zašto standardni astabilni krug ne može ići ispod 50% radnog ciklusa?","acceptedAnswer":{"@type":"Answer","text":"Kondenzator za mjerenje vremena puni se kroz R1 + R2, ali prazni samo kroz R2, pa je vrijeme VISOKO uvijek duže od dvaju. Klasični popravci: dioda preko R2 pa punjenje prolazi pokraj njega, uzimanje izlaza s druge točke ili slijed 555 s pretvaračem ako vam jednostavno treba suprotni polaritet."}},{"@type":"Question","name":"Koji rasponi otpornika i kondenzatora dobro rade?","acceptedAnswer":{"@type":"Answer","text":"Držite R1 i R2 otprilike između 1 kΩ i 1 MΩ, a kondenzator između oko 100 pF (0.0001 µF) i nekoliko stotina µF. Vrlo veliki elektroliti cure dovoljno da unište duga vremena; vrlo mali kondenzatori preplavljeni su zalutalim kapacitetom na ploči."}},{"@type":"Question","name":"Mijenja li napon napajanja frekvenciju?","acceptedAnswer":{"@type":"Answer","text":"Gotovo nimalo — 555 uspoređuje napon kondenzatora s ⅓ i ⅔ napajanja koje mu se da, pa se razlomci poništavaju. Temperatura i tolerancije komponenata (elektroliti su često ±20%) u praksi znače daleko više."}},{"@type":"Question","name":"Koliko su točne ove formule?","acceptedAnswer":{"@type":"Answer","text":"To su formule iz tehničkog lista (koristeći 1.44 / 0.693 / 1.1) i točne su koliko i vaše komponente: otpornik od 1% s filmskim kondenzatorom od 10% daje rezultat od nekoliko postotaka; elektrolit od ±20% daje rezultat od ±20%. Za precizno mjerenje vremena mjerite i dotjerujte, ili koristite mjerač vremena na bazi kristala."}},{"@type":"Question","name":"Koja je razlika između bipolarne 555 i CMOS verzija?","acceptedAnswer":{"@type":"Answer","text":"CMOS verzije (TLC555, LMC555, ICM7555) rade pri nižoj snazi i višoj frekvenciji i imaju blaže ponašanje izlaza, ali formule takta su jednake. Bipolarni NE555 može na izlazu dati/uzeti oko 200 mA; CMOS vrste uspijevaju manje — provjerite podatkovni list za svoju."}},{"@type":"Question","name":"Može li 555 izravno pokretati relej ili motor?","acceptedAnswer":{"@type":"Answer","text":"Bipolarni izlaz 555 podnosi do otprilike 200 mA, dovoljno za malu zavojnicu releja (s povratnom diodom preko nje). Motori i veća trošila trebaju tranzistorski ili MOSFET stupanj — 555 daje takt, tranzistor daje snagu."}}]}</script>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -29,7 +29,7 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/hr/"
     },
     {
       "@type": "ListItem",
@@ -130,7 +130,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <div class="brand">Loona <span>Građevinski kalkulatori</span></div>
 <nav>
 <a href="../">Početna</a>
-<a href="https://loonaautomation.github.io/">Loona Automation</a>
+<a href="https://loonaautomation.com/hr/">Loona Automation</a>
 <a href="../about.html">O nama</a>
 <a href="../contact.html">Kontakt</a>
 </nav>
@@ -178,17 +178,17 @@ t<sub>HIGH</sub> = 0.693 × (R1 + R2) × C &nbsp;·&nbsp; t<sub>LOW</sub> = 0.69
 <li><a href="../roof-pitch-calculator/">Kalkulator nagiba krova</a></li>
 <li><a href="../stairs-calculator/">Kalkulator stepenica</a></li></ul></div>
 <div><h4>Više Loona alata</h4><ul>
-<li><a href="https://loonaautomation.github.io/loona-calculators/">Loona Calculators</a></li>
-<li><a href="https://loonaautomation.github.io/loona-qr-codes/">Loona QR Codes</a></li>
-<li><a href="https://loonaautomation.github.io/loona-image-compressor/">Loona Image Compressor</a></li>
-<li><a href="https://loonaautomation.github.io/">Svi Loona alati</a></li></ul></div>
+<li><a href="https://calculators.loonaautomation.com/hr/">Loona Calculators</a></li>
+<li><a href="https://qr.loonaautomation.com/">Loona QR Codes</a></li>
+<li><a href="https://image.loonaautomation.com/">Loona Image Compressor</a></li><li><a href="https://design.loonaautomation.com/hr/">Loona Design Studio</a></li>
+<li><a href="https://loonaautomation.com/hr/">Svi Loona alati</a></li></ul></div>
 <div><h4>Loona Construction Calculators</h4><ul>
 <li><a href="../about.html">O nama</a></li>
 <li><a href="../contact.html">Kontakt</a></li>
 <li><a href="../privacy-policy.html">Pravila privatnosti</a></li>
 <li><a href="../terms.html">Uvjeti korištenja</a></li></ul></div>
 </div>
-<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; a <a href="https://loonaautomation.github.io/">Loona Automation</a> projekt. Besplatni građevinski kalkulatori u metričkim i imperijalnim jedinicama, bez prijave.
+<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; a <a href="https://loonaautomation.com/hr/">Loona Automation</a> projekt. Besplatni građevinski kalkulatori u metričkim i imperijalnim jedinicama, bez prijave.
 Kontakt: <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
 </div></footer>
 <script>
