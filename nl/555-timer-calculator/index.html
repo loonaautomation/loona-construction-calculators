@@ -19,7 +19,7 @@
 <meta name="twitter:title" content="555-timercalculator — Astabiele frequentie & inschakelduur, monostabiele pulsbreedte | Loona Construction Calculators">
 <meta name="twitter:description" content="Gratis 555-timercalculator: de astabiele modus geeft frequentie, inschakelduur en HIGH/LOW-tijden uit R1, R2 en C; de monostabiele modus geeft de pulsbreedte uit R en C — standaardformules 1.44 en 1.1.">
 <meta name="twitter:image" content="https://construction.loonaautomation.com/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona 555-timercalculator","url":"https://construction.loonaautomation.com/nl/555-timer-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona 555-timercalculator","url":"https://construction.loonaautomation.com/nl/555-timer-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/nl/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Waarom kan het standaard astabiele circuit niet onder 50% inschakelduur komen?","acceptedAnswer":{"@type":"Answer","text":"De timingcondensator laadt via R1 + R2, maar ontlaadt alleen via R2, dus de HIGH-tijd is altijd de langste van de twee. De klassieke oplossingen: een diode over R2 zodat de lading hem omzeilt, de uitgang van een ander punt nemen, of de 555 laten volgen door een inverter als je simpelweg de omgekeerde polariteit nodig hebt."}},{"@type":"Question","name":"Welke weerstands- en condensatorbereiken werken goed?","acceptedAnswer":{"@type":"Answer","text":"Houd R1 en R2 ruwweg tussen 1 kΩ en 1 MΩ, en de condensator tussen ongeveer 100 pF (0.0001 µF) en enkele honderden µF. Zeer grote elektrolyten lekken genoeg om lange timings te verpesten; zeer kleine condensatoren worden overspoeld door parasitaire capaciteit op de printplaat."}},{"@type":"Question","name":"Verandert de voedingsspanning de frequentie?","acceptedAnswer":{"@type":"Answer","text":"Bijna helemaal niet — de 555 vergelijkt de condensatorspanning met ⅓ en ⅔ van welke voeding hij ook krijgt, dus de breuken vallen weg. Temperatuur en componenttoleranties (elektrolyten zijn vaak ±20%) zijn in de praktijk veel belangrijker."}},{"@type":"Question","name":"Hoe nauwkeurig zijn deze formules?","acceptedAnswer":{"@type":"Answer","text":"Het zijn de formules uit het gegevensblad (met 1.44 / 0.693 / 1.1) en ze zijn zo nauwkeurig als je componenten: een weerstand van 1% met een filmcondensator van 10% geeft een resultaat van enkele procenten; een elektrolyt van ±20% geeft een resultaat van ±20%. Meet en trim voor precieze timing, of gebruik een timer op kristalbasis."}},{"@type":"Question","name":"Wat is het verschil tussen de bipolaire 555 en de CMOS-versies?","acceptedAnswer":{"@type":"Answer","text":"CMOS-versies (TLC555, LMC555, ICM7555) werken met lager vermogen en hogere frequentie en hebben vriendelijker uitgangsgedrag, maar de timingformules zijn identiek. De bipolaire NE555 kan aan de uitgang ongeveer 200 mA leveren/opnemen; CMOS-types kunnen minder aan — raadpleeg het gegevensblad van de jouwe."}},{"@type":"Question","name":"Kan een 555 een relais of motor rechtstreeks aansturen?","acceptedAnswer":{"@type":"Answer","text":"Een bipolaire 555-uitgang kan tot ongeveer 200 mA aan, genoeg voor een kleine relaisspoel (met een vrijloopdiode erover). Motoren en grotere belastingen hebben een transistor- of MOSFET-trap nodig — de 555 zorgt voor de timing, de transistor voor de kracht."}}]}</script>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -29,7 +29,7 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/nl/"
     },
     {
       "@type": "ListItem",
@@ -130,7 +130,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <div class="brand">Loona <span>Bouwcalculators</span></div>
 <nav>
 <a href="../">Home</a>
-<a href="https://loonaautomation.github.io/">Loona Automation</a>
+<a href="https://loonaautomation.com/nl/">Loona Automation</a>
 <a href="../about.html">Over ons</a>
 <a href="../contact.html">Contact</a>
 </nav>
@@ -178,17 +178,17 @@ t<sub>HIGH</sub> = 0.693 × (R1 + R2) × C &nbsp;·&nbsp; t<sub>LOW</sub> = 0.69
 <li><a href="../roof-pitch-calculator/">Dakhellingcalculator</a></li>
 <li><a href="../stairs-calculator/">Trapcalculator</a></li></ul></div>
 <div><h4>Meer Loona-tools</h4><ul>
-<li><a href="https://loonaautomation.github.io/loona-calculators/">Loona Calculators</a></li>
-<li><a href="https://loonaautomation.github.io/loona-qr-codes/">Loona QR Codes</a></li>
-<li><a href="https://loonaautomation.github.io/loona-image-compressor/">Loona Image Compressor</a></li>
-<li><a href="https://loonaautomation.github.io/">Alle Loona-tools</a></li></ul></div>
+<li><a href="https://calculators.loonaautomation.com/nl/">Loona Calculators</a></li>
+<li><a href="https://qr.loonaautomation.com/">Loona QR Codes</a></li>
+<li><a href="https://image.loonaautomation.com/">Loona Image Compressor</a></li><li><a href="https://design.loonaautomation.com/nl/">Loona Design Studio</a></li>
+<li><a href="https://loonaautomation.com/nl/">Alle Loona-tools</a></li></ul></div>
 <div><h4>Loona Construction Calculators</h4><ul>
 <li><a href="../about.html">Over ons</a></li>
 <li><a href="../contact.html">Contact</a></li>
 <li><a href="../privacy-policy.html">Privacybeleid</a></li>
 <li><a href="../terms.html">Gebruiksvoorwaarden</a></li></ul></div>
 </div>
-<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; a <a href="https://loonaautomation.github.io/">Loona Automation</a> project. Gratis bouwcalculators in metrische en imperiale eenheden, geen registratie.
+<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; a <a href="https://loonaautomation.com/nl/">Loona Automation</a> project. Gratis bouwcalculators in metrische en imperiale eenheden, geen registratie.
 Contact: <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
 </div></footer>
 <script>
