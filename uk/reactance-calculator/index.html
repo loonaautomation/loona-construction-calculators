@@ -19,7 +19,7 @@
 <meta name="twitter:title" content="Калькулятор реактивного опору — ємнісний та індуктивний опір + резонансна частота | Loona Construction Calculators">
 <meta name="twitter:description" content="Безкоштовний калькулятор реактивного опору: частота з ємністю (µF) дає ємнісний опір Xc, з індуктивністю (mH) — індуктивний опір Xl; введіть обидва — для сумарного реактивного опору та резонансної частоти LC-контуру.">
 <meta name="twitter:image" content="https://construction.loonaautomation.com/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Калькулятор реактивного опору Loona","url":"https://construction.loonaautomation.com/uk/reactance-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Калькулятор реактивного опору Loona","url":"https://construction.loonaautomation.com/uk/reactance-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/uk/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Яка різниця між реактивним опором і опором?","acceptedAnswer":{"@type":"Answer","text":"Обидва вимірюються в омах і обидва протидіють струму, але опір перетворює електричну енергію на тепло, тоді як ідеальна реактивність запасає енергію (в електричному чи магнітному полі) і повертає її кожного циклу. У реальному колі змінного струму вони поєднуються як імпеданс, Z = √(R² + X²)."}},{"@type":"Question","name":"Чому конденсатор блокує постійний струм, але пропускає змінний?","acceptedAnswer":{"@type":"Answer","text":"За постійного струму (f = 0) формула дає Xc = нескінченність — зарядившись, конденсатор не пропускає струм. Зі зростанням частоти конденсатор заряджається й розряджається дедалі швидше, тож його ефективний опір падає до нуля. Саме тому конденсатори передають звук між каскадами підсилювача, блокуючи їхні різні постійні напруги."}},{"@type":"Question","name":"Що відбувається на резонансній частоті?","acceptedAnswer":{"@type":"Answer","text":"У послідовному LC-колі реактивні опори компенсують один одного, і лише опір обмежує струм — струм різко сягає максимуму. У паралельному LC-колі відбувається протилежне, і максимуму сягає повний опір. Тюнери, фільтри, індукційні нагрівачі та металошукачі — усі використовують одну з цих двох поведінок."}},{"@type":"Question","name":"Як працювати зі значеннями nF, pF або µH?","acceptedAnswer":{"@type":"Answer","text":"Спочатку переведіть: 1 µF = 1,000 nF = 1,000,000 pF, тож 10 nF = 0.01 µF. Для індуктивності 1 mH = 1,000 µH, тож 100 µH = 0.1 mH. Введіть переведене значення в поля µF / mH."}},{"@type":"Question","name":"Чи пояснює реактивність коефіцієнт потужності двигуна?","acceptedAnswer":{"@type":"Answer","text":"Переважно так: обмотки двигуна є котушками індуктивності, тож його струм відстає від напруги — це відставання і є історією коефіцієнта потужності, яку розповідає калькулятор коефіцієнта потужності. Конденсатори навмисно додають, щоб компенсувати індуктивний опір на частоті живлення."}},{"@type":"Question","name":"Чи є реальні конденсатори й котушки індуктивності ідеальними?","acceptedAnswer":{"@type":"Answer","text":"Ні — реальні деталі додають еквівалентний послідовний опір (ESR), а котушки індуктивності мають опір обмотки й втрати в осерді. Для чорнових прикидок і більшості робіт першого наближення ідеальні формули тут є стандартною відправною точкою."}}]}</script>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -29,7 +29,7 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/uk/"
     },
     {
       "@type": "ListItem",
@@ -130,7 +130,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <div class="brand">Loona <span>Будівельні калькулятори</span></div>
 <nav>
 <a href="../">Головна</a>
-<a href="https://loonaautomation.github.io/">Loona Automation</a>
+<a href="https://loonaautomation.com/uk/">Loona Automation</a>
 <a href="../about.html">Про нас</a>
 <a href="../contact.html">Контакти</a>
 </nav>
@@ -178,17 +178,17 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <li><a href="../roof-pitch-calculator/">Калькулятор ухилу даху</a></li>
 <li><a href="../stairs-calculator/">Калькулятор сходів</a></li></ul></div>
 <div><h4>Більше інструментів Loona</h4><ul>
-<li><a href="https://loonaautomation.github.io/loona-calculators/">Калькулятори Loona</a></li>
-<li><a href="https://loonaautomation.github.io/loona-qr-codes/">QR-коди Loona</a></li>
-<li><a href="https://loonaautomation.github.io/loona-image-compressor/">Стискач зображень Loona</a></li>
-<li><a href="https://loonaautomation.github.io/">Усі інструменти Loona</a></li></ul></div>
+<li><a href="https://calculators.loonaautomation.com/uk/">Калькулятори Loona</a></li>
+<li><a href="https://qr.loonaautomation.com/">QR-коди Loona</a></li>
+<li><a href="https://image.loonaautomation.com/">Стискач зображень Loona</a></li><li><a href="https://design.loonaautomation.com/uk/">Loona Design Studio</a></li>
+<li><a href="https://loonaautomation.com/uk/">Усі інструменти Loona</a></li></ul></div>
 <div><h4>Будівельні калькулятори Loona</h4><ul>
 <li><a href="../about.html">Про нас</a></li>
 <li><a href="../contact.html">Контакти</a></li>
 <li><a href="../privacy-policy.html">Політика конфіденційності</a></li>
 <li><a href="../terms.html">Умови використання</a></li></ul></div>
 </div>
-<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; <a href="https://loonaautomation.github.io/">Loona Automation</a> проєкт. Безкоштовні будівельні калькулятори в метричних та імперських одиницях, без реєстрації.
+<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; <a href="https://loonaautomation.com/uk/">Loona Automation</a> проєкт. Безкоштовні будівельні калькулятори в метричних та імперських одиницях, без реєстрації.
 Контакти: <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
 </div></footer>
 <script>

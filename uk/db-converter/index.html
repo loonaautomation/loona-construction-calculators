@@ -19,7 +19,7 @@
 <meta name="twitter:title" content="Конвертер дБ — відношення потужності й напруги в децибели, дБм у мВт і вати | Loona Construction Calculators">
 <meta name="twitter:description" content="Безкоштовний конвертер децибелів: відношення потужностей і напруг у дБ із власною опорною величиною, дБм у мілівати й вати, а також потужність назад у дБм і дБВт — формули та розв’язані приклади.">
 <meta name="twitter:image" content="https://construction.loonaautomation.com/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Конвертер дБ Loona","url":"https://construction.loonaautomation.com/uk/db-converter/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Конвертер дБ Loona","url":"https://construction.loonaautomation.com/uk/db-converter/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/uk/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Чому є дві формули — 10 log і 20 log?","acceptedAnswer":{"@type":"Answer","text":"Децибели визначаються за потужністю. Відношення потужностей використовують 10 × log. Оскільки потужність пропорційна квадрату напруги (за того самого імпедансу), квадрат перетворюється на коефіцієнт два в логарифмі — звідси 20 × log для відношень напруги й струму. Плутанина між ними — найпоширеніша помилка з dB."}},{"@type":"Question","name":"Що таке дБм і чим він відрізняється від звичайного дБ?","acceptedAnswer":{"@type":"Answer","text":"Звичайний дБ — це відношення, йому потрібне «порівняно з чим». дБм фіксує опору на 1 milliwatt, тож виражає абсолютну потужність: передавач на +30 dBm видає 1 W; прийнятий сигнал на −90 dBm — це мільярдна частка мілівата. дБВт робить те саме відносно 1 W."}},{"@type":"Question","name":"Що означає від’ємне значення дБ або дБм?","acceptedAnswer":{"@type":"Answer","text":"Від’ємне співвідношення в dB означає, що значення менше за своє опорне (половина потужності = −3.01 dB). Від’ємне значення dBm означає потужність нижче 1 mW — це нормально й очікувано для прийнятих радіосигналів, які зазвичай становлять від −70 до −110 dBm."}},{"@type":"Question","name":"Як поєднуються підсилення підсилювача в дБ?","acceptedAnswer":{"@type":"Answer","text":"Вони додаються — у цьому й суть логарифмів. Передпідсилювач із +20 dB, за яким іде підсилювач потужності з +26 dB, дає загалом +46 dB; кабель із втратою 3 dB віднімає 3. Робота в дБ перетворює ланцюжок множень на просте додавання й віднімання."}},{"@type":"Question","name":"Чи завжди чинне правило відношення напруг?","acceptedAnswer":{"@type":"Answer","text":"Лише коли обидві напруги виміряно на одному й тому самому повному опорі — що справджується всередині більшості аудіо- й радіочастотних ланцюгів. Порівняння напруги в точці 50 Ω із напругою в точці 600 Ω лише за 20 log спотворює відношення потужностей; перераховуйте через потужність, коли опори різняться."}},{"@type":"Question","name":"Як дБ співвідносяться з рівнями звуку, які наводять у характеристиках?","acceptedAnswer":{"@type":"Answer","text":"Рівень звукового тиску використовує dB SPL відносно 20 µPa (поріг чутності), із «напруговим» 20 log, бо це відношення тисків. Цей конвертер працює з електричними відношеннями та дБм; SPL — та сама математика з іншою фіксованою опорою."}}]}</script>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -29,7 +29,7 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/uk/"
     },
     {
       "@type": "ListItem",
@@ -130,7 +130,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <div class="brand">Loona <span>Будівельні калькулятори</span></div>
 <nav>
 <a href="../">Головна</a>
-<a href="https://loonaautomation.github.io/">Loona Automation</a>
+<a href="https://loonaautomation.com/uk/">Loona Automation</a>
 <a href="../about.html">Про нас</a>
 <a href="../contact.html">Контакти</a>
 </nav>
@@ -179,17 +179,17 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <li><a href="../roof-pitch-calculator/">Калькулятор ухилу даху</a></li>
 <li><a href="../stairs-calculator/">Калькулятор сходів</a></li></ul></div>
 <div><h4>Більше інструментів Loona</h4><ul>
-<li><a href="https://loonaautomation.github.io/loona-calculators/">Калькулятори Loona</a></li>
-<li><a href="https://loonaautomation.github.io/loona-qr-codes/">QR-коди Loona</a></li>
-<li><a href="https://loonaautomation.github.io/loona-image-compressor/">Стискач зображень Loona</a></li>
-<li><a href="https://loonaautomation.github.io/">Усі інструменти Loona</a></li></ul></div>
+<li><a href="https://calculators.loonaautomation.com/uk/">Калькулятори Loona</a></li>
+<li><a href="https://qr.loonaautomation.com/">QR-коди Loona</a></li>
+<li><a href="https://image.loonaautomation.com/">Стискач зображень Loona</a></li><li><a href="https://design.loonaautomation.com/uk/">Loona Design Studio</a></li>
+<li><a href="https://loonaautomation.com/uk/">Усі інструменти Loona</a></li></ul></div>
 <div><h4>Будівельні калькулятори Loona</h4><ul>
 <li><a href="../about.html">Про нас</a></li>
 <li><a href="../contact.html">Контакти</a></li>
 <li><a href="../privacy-policy.html">Політика конфіденційності</a></li>
 <li><a href="../terms.html">Умови використання</a></li></ul></div>
 </div>
-<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; <a href="https://loonaautomation.github.io/">Loona Automation</a> проєкт. Безкоштовні будівельні калькулятори в метричних та імперських одиницях, без реєстрації.
+<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; <a href="https://loonaautomation.com/uk/">Loona Automation</a> проєкт. Безкоштовні будівельні калькулятори в метричних та імперських одиницях, без реєстрації.
 Контакти: <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
 </div></footer>
 <script>
