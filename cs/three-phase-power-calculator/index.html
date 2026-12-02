@@ -19,7 +19,7 @@
 <meta name="twitter:title" content="Kalkulačka třífázového výkonu — kW, kVA a kvar z voltů, ampérů a účiníku | Loona Construction Calculators">
 <meta name="twitter:description" content="Bezplatná kalkulačka třífázového výkonu: sdružené napětí, fázový proud a účiník dají činný výkon v kW, zdánlivý výkon v kVA a jalový výkon v kvar pro vyvážené zátěže.">
 <meta name="twitter:image" content="https://construction.loonaautomation.com/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona Kalkulačka třífázového výkonu","url":"https://construction.loonaautomation.com/cs/three-phase-power-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona Kalkulačka třífázového výkonu","url":"https://construction.loonaautomation.com/cs/three-phase-power-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Proč √3 a ne prostě 3?","acceptedAnswer":{"@type":"Answer","text":"Protože sdružené napětí je samo √3krát větší než fázové napětí (400 V = √3 × 230 V). Použití √3 × V(sdružené) × I započítá všechny tři fáze přesně jednou. Pokud omylem použijete 3 × 400 × I, výkon nadhodnotíte o 73%."}},{"@type":"Question","name":"Co když je moje zátěž nevyvážená?","acceptedAnswer":{"@type":"Answer","text":"Pak už jediný výpočet s √3 neplatí — spočítejte každou fázi zvlášť jako jednofázovou zátěž (V mezi fází a nulou × proud této fáze × její PF) a všechny tři sečtěte. Nesymetrie zatěžuje i nulový vodič, který matematika vyvážené zátěže předpokládá jako nečinný."}},{"@type":"Question","name":"Jaký účiník mají třífázové motory?","acceptedAnswer":{"@type":"Answer","text":"Zatížený asynchronní motor obvykle pracuje při 0.8–0.9; při malém zatížení může klesnout na 0.6 nebo níže. Skutečnou hodnotu udává štítek nebo analyzátor kvality sítě — proud se s PF mění hodně, kW mnohem méně."}},{"@type":"Question","name":"Jak jít obráceně — kW na ampéry?","acceptedAnswer":{"@type":"Answer","text":"Upravte: I = kW × 1,000 ÷ (√3 × V × PF). Kalkulačka wattů na ampéry má třífázovou volbu, která dělá přesně toto, a Kalkulačka proudu motoru navrch přidává účinnost motoru."}},{"@type":"Question","name":"Co je kvar jednoduchými slovy?","acceptedAnswer":{"@type":"Answer","text":"Magnetizační výkon, který si motory a transformátory každý cyklus půjčují a vracejí. Nekoná žádnou práci, ale zabírá kapacitu pro přenos proudu — proto jeho korekce kondenzátory (viz Kalkulačka účiníku) uvolňuje kapacitu napájení."}},{"@type":"Question","name":"Je 400 V fázové, nebo sdružené napětí?","acceptedAnswer":{"@type":"Answer","text":"400 V je sdružené napětí; každá fáze má v této soustavě 230 V vůči nulovému vodiči. Tato kalkulačka potřebuje sdruženou hodnotu spolu s fázovým proudem — dvojici, kterou vám dá klešťový měřák a název soustavy."}}]}</script>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -29,7 +29,7 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/"
     },
     {
       "@type": "ListItem",
@@ -130,7 +130,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <div class="brand">Loona <span>Stavební kalkulačky</span></div>
 <nav>
 <a href="../">Domů</a>
-<a href="https://loonaautomation.github.io/">Loona Automation</a>
+<a href="https://loonaautomation.com/">Loona Automation</a>
 <a href="../about.html">O nás</a>
 <a href="../contact.html">Kontakt</a>
 </nav>
@@ -178,17 +178,17 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <li><a href="../roof-pitch-calculator/">Kalkulačka sklonu střechy</a></li>
 <li><a href="../stairs-calculator/">Kalkulačka schodů</a></li></ul></div>
 <div><h4>Další nástroje Loona</h4><ul>
-<li><a href="https://loonaautomation.github.io/loona-calculators/">Loona Calculators</a></li>
-<li><a href="https://loonaautomation.github.io/loona-qr-codes/">Loona QR Codes</a></li>
-<li><a href="https://loonaautomation.github.io/loona-image-compressor/">Loona Image Compressor</a></li>
-<li><a href="https://loonaautomation.github.io/">Všechny nástroje Loona</a></li></ul></div>
+<li><a href="https://calculators.loonaautomation.com/cs/">Loona Calculators</a></li>
+<li><a href="https://qr.loonaautomation.com/">Loona QR Codes</a></li>
+<li><a href="https://image.loonaautomation.com/">Loona Image Compressor</a></li><li><a href="https://design.loonaautomation.com/cs/">Loona Design Studio</a></li>
+<li><a href="https://loonaautomation.com/cs/">Všechny nástroje Loona</a></li></ul></div>
 <div><h4>Loona Construction Calculators</h4><ul>
 <li><a href="../about.html">O nás</a></li>
 <li><a href="../contact.html">Kontakt</a></li>
 <li><a href="../privacy-policy.html">Zásady ochrany osobních údajů</a></li>
 <li><a href="../terms.html">Podmínky použití</a></li></ul></div>
 </div>
-<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; a <a href="https://loonaautomation.github.io/">Loona Automation</a> projekt. Bezplatné stavební kalkulačky v metrických a imperiálních jednotkách, bez registrace.
+<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; a <a href="https://loonaautomation.com/">Loona Automation</a> projekt. Bezplatné stavební kalkulačky v metrických a imperiálních jednotkách, bez registrace.
 Kontakt: <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
 </div></footer>
 <script>
