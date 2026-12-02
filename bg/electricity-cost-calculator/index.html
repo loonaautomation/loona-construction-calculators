@@ -19,7 +19,7 @@
 <meta name="twitter:title" content="Калкулатор за цена на електроенергията — колко струва един уред на ден, месец и година | Loona Construction Calculators">
 <meta name="twitter:description" content="Безплатен калкулатор за цена на електроенергията: ватовете на уреда (или ампери × волта), часовете на ден, дните на месец и цената на kWh дават използваните kWh и цената на ден, месец и година — във всяка валута.">
 <meta name="twitter:image" content="https://construction.loonaautomation.com/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Калкулатор за цена на електроенергията на Loona","url":"https://construction.loonaautomation.com/bg/electricity-cost-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Калкулатор за цена на електроенергията на Loona","url":"https://construction.loonaautomation.com/bg/electricity-cost-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Къде да намеря цената си на kWh?","acceptedAnswer":{"@type":"Answer","text":"На сметката ви за електроенергия: или посочена цена на единица, или разделете общата такса за енергия на консумираните kWh. Включете само таксите за енергия на единица, ако искате чистата цена на работа; постоянните такси и данъците се прилагат независимо дали този уред работи или не."}},{"@type":"Question","name":"Етикетът показва ампери, а не ватове — какво да правя?","acceptedAnswer":{"@type":"Answer","text":"Попълнете амперите и захранващото си напрежение (230 V в по-голямата част на Европа и Пакистан, 120 V в Северна Америка) и оставете калкулаторът да ги умножи: W = A × V. Ако попълните и амперите, и волта, те имат предимство пред полето за ватове."}},{"@type":"Question","name":"Защо реалната ми сметка е по-ниска от оценката за хладилник или климатик?","acceptedAnswer":{"@type":"Answer","text":"Тези уреди работят циклично: компресорът или термостатът включва и изключва товара, така че средната консумация често е 30–70% от номинала. Нагревателите, каните, помпите и осветлението, напротив, консумират близо до номиналните си ватове, когато са включени, така че оценката за тях е близка."}},{"@type":"Question","name":"Как да оценя цяла къща или работилница?","acceptedAnswer":{"@type":"Answer","text":"Оценявайте големите товари един по един — отоплението, охлаждането, подгряването на вода, помпите и осветлението обикновено са 80–90% от сметката — и съберете резултатите. Малките постоянно включени товари (рутери, телевизори в режим на готовност) са евтини поотделно, но работят 8,760 часа годишно, така че проверете и тях."}},{"@type":"Question","name":"Работи ли това за всяка държава и валута?","acceptedAnswer":{"@type":"Answer","text":"Да. Изчисленията са едни и същи навсякъде, а резултатите са в каквато валута е цената ви на kWh — долари, паундове, евро, рупии. (За пълната домакинска сметка на Пакистан по тарифни стъпала използвайте инструмента за сметка за електроенергия на Loona Calculators, свързан в раздела с формулите.)"}},{"@type":"Question","name":"Какво е kWh с прости думи?","acceptedAnswer":{"@type":"Answer","text":"Работата на уред 1,000 W за 1 час изразходва 1 kWh. На крушка 100 W ѝ трябват 10 часа, за да изразходва същия 1 kWh — затова цената се определя от ватове × часове, а не само от ватовете."}}]}</script>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -29,7 +29,7 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/"
     },
     {
       "@type": "ListItem",
@@ -130,7 +130,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <div class="brand">Loona <span>Строителни калкулатори</span></div>
 <nav>
 <a href="../">Начало</a>
-<a href="https://loonaautomation.github.io/">Loona Automation</a>
+<a href="https://loonaautomation.com/">Loona Automation</a>
 <a href="../about.html">За нас</a>
 <a href="../contact.html">Контакти</a>
 </nav>
@@ -154,7 +154,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <strong>Енергия на ден (kWh)</strong> = Ватове ÷ 1,000 × Часове на ден<br>
 <strong>Енергия на месец</strong> = kWh на ден × Дни в месеца &nbsp;·&nbsp; <strong>Енергия на година</strong> = kWh на месец × 12<br>
 <strong>Цена</strong> = kWh × Цена за kWh</p>
-<p>Един киловатчас е един киловат, работещ един час — това е единицата, в която се изчислява сметката ви. Това е общ инструмент за цена на работа на уреди за всяка държава и валута. За пълна домакинска сметка в Пакистан, включително тарифните стъпала, данъците и надбавките, които се прилагат там, използвайте специалния <a href="https://loonaautomation.github.io/loona-calculators/electricity-bill-calculator/">Калкулатор за сметка за електроенергия в Пакистан в Loona Calculators</a> вместо това — различен инструмент за различна задача.</p>
+<p>Един киловатчас е един киловат, работещ един час — това е единицата, в която се изчислява сметката ви. Това е общ инструмент за цена на работа на уреди за всяка държава и валута. За пълна домакинска сметка в Пакистан, включително тарифните стъпала, данъците и надбавките, които се прилагат там, използвайте специалния <a href="https://calculators.loonaautomation.com/bg/electricity-bill-calculator/">Калкулатор за сметка за електроенергия в Пакистан в Loona Calculators</a> вместо това — различен инструмент за различна задача.</p>
 <h3>Решен пример</h3>
 <div class="exbox">Отоплителен уред: 1,500 W, 4 h/ден, 30 дни/месец, цена 0.30 на kWh. Енергия на ден = 1,500 ÷ 1,000 × 4 = <strong>6 kWh</strong>. На месец = 6 × 30 = <strong>180 kWh</strong>. Разход на месец = 180 × 0.30 = <strong>54.00</strong>; на ден = 6 × 0.30 = 1.80; на година = 180 × 12 = 2,160 kWh на стойност 648.00.</div>
 
@@ -179,17 +179,17 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <li><a href="../roof-pitch-calculator/">Калкулатор за наклон на покрива</a></li>
 <li><a href="../stairs-calculator/">Калкулатор за стълби</a></li></ul></div>
 <div><h4>Още инструменти на Loona</h4><ul>
-<li><a href="https://loonaautomation.github.io/loona-calculators/">Loona Calculators</a></li>
-<li><a href="https://loonaautomation.github.io/loona-qr-codes/">Loona QR Codes</a></li>
-<li><a href="https://loonaautomation.github.io/loona-image-compressor/">Loona Image Compressor</a></li>
-<li><a href="https://loonaautomation.github.io/">Всички инструменти на Loona</a></li></ul></div>
+<li><a href="https://calculators.loonaautomation.com/bg/">Loona Calculators</a></li>
+<li><a href="https://qr.loonaautomation.com/">Loona QR Codes</a></li>
+<li><a href="https://image.loonaautomation.com/">Loona Image Compressor</a></li><li><a href="https://design.loonaautomation.com/bg/">Loona Design Studio</a></li>
+<li><a href="https://loonaautomation.com/bg/">Всички инструменти на Loona</a></li></ul></div>
 <div><h4>Loona Construction Calculators</h4><ul>
 <li><a href="../about.html">За нас</a></li>
 <li><a href="../contact.html">Контакти</a></li>
 <li><a href="../privacy-policy.html">Политика за поверителност</a></li>
 <li><a href="../terms.html">Условия за ползване</a></li></ul></div>
 </div>
-<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; проект на <a href="https://loonaautomation.github.io/">Loona Automation</a> . Безплатни строителни калкулатори в метрични и имперски единици, без регистрация.
+<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; проект на <a href="https://loonaautomation.com/">Loona Automation</a> . Безплатни строителни калкулатори в метрични и имперски единици, без регистрация.
 Контакти: <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
 </div></footer>
 <script>
