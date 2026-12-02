@@ -19,7 +19,7 @@
 <meta name="twitter:title" content="מחשבון טיימר 555 — תדר אסטבילי ומחזור עבודה, רוחב פולס מונוסטבילי | Loona Construction Calculators">
 <meta name="twitter:description" content="מחשבון טיימר 555 חינמי: מצב אסטבילי נותן תדר, מחזור עבודה וזמני HIGH/LOW מ-R1, R2 ו-C; מצב מונוסטבילי נותן את רוחב הפולס מ-R ו-C — נוסחאות 1.44 ו-1.1 סטנדרטיות.">
 <meta name="twitter:image" content="https://construction.loonaautomation.com/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona מחשבון טיימר 555","url":"https://construction.loonaautomation.com/he/555-timer-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona מחשבון טיימר 555","url":"https://construction.loonaautomation.com/he/555-timer-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"למה מעגל האסטבילי הסטנדרטי לא יכול לרדת מתחת ל-50% מחזור עבודה?","acceptedAnswer":{"@type":"Answer","text":"קבל התזמון נטען דרך R1 + R2 אך מתפרק דרך R2 בלבד, כך שזמן ה-HIGH תמיד הארוך מבין השניים. התיקונים הקלאסיים: דיודה על פני R2 כדי שהטעינה תעקוף אותה, לקיחת המוצא מנקודה אחרת, או הוספת מהפך אחרי ה-555 אם פשוט צריך את הקוטביות ההפוכה."}},{"@type":"Question","name":"אילו טווחי נגד וקבל עובדים היטב?","acceptedAnswer":{"@type":"Answer","text":"שמרו על R1 ו-R2 בערך בין 1 kΩ ל-1 MΩ, והקבל בין כ-100 pF (0.0001 µF) לכמה מאות µF. אלקטרוליטיים גדולים מאוד דולפים מספיק כדי להרוס תזמונים ארוכים; קבלים קטנים מאוד מוצפים על ידי קיבול תועה על הלוח."}},{"@type":"Question","name":"האם מתח האספקה משנה את התדר?","acceptedAnswer":{"@type":"Answer","text":"כמעט בכלל לא — ה-555 משווה את מתח הקבל כנגד ⅓ ו-⅔ מכל אספקה שניתנת לו, כך שהשברים מתבטלים. טמפרטורה וסבולות רכיבים (אלקטרוליטיים הם לרוב ±20%) חשובות הרבה יותר בפועל."}},{"@type":"Question","name":"כמה מדויקות הנוסחאות האלו?","acceptedAnswer":{"@type":"Answer","text":"הן נוסחאות גיליון הנתונים (באמצעות 1.44 / 0.693 / 1.1) ומדויקות כמרכיבים שלכם: נגד של 1% עם קבל סרט של 10% נותן תוצאה של אחוזים בודדים; אלקטרוליטי של ±20% נותן תוצאה של ±20%. לתזמון מדויק, מדדו וכווננו, או השתמשו בטיימר מבוסס גביש."}},{"@type":"Question","name":"מה ההבדל בין גרסאות ה-555 הביפולרית ל-CMOS?","acceptedAnswer":{"@type":"Answer","text":"גרסאות CMOS (TLC555, LMC555, ICM7555) רצות בהספק נמוך יותר ובתדר גבוה יותר ויש להן התנהגות מוצא עדינה יותר, אך נוסחאות התזמון זהות. ה-NE555 הדו-קוטבי יכול לספק/לשאוב כ-200 mA במוצא; סוגי CMOS מצליחים פחות — בדקו את גיליון הנתונים שלכם."}},{"@type":"Question","name":"האם 555 יכול להניע ממסר או מנוע ישירות?","acceptedAnswer":{"@type":"Answer","text":"יציאת 555 דו-קוטבית מטפלת בעד כ-200 mA, מספיק לסליל ממסר קטן (עם דיודת הגנה במקביל אליו). מנועים ועומסים גדולים יותר צריכים דרגת טרנזיסטור או MOSFET — ה-555 מספק את התזמון, הטרנזיסטור מספק את הכוח."}}]}</script>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -29,7 +29,7 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/"
     },
     {
       "@type": "ListItem",
@@ -130,7 +130,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <div class="brand">Loona <span>מחשבוני בנייה</span></div>
 <nav>
 <a href="../">דף הבית</a>
-<a href="https://loonaautomation.github.io/">Loona Automation</a>
+<a href="https://loonaautomation.com/">Loona Automation</a>
 <a href="../about.html">אודות</a>
 <a href="../contact.html">צור קשר</a>
 </nav>
@@ -178,17 +178,17 @@ t<sub>גבוה</sub> = 0.693 × (R1 + R2) × C &nbsp;·&nbsp; t<sub>נמוך</su
 <li><a href="../roof-pitch-calculator/">מחשבון שיפוע גג</a></li>
 <li><a href="../stairs-calculator/">מחשבון מדרגות</a></li></ul></div>
 <div><h4>עוד כלי Loona</h4><ul>
-<li><a href="https://loonaautomation.github.io/loona-calculators/">Loona Calculators</a></li>
-<li><a href="https://loonaautomation.github.io/loona-qr-codes/">Loona QR Codes</a></li>
-<li><a href="https://loonaautomation.github.io/loona-image-compressor/">Loona Image Compressor</a></li>
-<li><a href="https://loonaautomation.github.io/">כל כלי Loona</a></li></ul></div>
+<li><a href="https://calculators.loonaautomation.com/he/">Loona Calculators</a></li>
+<li><a href="https://qr.loonaautomation.com/">Loona QR Codes</a></li>
+<li><a href="https://image.loonaautomation.com/">Loona Image Compressor</a></li><li><a href="https://design.loonaautomation.com/he/">Loona Design Studio</a></li>
+<li><a href="https://loonaautomation.com/he/">כל כלי Loona</a></li></ul></div>
 <div><h4>Loona Construction Calculators</h4><ul>
 <li><a href="../about.html">אודות</a></li>
 <li><a href="../contact.html">צור קשר</a></li>
 <li><a href="../privacy-policy.html">מדיניות פרטיות</a></li>
 <li><a href="../terms.html">תנאי שימוש</a></li></ul></div>
 </div>
-<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; פרויקט של <a href="https://loonaautomation.github.io/">Loona Automation</a> פרויקט. מחשבוני בנייה בחינם ביחידות מטריות ואימפריאליות, ללא הרשמה.
+<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; פרויקט של <a href="https://loonaautomation.com/">Loona Automation</a> פרויקט. מחשבוני בנייה בחינם ביחידות מטריות ואימפריאליות, ללא הרשמה.
 צור קשר: <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
 </div></footer>
 <script>
