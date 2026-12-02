@@ -19,7 +19,7 @@
 <meta name="twitter:title" content="Υπολογιστής Χρονοδιακόπτη 555 — Συχνότητα & Κύκλος Εργασίας Ασταθούς, Πλάτος Παλμού Μονοσταθούς | Loona Construction Calculators">
 <meta name="twitter:description" content="Δωρεάν υπολογιστής χρονοδιακόπτη 555: η ασταθής λειτουργία δίνει συχνότητα, κύκλο εργασίας και χρόνους HIGH/LOW από R1, R2 και C· η μονοσταθής λειτουργία δίνει το πλάτος παλμού από R και C — τυπικοί τύποι 1.44 και 1.1.">
 <meta name="twitter:image" content="https://construction.loonaautomation.com/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona Υπολογιστής Χρονοδιακόπτη 555","url":"https://construction.loonaautomation.com/el/555-timer-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona Υπολογιστής Χρονοδιακόπτη 555","url":"https://construction.loonaautomation.com/el/555-timer-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Γιατί το τυπικό ασταθές κύκλωμα δεν μπορεί να πέσει κάτω από 50% κύκλο λειτουργίας;","acceptedAnswer":{"@type":"Answer","text":"Ο πυκνωτής χρονισμού φορτίζεται μέσω R1 + R2 αλλά εκφορτίζεται μόνο μέσω R2, οπότε ο χρόνος HIGH είναι πάντα ο μεγαλύτερος από τους δύο. Οι κλασικές λύσεις: μια δίοδος παράλληλα με την R2 ώστε η φόρτιση να την παρακάμπτει, λήψη της εξόδου από διαφορετικό σημείο, ή ακολούθηση του 555 με αναστροφέα αν απλώς χρειάζεστε την αντίθετη πολικότητα."}},{"@type":"Question","name":"Ποιες περιοχές αντιστάσεων και πυκνωτών δουλεύουν καλά;","acceptedAnswer":{"@type":"Answer","text":"Κρατήστε τα R1 και R2 περίπου μεταξύ 1 kΩ και 1 MΩ, και τον πυκνωτή μεταξύ περίπου 100 pF (0.0001 µF) και μερικών εκατοντάδων µF. Πολύ μεγάλοι ηλεκτρολυτικοί διαρρέουν αρκετά ώστε να χαλάσουν μακρούς χρονισμούς· πολύ μικροί πυκνωτές πνίγονται από παράσιτη χωρητικότητα στην πλακέτα."}},{"@type":"Question","name":"Αλλάζει η τάση τροφοδοσίας τη συχνότητα;","acceptedAnswer":{"@type":"Answer","text":"Σχεδόν καθόλου — το 555 συγκρίνει την τάση του πυκνωτή με το ⅓ και ⅔ οποιασδήποτε τροφοδοσίας του δίνεται, οπότε τα κλάσματα ακυρώνονται. Η θερμοκρασία και οι ανοχές εξαρτημάτων (οι ηλεκτρολυτικοί είναι συχνά ±20%) έχουν πολύ μεγαλύτερη σημασία στην πράξη."}},{"@type":"Question","name":"Πόσο ακριβείς είναι αυτοί οι τύποι;","acceptedAnswer":{"@type":"Answer","text":"Είναι οι τύποι των φύλλων δεδομένων (με 1.44 / 0.693 / 1.1) και είναι τόσο ακριβείς όσο τα εξαρτήματά σας: μια αντίσταση 1% με πυκνωτή φιλμ 10% δίνει αποτέλεσμα μερικών τοις εκατό· ένας ηλεκτρολυτικός ±20% δίνει αποτέλεσμα ±20%. Για χρονισμό ακριβείας, μετρήστε και ρυθμίστε, ή χρησιμοποιήστε χρονιστή με βάση κρύσταλλο."}},{"@type":"Question","name":"Ποια είναι η διαφορά ανάμεσα στις διπολικές εκδόσεις 555 και τις εκδόσεις CMOS;","acceptedAnswer":{"@type":"Answer","text":"Οι εκδόσεις CMOS (TLC555, LMC555, ICM7555) λειτουργούν με χαμηλότερη ισχύ και υψηλότερη συχνότητα και έχουν ηπιότερη συμπεριφορά εξόδου, αλλά οι τύποι χρονισμού είναι πανομοιότυποι. Το διπολικό NE555 μπορεί να δώσει/πάρει περίπου 200 mA στην έξοδο· οι τύποι CMOS καταφέρνουν λιγότερο — ελέγξτε το φύλλο δεδομένων για το δικό σας."}},{"@type":"Question","name":"Μπορεί ένα 555 να οδηγήσει ρελέ ή κινητήρα απευθείας;","acceptedAnswer":{"@type":"Answer","text":"Μια διπολική έξοδος 555 αντέχει έως περίπου 200 mA, αρκετά για ένα μικρό πηνίο ρελέ (με δίοδο ελεύθερης ροής στα άκρα του). Κινητήρες και μεγαλύτερα φορτία χρειάζονται στάδιο τρανζίστορ ή MOSFET — το 555 παρέχει το χρονισμό, το τρανζίστορ παρέχει τη δύναμη."}}]}</script>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -29,7 +29,7 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/"
     },
     {
       "@type": "ListItem",
@@ -130,7 +130,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <div class="brand">Loona <span>Υπολογιστές Κατασκευών</span></div>
 <nav>
 <a href="../">Αρχική</a>
-<a href="https://loonaautomation.github.io/">Loona Automation</a>
+<a href="https://loonaautomation.com/">Loona Automation</a>
 <a href="../about.html">Σχετικά με εμάς</a>
 <a href="../contact.html">Επικοινωνία</a>
 </nav>
@@ -178,17 +178,17 @@ t<sub>HIGH</sub> = 0.693 × (R1 + R2) × C &nbsp;·&nbsp; t<sub>LOW</sub> = 0.69
 <li><a href="../roof-pitch-calculator/">Υπολογιστής Κλίσης Στέγης</a></li>
 <li><a href="../stairs-calculator/">Υπολογιστής Σκάλας</a></li></ul></div>
 <div><h4>Περισσότερα Εργαλεία Loona</h4><ul>
-<li><a href="https://loonaautomation.github.io/loona-calculators/">Loona Calculators</a></li>
-<li><a href="https://loonaautomation.github.io/loona-qr-codes/">Loona QR Codes</a></li>
-<li><a href="https://loonaautomation.github.io/loona-image-compressor/">Loona Image Compressor</a></li>
-<li><a href="https://loonaautomation.github.io/">Όλα τα Εργαλεία Loona</a></li></ul></div>
+<li><a href="https://calculators.loonaautomation.com/el/">Loona Calculators</a></li>
+<li><a href="https://qr.loonaautomation.com/">Loona QR Codes</a></li>
+<li><a href="https://image.loonaautomation.com/">Loona Image Compressor</a></li><li><a href="https://design.loonaautomation.com/el/">Loona Design Studio</a></li>
+<li><a href="https://loonaautomation.com/el/">Όλα τα Εργαλεία Loona</a></li></ul></div>
 <div><h4>Loona Construction Calculators</h4><ul>
 <li><a href="../about.html">Σχετικά με εμάς</a></li>
 <li><a href="../contact.html">Επικοινωνία</a></li>
 <li><a href="../privacy-policy.html">Πολιτική Απορρήτου</a></li>
 <li><a href="../terms.html">Όροι Χρήσης</a></li></ul></div>
 </div>
-<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; ένα <a href="https://loonaautomation.github.io/">Loona Automation</a> έργο. Δωρεάν υπολογιστές κατασκευών σε μετρικές και αυτοκρατορικές μονάδες, χωρίς εγγραφή.
+<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; ένα <a href="https://loonaautomation.com/">Loona Automation</a> έργο. Δωρεάν υπολογιστές κατασκευών σε μετρικές και αυτοκρατορικές μονάδες, χωρίς εγγραφή.
 Επικοινωνία: <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
 </div></footer>
 <script>

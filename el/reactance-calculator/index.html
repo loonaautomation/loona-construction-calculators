@@ -19,7 +19,7 @@
 <meta name="twitter:title" content="Υπολογιστής Αντίδρασης — Χωρητική & Επαγωγική Αντίδραση + Συχνότητα Συντονισμού | Loona Construction Calculators">
 <meta name="twitter:description" content="Δωρεάν υπολογιστής αντίδρασης: συχνότητα με χωρητικότητα (µF) δίνει χωρητική αντίδραση Xc, με αυτεπαγωγή (mH) δίνει επαγωγική αντίδραση Xl — εισαγάγετε και τα δύο για καθαρή αντίδραση και συχνότητα συντονισμού LC.">
 <meta name="twitter:image" content="https://construction.loonaautomation.com/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona Υπολογιστής Αντίδρασης","url":"https://construction.loonaautomation.com/el/reactance-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona Υπολογιστής Αντίδρασης","url":"https://construction.loonaautomation.com/el/reactance-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Ποια είναι η διαφορά ανάμεσα στην αντίδραση και την αντίσταση;","acceptedAnswer":{"@type":"Answer","text":"Και τα δύο μετρώνται σε ohms και τα δύο αντιστέκονται στο ρεύμα, αλλά η αντίσταση μετατρέπει την ηλεκτρική ενέργεια σε θερμότητα, ενώ η ιδανική αντίδραση αποθηκεύει ενέργεια (σε ηλεκτρικό ή μαγνητικό πεδίο) και την επιστρέφει κάθε κύκλο. Σε πραγματικό κύκλωμα AC τα δύο συνδυάζονται ως σύνθετη αντίσταση, Z = √(R² + X²)."}},{"@type":"Question","name":"Γιατί ένας πυκνωτής μπλοκάρει το DC αλλά αφήνει το AC;","acceptedAnswer":{"@type":"Answer","text":"Σε DC (f = 0) ο τύπος δίνει Xc = άπειρο — μόλις φορτιστεί, δεν ρέει ρεύμα. Καθώς η συχνότητα αυξάνεται ο πυκνωτής φορτίζει και εκφορτίζει όλο και γρηγορότερα, οπότε η αποτελεσματική του αντίσταση πέφτει προς το μηδέν. Γι' αυτό οι πυκνωτές συνδέουν ήχο μεταξύ σταδίων ενισχυτή ενώ μπλοκάρουν τις διαφορετικές τάσεις DC τους."}},{"@type":"Question","name":"Τι συμβαίνει στη συχνότητα συντονισμού;","acceptedAnswer":{"@type":"Answer","text":"Σε κύκλωμα LC σε σειρά οι αντιδράσεις ακυρώνονται και μόνο η αντίσταση περιορίζει το ρεύμα — το ρεύμα κορυφώνεται απότομα. Σε παράλληλο κύκλωμα LC συμβαίνει το αντίθετο και η σύνθετη αντίσταση κορυφώνεται. Δέκτες, φίλτρα, επαγωγικοί θερμαντήρες και ανιχνευτές μετάλλων εκμεταλλεύονται όλοι μία από τις δύο συμπεριφορές."}},{"@type":"Question","name":"Πώς χειρίζομαι τιμές nF, pF ή µH;","acceptedAnswer":{"@type":"Answer","text":"Μετατρέψτε πρώτα: 1 µF = 1,000 nF = 1,000,000 pF, οπότε 10 nF = 0.01 µF. Για αυτεπαγωγή, 1 mH = 1,000 µH, οπότε 100 µH = 0.1 mH. Εισαγάγετε τον μετατρεπόμενο αριθμό στα πλαίσια µF / mH."}},{"@type":"Question","name":"Εξηγεί η αντίδραση τον συντελεστή ισχύος κινητήρα;","acceptedAnswer":{"@type":"Answer","text":"Σε μεγάλο βαθμό, ναι: οι περιελίξεις ενός κινητήρα είναι πηνία, οπότε το ρεύμα του υστερεί της τάσης — αυτή η υστέρηση είναι η ιστορία συντελεστή ισχύος που διηγείται ο Υπολογιστής Συντελεστή Ισχύος. Πυκνωτές προστίθενται σκόπιμα για να ακυρώσουν την επαγωγική αντίδραση στη συχνότητα τροφοδοσίας."}},{"@type":"Question","name":"Είναι οι πραγματικοί πυκνωτές και πηνία ιδανικά;","acceptedAnswer":{"@type":"Answer","text":"Όχι — πραγματικά εξαρτήματα προσθέτουν ισοδύναμη αντίσταση σειράς (ESR), και τα πηνία έχουν αντίσταση περιέλιξης και απώλειες πυρήνα. Για πρόχειρους υπολογισμούς και την περισσότερη εργασία πρώτης διέλευσης σχεδιασμού οι ιδανικοί τύποι εδώ είναι το τυπικό σημείο εκκίνησης."}}]}</script>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -29,7 +29,7 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/"
     },
     {
       "@type": "ListItem",
@@ -130,7 +130,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <div class="brand">Loona <span>Υπολογιστές Κατασκευών</span></div>
 <nav>
 <a href="../">Αρχική</a>
-<a href="https://loonaautomation.github.io/">Loona Automation</a>
+<a href="https://loonaautomation.com/">Loona Automation</a>
 <a href="../about.html">Σχετικά με εμάς</a>
 <a href="../contact.html">Επικοινωνία</a>
 </nav>
@@ -178,17 +178,17 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <li><a href="../roof-pitch-calculator/">Υπολογιστής Κλίσης Στέγης</a></li>
 <li><a href="../stairs-calculator/">Υπολογιστής Σκάλας</a></li></ul></div>
 <div><h4>Περισσότερα Εργαλεία Loona</h4><ul>
-<li><a href="https://loonaautomation.github.io/loona-calculators/">Loona Calculators</a></li>
-<li><a href="https://loonaautomation.github.io/loona-qr-codes/">Loona QR Codes</a></li>
-<li><a href="https://loonaautomation.github.io/loona-image-compressor/">Loona Image Compressor</a></li>
-<li><a href="https://loonaautomation.github.io/">Όλα τα Εργαλεία Loona</a></li></ul></div>
+<li><a href="https://calculators.loonaautomation.com/el/">Loona Calculators</a></li>
+<li><a href="https://qr.loonaautomation.com/">Loona QR Codes</a></li>
+<li><a href="https://image.loonaautomation.com/">Loona Image Compressor</a></li><li><a href="https://design.loonaautomation.com/el/">Loona Design Studio</a></li>
+<li><a href="https://loonaautomation.com/el/">Όλα τα Εργαλεία Loona</a></li></ul></div>
 <div><h4>Loona Construction Calculators</h4><ul>
 <li><a href="../about.html">Σχετικά με εμάς</a></li>
 <li><a href="../contact.html">Επικοινωνία</a></li>
 <li><a href="../privacy-policy.html">Πολιτική Απορρήτου</a></li>
 <li><a href="../terms.html">Όροι Χρήσης</a></li></ul></div>
 </div>
-<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; ένα <a href="https://loonaautomation.github.io/">Loona Automation</a> έργο. Δωρεάν υπολογιστές κατασκευών σε μετρικές και αυτοκρατορικές μονάδες, χωρίς εγγραφή.
+<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; ένα <a href="https://loonaautomation.com/">Loona Automation</a> έργο. Δωρεάν υπολογιστές κατασκευών σε μετρικές και αυτοκρατορικές μονάδες, χωρίς εγγραφή.
 Επικοινωνία: <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
 </div></footer>
 <script>

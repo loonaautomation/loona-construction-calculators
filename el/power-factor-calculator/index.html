@@ -19,7 +19,7 @@
 <meta name="twitter:title" content="Υπολογιστής Συντελεστή Ισχύος — PF, kvar, Γωνία Φάσης & Μέγεθος Πυκνωτή Διόρθωσης | Loona Construction Calculators">
 <meta name="twitter:description" content="Δωρεάν υπολογιστής συντελεστή ισχύος: πραγματική ισχύς (kW) και φαινόμενη ισχύς (kVA) δίνουν συντελεστή ισχύος, άεργη ισχύ σε kvar, γωνία φάσης — και τα kvar πυκνωτή που χρειάζονται για διόρθωση σε PF στόχο.">
 <meta name="twitter:image" content="https://construction.loonaautomation.com/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona Υπολογιστής Συντελεστή Ισχύος","url":"https://construction.loonaautomation.com/el/power-factor-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona Υπολογιστής Συντελεστή Ισχύος","url":"https://construction.loonaautomation.com/el/power-factor-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Τι είναι ένας καλός συντελεστής ισχύος;","acceptedAnswer":{"@type":"Answer","text":"1.0 είναι τέλειο και τυπικό των ωμικών φορτίων. 0.95 ή καλύτερο είναι ο συνήθης στόχος για βιομηχανικές εγκαταστάσεις· πολλές εταιρείες κοινής ωφέλειας αρχίζουν να επιβάλλουν κυρώσεις κάτω από 0.9 ή 0.95 στα εμπορικά τιμολόγια. Μικροί κινητήρες με ελαφρύ φορτίο μπορεί να πέσουν στο 0.6–0.7."}},{"@type":"Question","name":"Γιατί ένας χαμηλός συντελεστής ισχύος κοστίζει χρήματα;","acceptedAnswer":{"@type":"Answer","text":"Η παροχή, τα καλώδια και ο μετασχηματιστής μεταφέρουν ρεύμα ανάλογα με τα kVA, όχι τα kW. Με PF 0.8 ένα φορτίο 100 kW χρειάζεται την υποδομή ενός φορτίου 125 kVA — περισσότερες απώλειες, μεγαλύτερο εξοπλισμό, και συχνά ρητή χρέωση χαμηλού PF στους εμπορικούς λογαριασμούς."}},{"@type":"Question","name":"Πώς βρίσκω τα kVA μου αν ξέρω μόνο volts και amps;","acceptedAnswer":{"@type":"Answer","text":"Μονοφασικό: kVA = V × A ÷ 1,000. Τριφασικό: kVA = √3 × V(γραμμή-γραμμή) × A ÷ 1,000. Ο Υπολογιστής kVA σε Αμπέρ κάνει τους ίδιους υπολογισμούς αντίστροφα."}},{"@type":"Question","name":"Μπορεί ένας πυκνωτής πραγματικά να το διορθώσει;","acceptedAnswer":{"@type":"Answer","text":"Ναι — τα επαγωγικά φορτία (κινητήρες, μετασχηματιστές, στραγγαλιστικά πηνία φθορισμού) καταναλώνουν άεργο ισχύ με υστέρηση, και οι πυκνωτές τροφοδοτούν άεργο ισχύ με προπορεία. Σωστά διαστασιολογημένες, αυτόματα ελεγχόμενες συστοιχίες πυκνωτών είναι τυπικός βιομηχανικός εξοπλισμός. Πρέπει να καθορίζονται σωστά: η υπερδιόρθωση μπορεί να προκαλέσει δικά της προβλήματα, και οι αρμονικές μπορεί να χρειάζονται αποσυντονισμένους αντιδραστήρες."}},{"@type":"Question","name":"Έχει σημασία ο συντελεστής ισχύος στο σπίτι;","acceptedAnswer":{"@type":"Answer","text":"Οι λογαριασμοί για σπίτια χρεώνονται σχεδόν παντού σε kWh (πραγματική ενέργεια), οπότε ένα κακό PF σας κοστίζει λίγο άμεσα — αν και το επιπλέον ρεύμα εξακολουθεί να θερμαίνει την καλωδίωσή σας. Έχει μεγαλύτερη σημασία για επιχειρήσεις σε τιμολόγια kVA ή ζήτησης."}},{"@type":"Question","name":"Είναι ο συντελεστής ισχύος το ίδιο με την απόδοση;","acceptedAnswer":{"@type":"Answer","text":"Όχι. Η απόδοση είναι χρήσιμη έξοδος ÷ ηλεκτρική είσοδος (τα kW άξονα κινητήρα ÷ τα ηλεκτρικά kW του). Ο συντελεστής ισχύος είναι πραγματική ÷ φαινόμενη ισχύς στην είσοδο. Ένας κινητήρας μπορεί να είναι 90% αποδοτικός και να έχει ακόμα συντελεστή ισχύος 0.8."}}]}</script>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -29,7 +29,7 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/"
     },
     {
       "@type": "ListItem",
@@ -130,7 +130,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <div class="brand">Loona <span>Υπολογιστές Κατασκευών</span></div>
 <nav>
 <a href="../">Αρχική</a>
-<a href="https://loonaautomation.github.io/">Loona Automation</a>
+<a href="https://loonaautomation.com/">Loona Automation</a>
 <a href="../about.html">Σχετικά με εμάς</a>
 <a href="../contact.html">Επικοινωνία</a>
 </nav>
@@ -178,17 +178,17 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <li><a href="../roof-pitch-calculator/">Υπολογιστής Κλίσης Στέγης</a></li>
 <li><a href="../stairs-calculator/">Υπολογιστής Σκάλας</a></li></ul></div>
 <div><h4>Περισσότερα Εργαλεία Loona</h4><ul>
-<li><a href="https://loonaautomation.github.io/loona-calculators/">Loona Calculators</a></li>
-<li><a href="https://loonaautomation.github.io/loona-qr-codes/">Loona QR Codes</a></li>
-<li><a href="https://loonaautomation.github.io/loona-image-compressor/">Loona Image Compressor</a></li>
-<li><a href="https://loonaautomation.github.io/">Όλα τα Εργαλεία Loona</a></li></ul></div>
+<li><a href="https://calculators.loonaautomation.com/el/">Loona Calculators</a></li>
+<li><a href="https://qr.loonaautomation.com/">Loona QR Codes</a></li>
+<li><a href="https://image.loonaautomation.com/">Loona Image Compressor</a></li><li><a href="https://design.loonaautomation.com/el/">Loona Design Studio</a></li>
+<li><a href="https://loonaautomation.com/el/">Όλα τα Εργαλεία Loona</a></li></ul></div>
 <div><h4>Loona Construction Calculators</h4><ul>
 <li><a href="../about.html">Σχετικά με εμάς</a></li>
 <li><a href="../contact.html">Επικοινωνία</a></li>
 <li><a href="../privacy-policy.html">Πολιτική Απορρήτου</a></li>
 <li><a href="../terms.html">Όροι Χρήσης</a></li></ul></div>
 </div>
-<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; ένα <a href="https://loonaautomation.github.io/">Loona Automation</a> έργο. Δωρεάν υπολογιστές κατασκευών σε μετρικές και αυτοκρατορικές μονάδες, χωρίς εγγραφή.
+<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; ένα <a href="https://loonaautomation.com/">Loona Automation</a> έργο. Δωρεάν υπολογιστές κατασκευών σε μετρικές και αυτοκρατορικές μονάδες, χωρίς εγγραφή.
 Επικοινωνία: <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
 </div></footer>
 <script>

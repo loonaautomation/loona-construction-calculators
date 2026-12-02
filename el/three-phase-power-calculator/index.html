@@ -19,7 +19,7 @@
 <meta name="twitter:title" content="Υπολογιστής Τριφασικής Ισχύος — kW, kVA & kvar από Volt, Αμπέρ & Συντελεστή Ισχύος | Loona Construction Calculators">
 <meta name="twitter:description" content="Δωρεάν υπολογιστής τριφασικής ισχύος: τάση γραμμής προς γραμμή, ρεύμα γραμμής και συντελεστής ισχύος δίνουν πραγματική ισχύ σε kW, φαινόμενη ισχύ σε kVA και άεργη ισχύ σε kvar για ισορροπημένα φορτία.">
 <meta name="twitter:image" content="https://construction.loonaautomation.com/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona Υπολογιστής Τριφασικής Ισχύος","url":"https://construction.loonaautomation.com/el/three-phase-power-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona Υπολογιστής Τριφασικής Ισχύος","url":"https://construction.loonaautomation.com/el/three-phase-power-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Γιατί √3 και όχι απλώς 3;","acceptedAnswer":{"@type":"Answer","text":"Επειδή η τάση γραμμής προς γραμμή είναι η ίδια √3 φορές η τάση γραμμής προς ουδέτερο (400 V = √3 × 230 V). Η χρήση √3 × V(γραμμή-γραμμή) × I μετρά και τις τρεις φάσεις ακριβώς μία φορά. Αν χρησιμοποιήσετε κατά λάθος 3 × 400 × I υπερεκτιμάτε την ισχύ κατά 73%."}},{"@type":"Question","name":"Τι γίνεται αν το φορτίο μου είναι ασύμμετρο;","acceptedAnswer":{"@type":"Answer","text":"Τότε ένας απλός υπολογισμός με √3 δεν ισχύει πλέον — υπολογίστε κάθε φάση ξεχωριστά ως μονοφασικό φορτίο (V γραμμής-προς-ουδέτερο × το ρεύμα εκείνης της φάσης × το PF της) και προσθέστε τα τρία. Η ασυμμετρία φορτίζει επίσης τον ουδέτερο, τον οποίο τα μαθηματικά ισορροπημένου φορτίου υποθέτουν αδρανή."}},{"@type":"Question","name":"Τι συντελεστή ισχύος έχουν οι τριφασικοί κινητήρες;","acceptedAnswer":{"@type":"Answer","text":"Ένας φορτωμένος επαγωγικός κινητήρας λειτουργεί συνήθως στο 0.8–0.9· με ελαφρύ φορτίο μπορεί να πέσει στο 0.6 ή χαμηλότερα. Η πινακίδα ή ένας μετρητής ποιότητας ισχύος δίνει την πραγματική τιμή — το ρεύμα αλλάζει πολύ με το PF, τα kW πολύ λιγότερο."}},{"@type":"Question","name":"Πώς πηγαίνω αντίστροφα — kW σε amps;","acceptedAnswer":{"@type":"Answer","text":"Αναδιάταξη: I = kW × 1,000 ÷ (√3 × V × PF). Ο Υπολογιστής Watt σε Αμπέρ έχει επιλογή τριφασικού που κάνει ακριβώς αυτό, και ο Υπολογιστής Ρεύματος Κινητήρα προσθέτει από πάνω την απόδοση του κινητήρα."}},{"@type":"Question","name":"Τι είναι το kvar με απλά λόγια;","acceptedAnswer":{"@type":"Answer","text":"Η μαγνητική ισχύς που οι κινητήρες και οι μετασχηματιστές δανείζονται και επιστρέφουν σε κάθε κύκλο. Δεν παράγει έργο αλλά καταλαμβάνει ικανότητα μεταφοράς ρεύματος — γι' αυτό η διόρθωσή της με πυκνωτές (δείτε τον Υπολογιστή Συντελεστή Ισχύος) ελευθερώνει ικανότητα παροχής."}},{"@type":"Question","name":"Είναι τα 400 V η τάση φάσης ή γραμμής;","acceptedAnswer":{"@type":"Answer","text":"Τα 400 V είναι τάση γραμμής προς γραμμή· κάθε φάση βρίσκεται στα 230 V προς ουδέτερο σε αυτό το σύστημα. Αυτός ο υπολογιστής θέλει την τιμή γραμμής προς γραμμή μαζί με το ρεύμα γραμμής — το ζεύγος που σας δίνουν μια αμπεροτσιμπίδα και το όνομα του συστήματος."}}]}</script>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -29,7 +29,7 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/"
     },
     {
       "@type": "ListItem",
@@ -130,7 +130,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <div class="brand">Loona <span>Υπολογιστές Κατασκευών</span></div>
 <nav>
 <a href="../">Αρχική</a>
-<a href="https://loonaautomation.github.io/">Loona Automation</a>
+<a href="https://loonaautomation.com/">Loona Automation</a>
 <a href="../about.html">Σχετικά με εμάς</a>
 <a href="../contact.html">Επικοινωνία</a>
 </nav>
@@ -178,17 +178,17 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <li><a href="../roof-pitch-calculator/">Υπολογιστής Κλίσης Στέγης</a></li>
 <li><a href="../stairs-calculator/">Υπολογιστής Σκάλας</a></li></ul></div>
 <div><h4>Περισσότερα Εργαλεία Loona</h4><ul>
-<li><a href="https://loonaautomation.github.io/loona-calculators/">Loona Calculators</a></li>
-<li><a href="https://loonaautomation.github.io/loona-qr-codes/">Loona QR Codes</a></li>
-<li><a href="https://loonaautomation.github.io/loona-image-compressor/">Loona Image Compressor</a></li>
-<li><a href="https://loonaautomation.github.io/">Όλα τα Εργαλεία Loona</a></li></ul></div>
+<li><a href="https://calculators.loonaautomation.com/el/">Loona Calculators</a></li>
+<li><a href="https://qr.loonaautomation.com/">Loona QR Codes</a></li>
+<li><a href="https://image.loonaautomation.com/">Loona Image Compressor</a></li><li><a href="https://design.loonaautomation.com/el/">Loona Design Studio</a></li>
+<li><a href="https://loonaautomation.com/el/">Όλα τα Εργαλεία Loona</a></li></ul></div>
 <div><h4>Loona Construction Calculators</h4><ul>
 <li><a href="../about.html">Σχετικά με εμάς</a></li>
 <li><a href="../contact.html">Επικοινωνία</a></li>
 <li><a href="../privacy-policy.html">Πολιτική Απορρήτου</a></li>
 <li><a href="../terms.html">Όροι Χρήσης</a></li></ul></div>
 </div>
-<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; ένα <a href="https://loonaautomation.github.io/">Loona Automation</a> έργο. Δωρεάν υπολογιστές κατασκευών σε μετρικές και αυτοκρατορικές μονάδες, χωρίς εγγραφή.
+<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; ένα <a href="https://loonaautomation.com/">Loona Automation</a> έργο. Δωρεάν υπολογιστές κατασκευών σε μετρικές και αυτοκρατορικές μονάδες, χωρίς εγγραφή.
 Επικοινωνία: <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
 </div></footer>
 <script>

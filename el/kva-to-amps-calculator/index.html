@@ -19,7 +19,7 @@
 <meta name="twitter:title" content="Υπολογιστής kVA σε Αμπέρ — Μονοφασικό & Τριφασικό, Συν Αμπέρ σε kVA | Loona Construction Calculators">
 <meta name="twitter:description" content="Δωρεάν υπολογιστής kVA σε amps για μονοφασικές και τριφασικές παροχές — και το αντίστροφο, amps σε kVA. Διαστασιολογήστε ρεύματα γεννήτριας, μετασχηματιστή και παροχής από kVA και τάση.">
 <meta name="twitter:image" content="https://construction.loonaautomation.com/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona Υπολογιστής kVA σε Amps","url":"https://construction.loonaautomation.com/el/kva-to-amps-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona Υπολογιστής kVA σε Amps","url":"https://construction.loonaautomation.com/el/kva-to-amps-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Γιατί οι γεννήτριες και οι μετασχηματιστές βαθμολογούνται σε kVA, όχι kW;","acceptedAnswer":{"@type":"Answer","text":"Επειδή το όριό τους είναι ρεύμα και τάση — η θέρμανση στις περιελίξεις τους εξαρτάται από τα amps, όχι από το πόσο από αυτό το ρεύμα κάνει χρήσιμη δουλειά. Μια γεννήτρια 50 kVA μπορεί να δώσει 50 kW σε ωμικό φορτίο (PF 1) αλλά μόνο 40 kW σε φορτίο με PF 0.8, στα ίδια 72 A σε τριφασική έξοδο 400 V."}},{"@type":"Question","name":"Πώς παίρνω kW από kVA;","acceptedAnswer":{"@type":"Answer","text":"Πολλαπλασιάστε με τον συντελεστή ισχύος: kW = kVA × PF. Στην συνηθισμένη υπόθεση βαθμολόγησης γεννήτριας PF 0.8, 50 kVA = 40 kW. Ο Υπολογιστής Συντελεστή Ισχύος επεξεργάζεται το πλήρες τρίγωνο."}},{"@type":"Question","name":"Ποια τάση χρησιμοποιώ για τριφασικό;","acceptedAnswer":{"@type":"Answer","text":"Η τάση γραμμής-προς-γραμμή — αυτή στο όνομα του συστήματος: 400 V για σύστημα 400/230 V, 480 V, 208 V ή 600 V στη Βόρεια Αμερική. Μη χρησιμοποιείτε το νούμερο 230 V γραμμής-προς-ουδέτερο στον τριφασικό τύπο."}},{"@type":"Question","name":"Πόσα amps είναι 1 kVA;","acceptedAnswer":{"@type":"Answer","text":"Στα 400 V τριφασικό, 1 kVA = 1.44 A. Στα 230 V μονοφασικό, 1 kVA = 4.35 A. Στα 120 V μονοφασικό, 8.33 A. Πάντα να αναφέρετε την τάση μαζί με οποιονδήποτε αριθμό kVA-σε-amps."}},{"@type":"Question","name":"Μπορεί αυτό να διαστασιολογήσει τη γεννήτριά μου για κινητήρα;","acceptedAnswer":{"@type":"Answer","text":"Δίνει το ρεύμα λειτουργίας. Οι κινητήρες τραβούν 6–8× το ρεύμα λειτουργίας τους κατά την εκκίνηση, οπότε η διαστασιολόγηση γεννήτριας για φορτία κινητήρων χρειάζεται έλεγχο και των kVA εκκίνησης — ένας συνηθισμένος κανόνας είναι ότι τα kVA της γεννήτριας πρέπει να υπερβαίνουν άνετα τη ζήτηση εκκίνησης του κινητήρα ή να τοποθετηθεί ομαλός εκκινητής."}},{"@type":"Question","name":"Ποια είναι η διαφορά ανάμεσα σε kVA και VA;","acceptedAnswer":{"@type":"Answer","text":"Απλώς κλιμακώστε: 1 kVA = 1,000 VA. Μικρές μονάδες UPS βαθμολογούνται συχνά σε VA (π.χ. 1,500 VA = 1.5 kVA)· οι τύποι εδώ λειτουργούν αν εισαγάγετε VA ÷ 1,000 ως kVA."}}]}</script>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -29,7 +29,7 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/"
     },
     {
       "@type": "ListItem",
@@ -130,7 +130,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <div class="brand">Loona <span>Υπολογιστές Κατασκευών</span></div>
 <nav>
 <a href="../">Αρχική</a>
-<a href="https://loonaautomation.github.io/">Loona Automation</a>
+<a href="https://loonaautomation.com/">Loona Automation</a>
 <a href="../about.html">Σχετικά με εμάς</a>
 <a href="../contact.html">Επικοινωνία</a>
 </nav>
@@ -177,17 +177,17 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <li><a href="../roof-pitch-calculator/">Υπολογιστής Κλίσης Στέγης</a></li>
 <li><a href="../stairs-calculator/">Υπολογιστής Σκάλας</a></li></ul></div>
 <div><h4>Περισσότερα Εργαλεία Loona</h4><ul>
-<li><a href="https://loonaautomation.github.io/loona-calculators/">Loona Calculators</a></li>
-<li><a href="https://loonaautomation.github.io/loona-qr-codes/">Loona QR Codes</a></li>
-<li><a href="https://loonaautomation.github.io/loona-image-compressor/">Loona Image Compressor</a></li>
-<li><a href="https://loonaautomation.github.io/">Όλα τα Εργαλεία Loona</a></li></ul></div>
+<li><a href="https://calculators.loonaautomation.com/el/">Loona Calculators</a></li>
+<li><a href="https://qr.loonaautomation.com/">Loona QR Codes</a></li>
+<li><a href="https://image.loonaautomation.com/">Loona Image Compressor</a></li><li><a href="https://design.loonaautomation.com/el/">Loona Design Studio</a></li>
+<li><a href="https://loonaautomation.com/el/">Όλα τα Εργαλεία Loona</a></li></ul></div>
 <div><h4>Loona Construction Calculators</h4><ul>
 <li><a href="../about.html">Σχετικά με εμάς</a></li>
 <li><a href="../contact.html">Επικοινωνία</a></li>
 <li><a href="../privacy-policy.html">Πολιτική Απορρήτου</a></li>
 <li><a href="../terms.html">Όροι Χρήσης</a></li></ul></div>
 </div>
-<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; ένα <a href="https://loonaautomation.github.io/">Loona Automation</a> έργο. Δωρεάν υπολογιστές κατασκευών σε μετρικές και αυτοκρατορικές μονάδες, χωρίς εγγραφή.
+<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; ένα <a href="https://loonaautomation.com/">Loona Automation</a> έργο. Δωρεάν υπολογιστές κατασκευών σε μετρικές και αυτοκρατορικές μονάδες, χωρίς εγγραφή.
 Επικοινωνία: <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
 </div></footer>
 <script>

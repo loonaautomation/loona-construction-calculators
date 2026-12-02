@@ -19,7 +19,7 @@
 <meta name="twitter:title" content="Υπολογιστής Χρόνου Λειτουργίας Μπαταρίας — Πόσο θα Τροφοδοτήσει μια Μπαταρία ένα Φορτίο; (Ah, Wh, Ώρες) | Loona Construction Calculators">
 <meta name="twitter:description" content="Δωρεάν υπολογιστής χρόνου λειτουργίας μπαταρίας: volts και αμπερώρες μπαταρίας, watts φορτίου, βάθος εκφόρτισης και απόδοση μετατροπέα δίνουν χρήσιμες βατώρες και χρόνο λειτουργίας σε ώρες — για σχεδιασμό ηλιακών, UPS και εκτός δικτύου.">
 <meta name="twitter:image" content="https://construction.loonaautomation.com/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona Υπολογιστής Χρόνου Λειτουργίας Μπαταρίας","url":"https://construction.loonaautomation.com/el/battery-runtime-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona Υπολογιστής Χρόνου Λειτουργίας Μπαταρίας","url":"https://construction.loonaautomation.com/el/battery-runtime-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Γιατί όχι απλώς να διαιρέσω τα Ah με τα αμπέρ του φορτίου;","acceptedAnswer":{"@type":"Answer","text":"Επειδή το φορτίο είναι συνήθως σε watts στην πλευρά AC, και δύο πραγματικοί παράγοντες παρεμβαίνουν: το βάθος εκφόρτισης στο οποίο πρέπει να περιοριστείτε, και οι απώλειες του μετατροπέα. Η αγνόηση και των δύο υπερεκτιμά την αυτονομία κατά 40% ή περισσότερο σε σύστημα μολύβδου-οξέος."}},{"@type":"Question","name":"Τι βάθος εκφόρτισης να χρησιμοποιήσω;","acceptedAnswer":{"@type":"Answer","text":"Μόλυβδος-οξύς (συμπεριλαμβανομένων AGM και gel): 50% για λογική διάρκεια ζωής. Λίθιο LiFePO4: 80–90% χρησιμοποιείται συνήθως. Ελέγξτε το φύλλο δεδομένων του κατασκευαστή της μπαταρίας σας — η διάρκεια κύκλων αναφέρεται σε δηλωμένο DoD, και η βαθύτερη κύκλωση μειώνει απότομα τη ζωή."}},{"@type":"Question","name":"Πώς συνδυάζω πολλές μπαταρίες;","acceptedAnswer":{"@type":"Answer","text":"Σε σειρά, οι τάσεις προστίθενται και τα Ah παραμένουν τα ίδια (δύο 12 V 100 Ah σε σειρά = 24 V 100 Ah). Παράλληλα, τα Ah προστίθενται και η τάση παραμένει (δύο παράλληλα = 12 V 200 Ah). Είτε έτσι είτε αλλιώς οι συνολικές βατώρες είναι οι ίδιες — εισαγάγετε τα συνδυασμένα volts και Ah της συστοιχίας."}},{"@type":"Question","name":"Γιατί ο πραγματικός μου χρόνος λειτουργίας βγήκε μικρότερος;","acceptedAnswer":{"@type":"Answer","text":"Συνηθισμένοι λόγοι: η τιμή Ah της μπαταρίας μετράται σε αργή εκφόρτιση 20 ωρών — τραβήξτε γρηγορότερα και ο μόλυβδος-οξύς δίνει λιγότερο (φαινόμενο Peukert)· οι κρύες μπαταρίες κρατούν λιγότερο· οι παλιές μπαταρίες φθίνουν· και η κατανάλωση αναμονής του μετατροπέα προστίθεται στο φορτίο. Αντιμετωπίστε το αποτέλεσμα ως καλύτερη περίπτωση."}},{"@type":"Question","name":"Μπορώ να λειτουργήσω το φορτίο απευθείας από DC και να παραλείψω την απώλεια μετατροπέα;","acceptedAnswer":{"@type":"Answer","text":"Αν το φορτίο δέχεται την τάση μπαταρίας (φώτα, πολλές συσκευές 12 V), ορίστε την απόδοση σε 100% — στην πραγματικότητα 95–98% για να επιτρέψετε την καλωδίωση — και ο χρόνος λειτουργίας αυξάνεται ανάλογα. Ποτέ μην συνδέετε συσκευή μόνο AC απευθείας σε μπαταρία."}},{"@type":"Question","name":"Πώς συνδυάζεται αυτό με τον Υπολογιστή Ηλιακών Πάνελ;","acceptedAnswer":{"@type":"Answer","text":"Διαστασιολογήστε τη συστοιχία με τον Υπολογιστή Ηλιακών Πάνελ για να αντικαταστήσετε την ενέργεια που χρησιμοποιείτε κάθε ημέρα, και χρησιμοποιήστε αυτό το εργαλείο για να ελέγξετε ότι η συστοιχία μπαταριών καλύπτει τις ώρες που τη χρειάζεστε — τα δύο μισά ενός σχεδιασμού εκτός δικτύου."}}]}</script>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -29,7 +29,7 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/"
     },
     {
       "@type": "ListItem",
@@ -130,7 +130,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <div class="brand">Loona <span>Υπολογιστές Κατασκευών</span></div>
 <nav>
 <a href="../">Αρχική</a>
-<a href="https://loonaautomation.github.io/">Loona Automation</a>
+<a href="https://loonaautomation.com/">Loona Automation</a>
 <a href="../about.html">Σχετικά με εμάς</a>
 <a href="../contact.html">Επικοινωνία</a>
 </nav>
@@ -179,17 +179,17 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <li><a href="../roof-pitch-calculator/">Υπολογιστής Κλίσης Στέγης</a></li>
 <li><a href="../stairs-calculator/">Υπολογιστής Σκάλας</a></li></ul></div>
 <div><h4>Περισσότερα Εργαλεία Loona</h4><ul>
-<li><a href="https://loonaautomation.github.io/loona-calculators/">Loona Calculators</a></li>
-<li><a href="https://loonaautomation.github.io/loona-qr-codes/">Loona QR Codes</a></li>
-<li><a href="https://loonaautomation.github.io/loona-image-compressor/">Loona Image Compressor</a></li>
-<li><a href="https://loonaautomation.github.io/">Όλα τα Εργαλεία Loona</a></li></ul></div>
+<li><a href="https://calculators.loonaautomation.com/el/">Loona Calculators</a></li>
+<li><a href="https://qr.loonaautomation.com/">Loona QR Codes</a></li>
+<li><a href="https://image.loonaautomation.com/">Loona Image Compressor</a></li><li><a href="https://design.loonaautomation.com/el/">Loona Design Studio</a></li>
+<li><a href="https://loonaautomation.com/el/">Όλα τα Εργαλεία Loona</a></li></ul></div>
 <div><h4>Loona Construction Calculators</h4><ul>
 <li><a href="../about.html">Σχετικά με εμάς</a></li>
 <li><a href="../contact.html">Επικοινωνία</a></li>
 <li><a href="../privacy-policy.html">Πολιτική Απορρήτου</a></li>
 <li><a href="../terms.html">Όροι Χρήσης</a></li></ul></div>
 </div>
-<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; ένα <a href="https://loonaautomation.github.io/">Loona Automation</a> έργο. Δωρεάν υπολογιστές κατασκευών σε μετρικές και αυτοκρατορικές μονάδες, χωρίς εγγραφή.
+<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; ένα <a href="https://loonaautomation.com/">Loona Automation</a> έργο. Δωρεάν υπολογιστές κατασκευών σε μετρικές και αυτοκρατορικές μονάδες, χωρίς εγγραφή.
 Επικοινωνία: <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
 </div></footer>
 <script>
