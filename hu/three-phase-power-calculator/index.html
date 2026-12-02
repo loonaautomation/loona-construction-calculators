@@ -19,7 +19,7 @@
 <meta name="twitter:title" content="Háromfázisú teljesítménykalkulátor — kW, kVA és kvar voltból, amperből és teljesítménytényezőből | Loona Construction Calculators">
 <meta name="twitter:description" content="Ingyenes háromfázisú teljesítménykalkulátor: a vonali feszültség, a vonali áram és a teljesítménytényező valódi teljesítményt ad kW-ban, látszólagos teljesítményt kVA-ban és meddő teljesítményt kvar-ban kiegyenlített terhelésekre.">
 <meta name="twitter:image" content="https://construction.loonaautomation.com/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona Háromfázisú teljesítménykalkulátor","url":"https://construction.loonaautomation.com/hu/three-phase-power-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona Háromfázisú teljesítménykalkulátor","url":"https://construction.loonaautomation.com/hu/three-phase-power-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/hu/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Miért √3, és nem egyszerűen 3?","acceptedAnswer":{"@type":"Answer","text":"Mert a vonali feszültség maga is a fázisfeszültség √3-szorosa (400 V = √3 × 230 V). A √3 × V(vonali) × I használata mindhárom fázist pontosan egyszer számolja. Ha tévedésből 3 × 400 × I-t használ, a teljesítményt 73%-kal túlbecsli."}},{"@type":"Question","name":"Mi van, ha a terhelésem aszimmetrikus?","acceptedAnswer":{"@type":"Answer","text":"Akkor egyetlen √3 számítás már nem alkalmazható — számolja ki minden fázist külön, egyfázisú terhelésként (V vonal–nulla × az adott fázis árama × annak PF-je), és adja össze a hármat. Az aszimmetria a nullavezetőt is terheli, amelyet a szimmetrikus terhelés matematikája üresnek feltételez."}},{"@type":"Question","name":"Milyen teljesítménytényezőjük van a háromfázisú motoroknak?","acceptedAnswer":{"@type":"Answer","text":"Egy terhelt indukciós motor rendszerint 0.8–0.9-en fut; enyhén terhelve 0.6-ra vagy az alá is eshet. Az adattábla vagy egy hálózatminőség-mérő adja meg a valódi értéket — az áram sokat változik a PF-fel, a kW sokkal kevésbé."}},{"@type":"Question","name":"Hogyan menjek visszafelé — kW-ból amperre?","acceptedAnswer":{"@type":"Answer","text":"Átrendezve: I = kW × 1,000 ÷ (√3 × V × PF). A Watt–amper-kalkulátornak van háromfázisú opciója, amely pontosan ezt teszi, a Motoráram-kalkulátor pedig még a motor hatásfokát is hozzáadja."}},{"@type":"Question","name":"Mi a kvar egyszerűen fogalmazva?","acceptedAnswer":{"@type":"Answer","text":"A mágnesező teljesítmény, amelyet a motorok és transzformátorok minden ciklusban kölcsönvesznek és visszaadnak. Nem végez munkát, de lefoglalja az áramvivő kapacitást — ezért szabadít fel betáplálási kapacitást a kondenzátorokkal történő korrekciója (lásd a Teljesítménytényező-kalkulátort)."}},{"@type":"Question","name":"A 400 V fázis- vagy vonali feszültség?","acceptedAnswer":{"@type":"Answer","text":"A 400 V vonal-vonal közötti; minden fázis 230 V-on van a nullához képest abban a rendszerben. Ez a kalkulátor a vonali feszültséget kéri a vonali árammal — azt a párost, amelyet egy lakatfogó és a rendszer neve megad Önnek."}}]}</script>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -29,7 +29,7 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/hu/"
     },
     {
       "@type": "ListItem",
@@ -130,7 +130,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <div class="brand">Loona <span>Építőipari kalkulátorok</span></div>
 <nav>
 <a href="../">Kezdőlap</a>
-<a href="https://loonaautomation.github.io/">Loona Automation</a>
+<a href="https://loonaautomation.com/hu/">Loona Automation</a>
 <a href="../about.html">Rólunk</a>
 <a href="../contact.html">Kapcsolat</a>
 </nav>
@@ -178,17 +178,17 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <li><a href="../roof-pitch-calculator/">Tetőhajlás-kalkulátor</a></li>
 <li><a href="../stairs-calculator/">Lépcsőkalkulátor</a></li></ul></div>
 <div><h4>További Loona eszközök</h4><ul>
-<li><a href="https://loonaautomation.github.io/loona-calculators/">Loona Calculators</a></li>
-<li><a href="https://loonaautomation.github.io/loona-qr-codes/">Loona QR Codes</a></li>
-<li><a href="https://loonaautomation.github.io/loona-image-compressor/">Loona Image Compressor</a></li>
-<li><a href="https://loonaautomation.github.io/">Összes Loona eszköz</a></li></ul></div>
+<li><a href="https://calculators.loonaautomation.com/hu/">Loona Calculators</a></li>
+<li><a href="https://qr.loonaautomation.com/">Loona QR Codes</a></li>
+<li><a href="https://image.loonaautomation.com/">Loona Image Compressor</a></li><li><a href="https://design.loonaautomation.com/hu/">Loona Design Studio</a></li>
+<li><a href="https://loonaautomation.com/hu/">Összes Loona eszköz</a></li></ul></div>
 <div><h4>Loona Construction Calculators</h4><ul>
 <li><a href="../about.html">Rólunk</a></li>
 <li><a href="../contact.html">Kapcsolat</a></li>
 <li><a href="../privacy-policy.html">Adatvédelmi irányelvek</a></li>
 <li><a href="../terms.html">Felhasználási feltételek</a></li></ul></div>
 </div>
-<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; a <a href="https://loonaautomation.github.io/">Loona Automation</a> projekt. Ingyenes építőipari kalkulátorok metrikus és angolszász mértékegységben, regisztráció nélkül.
+<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; a <a href="https://loonaautomation.com/hu/">Loona Automation</a> projekt. Ingyenes építőipari kalkulátorok metrikus és angolszász mértékegységben, regisztráció nélkül.
 Kapcsolat: <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
 </div></footer>
 <script>

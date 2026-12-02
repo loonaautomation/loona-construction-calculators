@@ -19,7 +19,7 @@
 <meta name="twitter:title" content="Villamosenergia-költség kalkulátor — Mennyibe kerül egy készülék naponta, havonta és évente | Loona Construction Calculators">
 <meta name="twitter:description" content="Ingyenes villamosenergia-költség kalkulátor: a készülék wattja (vagy amper × volt), órák naponta, napok havonta és ár kWh-nként megadja a felhasznált kWh-t és a költséget naponta, havonta és évente — bármilyen pénznemben.">
 <meta name="twitter:image" content="https://construction.loonaautomation.com/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona Villamosenergia-költség kalkulátor","url":"https://construction.loonaautomation.com/hu/electricity-cost-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona Villamosenergia-költség kalkulátor","url":"https://construction.loonaautomation.com/hu/electricity-cost-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/hu/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Hol találom a kWh-nkénti áramat?","acceptedAnswer":{"@type":"Answer","text":"A villanyszámláján: vagy a feltüntetett egységár, vagy ossza el a teljes energiadíjat az elfogyasztott kWh-val. Ha a tiszta üzemeltetési költséget szeretné, csak az egységnyi energiadíjakat számítsa bele; az alapdíjak és adók akkor is fennállnak, ha a készülék éppen nem működik."}},{"@type":"Question","name":"A címke ampert mutat, nem wattot — mit tegyek?","acceptedAnswer":{"@type":"Answer","text":"Adja meg az ampert és a tápfeszültségét (Európa nagy részén és Pakisztánban 230 V, Észak-Amerikában 120 V), és hagyja a kalkulátorra, hogy összeszorozza őket: W = A × V. Ha az ampert és a voltot is kitölti, azok felülírják a wattmezőt."}},{"@type":"Question","name":"Miért alacsonyabb a valós számlám, mint a hűtő vagy klíma becslése?","acceptedAnswer":{"@type":"Answer","text":"Ezek a készülékek ciklikusan működnek: a kompresszor vagy a termosztát kapcsolja ki-be a terhelést, így az átlagos felvétel gyakran a névleges érték 30–70%-a. A fűtőtestek, vízforralók, szivattyúk és lámpák ezzel szemben bekapcsolt állapotban közel a névleges wattjukat veszik fel, így náluk a becslés pontos."}},{"@type":"Question","name":"Hogyan költségezzek egy egész házat vagy műhelyt?","acceptedAnswer":{"@type":"Answer","text":"Számolja ki a nagy fogyasztókat egyenként — a fűtés, hűtés, vízmelegítés, szivattyúk és világítás rendszerint a számla 80–90%-a — és adja össze az eredményeket. A kis, mindig bekapcsolt fogyasztók (routerek, készenléti tévék) egyenként olcsók, de évi 8,760 órát futnak, ezért azokat is ellenőrizze."}},{"@type":"Question","name":"Működik ez bármely országra és pénznemre?","acceptedAnswer":{"@type":"Answer","text":"Igen. A matematika mindenhol ugyanaz, és az eredmények abban a pénznemben vannak, amelyben az Ön kWh-nkénti ára van — dollár, font, euró, rúpia. (Pakisztán teljes, sávos alapú háztartási számlájához használja a Loona Calculators villanyszámla-eszközét, amely a képlet szakaszban van hivatkozva.)"}},{"@type":"Question","name":"Mi a kWh egyszerűen fogalmazva?","acceptedAnswer":{"@type":"Answer","text":"Egy 1,000 W-os készülék 1 órán át történő működtetése 1 kWh-t használ. Egy 100 W-os izzónak 10 óra kell ugyanehhez az 1 kWh-hoz — ezért a watt × óra dönti el a költséget, nem önmagában a watt."}}]}</script>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -29,7 +29,7 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/hu/"
     },
     {
       "@type": "ListItem",
@@ -130,7 +130,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <div class="brand">Loona <span>Építőipari kalkulátorok</span></div>
 <nav>
 <a href="../">Kezdőlap</a>
-<a href="https://loonaautomation.github.io/">Loona Automation</a>
+<a href="https://loonaautomation.com/hu/">Loona Automation</a>
 <a href="../about.html">Rólunk</a>
 <a href="../contact.html">Kapcsolat</a>
 </nav>
@@ -154,7 +154,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <strong>Energia naponta (kWh)</strong> = Watt ÷ 1,000 × Óra naponta<br>
 <strong>Energia havonta</strong> = kWh naponta × Napok havonta &nbsp;·&nbsp; <strong>Energia évente</strong> = kWh havonta × 12<br>
 <strong>Költség</strong> = kWh × Ár kWh-nként</p>
-<p>Egy kilowattóra egy kilowatt egy órán át történő működése — ez az a mértékegység, amelyben a számláját számolják. Ez egy általános készülék-üzemköltség-eszköz bármely országhoz és pénznemhez. Egy teljes pakisztáni háztartási számlához, az ott érvényes sávos díjakkal, adókkal és pótdíjakkal együtt használja a külön erre készült <a href="https://loonaautomation.github.io/loona-calculators/electricity-bill-calculator/">Pakisztáni villanyszámla-kalkulátor a Loona Calculators oldalon</a> ehelyett — más eszköz más munkához.</p>
+<p>Egy kilowattóra egy kilowatt egy órán át történő működése — ez az a mértékegység, amelyben a számláját számolják. Ez egy általános készülék-üzemköltség-eszköz bármely országhoz és pénznemhez. Egy teljes pakisztáni háztartási számlához, az ott érvényes sávos díjakkal, adókkal és pótdíjakkal együtt használja a külön erre készült <a href="https://calculators.loonaautomation.com/hu/electricity-bill-calculator/">Pakisztáni villanyszámla-kalkulátor a Loona Calculators oldalon</a> ehelyett — más eszköz más munkához.</p>
 <h3>Kidolgozott példa</h3>
 <div class="exbox">Fűtőtest: 1,500 W, 4 óra/nap, 30 nap/hónap, ár 0.30 kWh-nként. Energia naponta = 1,500 ÷ 1,000 × 4 = <strong>6 kWh</strong>. Havonta = 6 × 30 = <strong>180 kWh</strong>. Havi költség = 180 × 0.30 = <strong>54.00</strong>; naponta = 6 × 0.30 = 1.80; évente = 180 × 12 = 2,160 kWh, amelynek költsége 648.00.</div>
 
@@ -179,17 +179,17 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <li><a href="../roof-pitch-calculator/">Tetőhajlás-kalkulátor</a></li>
 <li><a href="../stairs-calculator/">Lépcsőkalkulátor</a></li></ul></div>
 <div><h4>További Loona eszközök</h4><ul>
-<li><a href="https://loonaautomation.github.io/loona-calculators/">Loona Calculators</a></li>
-<li><a href="https://loonaautomation.github.io/loona-qr-codes/">Loona QR Codes</a></li>
-<li><a href="https://loonaautomation.github.io/loona-image-compressor/">Loona Image Compressor</a></li>
-<li><a href="https://loonaautomation.github.io/">Összes Loona eszköz</a></li></ul></div>
+<li><a href="https://calculators.loonaautomation.com/hu/">Loona Calculators</a></li>
+<li><a href="https://qr.loonaautomation.com/">Loona QR Codes</a></li>
+<li><a href="https://image.loonaautomation.com/">Loona Image Compressor</a></li><li><a href="https://design.loonaautomation.com/hu/">Loona Design Studio</a></li>
+<li><a href="https://loonaautomation.com/hu/">Összes Loona eszköz</a></li></ul></div>
 <div><h4>Loona Construction Calculators</h4><ul>
 <li><a href="../about.html">Rólunk</a></li>
 <li><a href="../contact.html">Kapcsolat</a></li>
 <li><a href="../privacy-policy.html">Adatvédelmi irányelvek</a></li>
 <li><a href="../terms.html">Felhasználási feltételek</a></li></ul></div>
 </div>
-<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; a <a href="https://loonaautomation.github.io/">Loona Automation</a> projekt. Ingyenes építőipari kalkulátorok metrikus és angolszász mértékegységben, regisztráció nélkül.
+<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; a <a href="https://loonaautomation.com/hu/">Loona Automation</a> projekt. Ingyenes építőipari kalkulátorok metrikus és angolszász mértékegységben, regisztráció nélkül.
 Kapcsolat: <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
 </div></footer>
 <script>

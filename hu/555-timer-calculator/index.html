@@ -19,7 +19,7 @@
 <meta name="twitter:title" content="555-ös időzítő kalkulátor — Astabil frekvencia és kitöltési tényező, monostabil impulzusszélesség | Loona Construction Calculators">
 <meta name="twitter:description" content="Ingyenes 555-ös időzítő-kalkulátor: az astabil mód frekvenciát, kitöltési tényezőt és MAGAS/ALACSONY időket ad R1, R2 és C alapján; a monostabil mód az impulzusszélességet adja R és C alapján — szabványos 1.44 és 1.1 képletek.">
 <meta name="twitter:image" content="https://construction.loonaautomation.com/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona 555-ös időzítő-kalkulátor","url":"https://construction.loonaautomation.com/hu/555-timer-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona 555-ös időzítő-kalkulátor","url":"https://construction.loonaautomation.com/hu/555-timer-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/hu/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Miért nem mehet a szabványos astabil áramkör 50%-os kitöltés alá?","acceptedAnswer":{"@type":"Answer","text":"Az időzítő kondenzátor az R1 + R2-n keresztül töltődik, de csak az R2-n keresztül sül ki, így a MAGAS idő mindig a hosszabb a kettő közül. A klasszikus megoldások: egy dióda az R2-n át, hogy a töltés megkerülje, a kimenet vétele más pontról, vagy az 555 után egy inverter, ha egyszerűen az ellenkező polaritásra van szüksége."}},{"@type":"Question","name":"Milyen ellenállás- és kondenzátortartományok működnek jól?","acceptedAnswer":{"@type":"Answer","text":"Tartsa R1-et és R2-t nagyjából 1 kΩ és 1 MΩ között, a kondenzátort pedig körülbelül 100 pF (0.0001 µF) és néhány száz µF között. A nagyon nagy elektrolitok eléggé szivárognak ahhoz, hogy tönkretegyék a hosszú időzítéseket; a nagyon kis kondenzátorokat elnyomja a panel szórt kapacitása."}},{"@type":"Question","name":"Megváltoztatja a tápfeszültség a frekvenciát?","acceptedAnswer":{"@type":"Answer","text":"Szinte egyáltalán nem — az 555 a kondenzátor feszültségét hasonlítja össze a kapott táplálás ⅓ és ⅔ részével, így a törtek kiesnek. A hőmérséklet és az alkatrésztűrések (az elektrolitok gyakran ±20%-osak) a gyakorlatban sokkal jobban számítanak."}},{"@type":"Question","name":"Mennyire pontosak ezek a képletek?","acceptedAnswer":{"@type":"Answer","text":"Ezek az adatlap képletei (1.44 / 0.693 / 1.1 használatával), és annyira pontosak, amennyire az alkatrészei: egy 1%-os ellenállás 10%-os filmkondenzátorral néhány százalékos eredményt ad; egy ±20%-os elektrolit ±20%-os eredményt ad. Precíziós időzítéshez mérjen és hangoljon, vagy használjon kristályalapú időzítőt."}},{"@type":"Question","name":"Mi a különbség a bipoláris 555 és a CMOS változatok között?","acceptedAnswer":{"@type":"Answer","text":"A CMOS változatok (TLC555, LMC555, ICM7555) kisebb teljesítménnyel és nagyobb frekvencián működnek, és kíméletesebb a kimeneti viselkedésük, de az időzítési képletek azonosak. A bipoláris NE555 körülbelül 200 mA-t tud kiadni/nyelni a kimenetén; a CMOS típusok kevesebbet bírnak — ellenőrizze a sajátja adatlapját."}},{"@type":"Question","name":"Meg tud hajtani egy 555 közvetlenül relét vagy motort?","acceptedAnswer":{"@type":"Answer","text":"Egy bipoláris 555 kimenete körülbelül 200 mA-ig bírja, ami elég egy kis relétekercshez (egy visszáram-diódával rajta). A motorokhoz és nagyobb fogyasztókhoz tranzisztoros vagy MOSFET-fokozat kell — az 555 adja az időzítést, a tranzisztor adja az erőt."}}]}</script>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -29,7 +29,7 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/hu/"
     },
     {
       "@type": "ListItem",
@@ -130,7 +130,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <div class="brand">Loona <span>Építőipari kalkulátorok</span></div>
 <nav>
 <a href="../">Kezdőlap</a>
-<a href="https://loonaautomation.github.io/">Loona Automation</a>
+<a href="https://loonaautomation.com/hu/">Loona Automation</a>
 <a href="../about.html">Rólunk</a>
 <a href="../contact.html">Kapcsolat</a>
 </nav>
@@ -178,17 +178,17 @@ t<sub>MAGAS</sub> = 0.693 × (R1 + R2) × C &nbsp;·&nbsp; t<sub>ALACSONY</sub> 
 <li><a href="../roof-pitch-calculator/">Tetőhajlás-kalkulátor</a></li>
 <li><a href="../stairs-calculator/">Lépcsőkalkulátor</a></li></ul></div>
 <div><h4>További Loona eszközök</h4><ul>
-<li><a href="https://loonaautomation.github.io/loona-calculators/">Loona Calculators</a></li>
-<li><a href="https://loonaautomation.github.io/loona-qr-codes/">Loona QR Codes</a></li>
-<li><a href="https://loonaautomation.github.io/loona-image-compressor/">Loona Image Compressor</a></li>
-<li><a href="https://loonaautomation.github.io/">Összes Loona eszköz</a></li></ul></div>
+<li><a href="https://calculators.loonaautomation.com/hu/">Loona Calculators</a></li>
+<li><a href="https://qr.loonaautomation.com/">Loona QR Codes</a></li>
+<li><a href="https://image.loonaautomation.com/">Loona Image Compressor</a></li><li><a href="https://design.loonaautomation.com/hu/">Loona Design Studio</a></li>
+<li><a href="https://loonaautomation.com/hu/">Összes Loona eszköz</a></li></ul></div>
 <div><h4>Loona Construction Calculators</h4><ul>
 <li><a href="../about.html">Rólunk</a></li>
 <li><a href="../contact.html">Kapcsolat</a></li>
 <li><a href="../privacy-policy.html">Adatvédelmi irányelvek</a></li>
 <li><a href="../terms.html">Felhasználási feltételek</a></li></ul></div>
 </div>
-<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; a <a href="https://loonaautomation.github.io/">Loona Automation</a> projekt. Ingyenes építőipari kalkulátorok metrikus és angolszász mértékegységben, regisztráció nélkül.
+<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; a <a href="https://loonaautomation.com/hu/">Loona Automation</a> projekt. Ingyenes építőipari kalkulátorok metrikus és angolszász mértékegységben, regisztráció nélkül.
 Kapcsolat: <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
 </div></footer>
 <script>

@@ -19,7 +19,7 @@
 <meta name="twitter:title" content="Motoráram-kalkulátor — Becsült teljes terhelésű amper kW-ból vagy HP-ból, hatásfok és PF | Loona Construction Calculators">
 <meta name="twitter:description" content="Ingyenes motoráram-kalkulátor: a motorteljesítmény kW-ban vagy lóerőben, feszültség, egy- vagy háromfázisú, hatásfok és teljesítménytényező becsült teljes terhelésű áramot ad — őszinte adattábla- és előírási fenntartásokkal.">
 <meta name="twitter:image" content="https://construction.loonaautomation.com/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona Motoráram-kalkulátor","url":"https://construction.loonaautomation.com/hu/motor-current-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona Motoráram-kalkulátor","url":"https://construction.loonaautomation.com/hu/motor-current-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/hu/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Miért nem pontos a becslés?","acceptedAnswer":{"@type":"Answer","text":"A hatásfok és a teljesítménytényező az egyes motorok kialakításától és terhelésétől függ — egy motor fél terhelésen kevesebb áramot vesz fel, de rosszabb teljesítménytényezővel. Két azonos kW-értékű motor különböző gyártóktól 10%-kal is eltérhet teljes terhelésű amperben, ezért ragaszkodnak a szabványok az adattáblán szereplő értékhez."}},{"@type":"Question","name":"Mi van, ha csak a lóerőt ismerem?","acceptedAnswer":{"@type":"Answer","text":"Válassza a hp opciót — a kalkulátor 1 hp = 0.7457 kW-tal vált. (A teljesítményegységek önálló átváltásához a Loona Calculators külön lóerő ↔ kilowatt átváltókkal rendelkezik; itt az átváltás csak az árambecslés első lépése.)"}},{"@type":"Question","name":"Milyen hatásfokot és teljesítménytényezőt feltételezzek?","acceptedAnswer":{"@type":"Answer","text":"Modern háromfázisú motorok: a hatásfok nagyjából 80% kis motoroknál, a nagy prémium hatásfokúaknál 93–95%-ig emelkedik; a teljes terhelésű PF rendszerint 0.8–0.87 kis motoroknál és 0.85–0.92 nagyoknál. Az adattábla vagy az adatlap minden feltételezést felülmúl."}},{"@type":"Question","name":"Mennyi áramot vesz fel a motor indításkor?","acceptedAnswer":{"@type":"Answer","text":"A közvetlen (DOL) indítás rendszerint 6–8× teljes terhelésű áramot vesz fel néhány másodpercig — ezért hunyorognak a lámpák, és ezért használnak a motoráramkörök kismegszakítói motorméretezésű kioldási jelleggörbéket. A csillag-delta indítás ezt körülbelül a harmadára csökkenti; a lágyindítók és frekvenciaváltók 1–1.5×-re korlátozhatják."}},{"@type":"Question","name":"Használhatom ezt az áramot a kábel és a kismegszakító kiválasztásához?","acceptedAnswer":{"@type":"Answer","text":"Csak első becslésként. A motorok kábelezése és védelme külön szabályzatokat követ (az Egyesült Államokban a NEC 430. cikke szabványosított teljes terhelési áramtáblázatokat használ a vezetők méretezéséhez az adattábla helyett, és nagyobb megszakító-értékeket engedélyez az indítás átvészelésére). Ezeket a szabályokat szakképzett villanyszerelő alkalmazza a tényleges adattáblára."}},{"@type":"Question","name":"Megváltoztatja a frekvenciaváltó az áramot?","acceptedAnswer":{"@type":"Answer","text":"A motor oldalán a frekvenciaváltó azt adja le, amire a motornak szüksége van; a betáplálás oldalán a hajtás a saját karakterisztikájával és felharmonikusaival vesz fel áramot. A betáplálást a hajtás gyártójának bemenetiáram-értékéből méretezze, ne ebből a becslésből."}}]}</script>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -29,7 +29,7 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/hu/"
     },
     {
       "@type": "ListItem",
@@ -130,7 +130,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <div class="brand">Loona <span>Építőipari kalkulátorok</span></div>
 <nav>
 <a href="../">Kezdőlap</a>
-<a href="https://loonaautomation.github.io/">Loona Automation</a>
+<a href="https://loonaautomation.com/hu/">Loona Automation</a>
 <a href="../about.html">Rólunk</a>
 <a href="../contact.html">Kapcsolat</a>
 </nav>
@@ -179,17 +179,17 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <li><a href="../roof-pitch-calculator/">Tetőhajlás-kalkulátor</a></li>
 <li><a href="../stairs-calculator/">Lépcsőkalkulátor</a></li></ul></div>
 <div><h4>További Loona eszközök</h4><ul>
-<li><a href="https://loonaautomation.github.io/loona-calculators/">Loona Calculators</a></li>
-<li><a href="https://loonaautomation.github.io/loona-qr-codes/">Loona QR Codes</a></li>
-<li><a href="https://loonaautomation.github.io/loona-image-compressor/">Loona Image Compressor</a></li>
-<li><a href="https://loonaautomation.github.io/">Összes Loona eszköz</a></li></ul></div>
+<li><a href="https://calculators.loonaautomation.com/hu/">Loona Calculators</a></li>
+<li><a href="https://qr.loonaautomation.com/">Loona QR Codes</a></li>
+<li><a href="https://image.loonaautomation.com/">Loona Image Compressor</a></li><li><a href="https://design.loonaautomation.com/hu/">Loona Design Studio</a></li>
+<li><a href="https://loonaautomation.com/hu/">Összes Loona eszköz</a></li></ul></div>
 <div><h4>Loona Construction Calculators</h4><ul>
 <li><a href="../about.html">Rólunk</a></li>
 <li><a href="../contact.html">Kapcsolat</a></li>
 <li><a href="../privacy-policy.html">Adatvédelmi irányelvek</a></li>
 <li><a href="../terms.html">Felhasználási feltételek</a></li></ul></div>
 </div>
-<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; a <a href="https://loonaautomation.github.io/">Loona Automation</a> projekt. Ingyenes építőipari kalkulátorok metrikus és angolszász mértékegységben, regisztráció nélkül.
+<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; a <a href="https://loonaautomation.com/hu/">Loona Automation</a> projekt. Ingyenes építőipari kalkulátorok metrikus és angolszász mértékegységben, regisztráció nélkül.
 Kapcsolat: <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
 </div></footer>
 <script>

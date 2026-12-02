@@ -19,7 +19,7 @@
 <meta name="twitter:title" content="LED-előtétellenállás-kalkulátor — Soros ellenállás értéke, szabványos E12 méret és teljesítmény | Loona Construction Calculators">
 <meta name="twitter:description" content="Ingyenes LED-előtétellenállás-kalkulátor: a tápfeszültség, a LED nyitófeszültsége, nyitóárama és a sorba kötött LED-ek adják az ellenállást ohmban, a legközelebbi szabványos E12 értéket, a tényleges áramot és az ellenállás teljesítményét.">
 <meta name="twitter:image" content="https://construction.loonaautomation.com/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona LED-előtétellenállás-kalkulátor","url":"https://construction.loonaautomation.com/hu/led-resistor-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona LED-előtétellenállás-kalkulátor","url":"https://construction.loonaautomation.com/hu/led-resistor-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/hu/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Mekkora a LED-em nyitófeszültsége?","acceptedAnswer":{"@type":"Answer","text":"Ideális esetben az adatlapjáról. Tipikus tartományok: piros 1.8–2.2 V, narancs/sárga 2.0–2.2 V, zöld 2.2–3.2 V (régebbi zöld ~2.2, modern nagy fényerejű ~3), kék és fehér 3.0–3.4 V, infravörös ~1.2–1.5 V. Ha kétségei vannak egy kis jelző LED-nél, a 2.0 V (piros) vagy 3.2 V (fehér/kék) biztonságos tervezési érték."}},{"@type":"Question","name":"Miért nem köthetek egy LED-et közvetlenül akkumulátorra?","acceptedAnswer":{"@type":"Answer","text":"Egy LED árama robbanásszerűen nő a feszültséggel, amint túllépi a nyitófeszültségét — egyetlen volt töredékével több tízszeres áramot, túlmelegedést és meghibásodást jelenthet. A soros ellenállás ezt a szakadékot szabályozott lejtéssé alakítja."}},{"@type":"Question","name":"Tethetek LED-eket párhuzamosan egy ellenállásra?","acceptedAnswer":{"@type":"Answer","text":"Ez rossz gyakorlat: nincs két LED, amelynek pontosan ugyanaz lenne a nyitófeszültsége, így az egyik elvonja az áramot, forróbban fut, a Vf-je tovább esik, és még többet von el — hőmegszaladás a meghibásodásig. Adjon minden párhuzamos LED-nek (vagy soros ágnak) saját ellenállást."}},{"@type":"Question","name":"Mi van, ha a számított érték két szabványos méret között van?","acceptedAnswer":{"@type":"Answer","text":"Mindig kerekítsen fel a következő E12 értékre. A LED így kicsit a névleges árama alatt fut — a fényerő csak enyhén csökken (a szem logaritmikus), miközben az élettartam és a megbízhatóság javul."}},{"@type":"Question","name":"Mekkora ellenállás-teljesítményre van szükségem?","acceptedAnswer":{"@type":"Answer","text":"Ökölszabályként legalább a számított disszipáció kétszerese, hogy az ellenállás hűvösen járjon és az értéke stabil maradjon. A gyakori 5 V / 20 mA esetre szinte bármely 0.25 W-os ellenállás bőven elég; 12 V-os tápegységeknél vagy teljesítmény-LED-eknél ellenőrizze a kalkulátor által mutatott értéket."}},{"@type":"Question","name":"Működik ez LED-szalagokhoz és nagy teljesítményű LED-ekhez?","acceptedAnswer":{"@type":"Answer","text":"A LED-szalagokban beépített ellenállások vannak — csak a névleges feszültséget adja meg. A nagy teljesítményű LED-eket (1 W és felette) rendszerint állandó áramú meghajtó hajtja ellenállás helyett, mert egy ellenállás sok teljesítményt pazarol, és az áram elsodródik, ahogy a LED felmelegszik."}}]}</script>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -29,7 +29,7 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/hu/"
     },
     {
       "@type": "ListItem",
@@ -130,7 +130,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <div class="brand">Loona <span>Építőipari kalkulátorok</span></div>
 <nav>
 <a href="../">Kezdőlap</a>
-<a href="https://loonaautomation.github.io/">Loona Automation</a>
+<a href="https://loonaautomation.com/hu/">Loona Automation</a>
 <a href="../about.html">Rólunk</a>
 <a href="../contact.html">Kapcsolat</a>
 </nav>
@@ -178,17 +178,17 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <li><a href="../roof-pitch-calculator/">Tetőhajlás-kalkulátor</a></li>
 <li><a href="../stairs-calculator/">Lépcsőkalkulátor</a></li></ul></div>
 <div><h4>További Loona eszközök</h4><ul>
-<li><a href="https://loonaautomation.github.io/loona-calculators/">Loona Calculators</a></li>
-<li><a href="https://loonaautomation.github.io/loona-qr-codes/">Loona QR Codes</a></li>
-<li><a href="https://loonaautomation.github.io/loona-image-compressor/">Loona Image Compressor</a></li>
-<li><a href="https://loonaautomation.github.io/">Összes Loona eszköz</a></li></ul></div>
+<li><a href="https://calculators.loonaautomation.com/hu/">Loona Calculators</a></li>
+<li><a href="https://qr.loonaautomation.com/">Loona QR Codes</a></li>
+<li><a href="https://image.loonaautomation.com/">Loona Image Compressor</a></li><li><a href="https://design.loonaautomation.com/hu/">Loona Design Studio</a></li>
+<li><a href="https://loonaautomation.com/hu/">Összes Loona eszköz</a></li></ul></div>
 <div><h4>Loona Construction Calculators</h4><ul>
 <li><a href="../about.html">Rólunk</a></li>
 <li><a href="../contact.html">Kapcsolat</a></li>
 <li><a href="../privacy-policy.html">Adatvédelmi irányelvek</a></li>
 <li><a href="../terms.html">Felhasználási feltételek</a></li></ul></div>
 </div>
-<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; a <a href="https://loonaautomation.github.io/">Loona Automation</a> projekt. Ingyenes építőipari kalkulátorok metrikus és angolszász mértékegységben, regisztráció nélkül.
+<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; a <a href="https://loonaautomation.com/hu/">Loona Automation</a> projekt. Ingyenes építőipari kalkulátorok metrikus és angolszász mértékegységben, regisztráció nélkül.
 Kapcsolat: <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
 </div></footer>
 <script>

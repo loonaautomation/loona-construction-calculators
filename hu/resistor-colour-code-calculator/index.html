@@ -19,7 +19,7 @@
 <meta name="twitter:title" content="Ellenállás-színkód-kalkulátor — 4, 5 és 6 sáv + fordított (értékből sávok) | Loona Construction Calculators">
 <meta name="twitter:description" content="Ingyenes ellenállás-színkód kalkulátor: válassza ki a sávszíneket egy 4, 5 vagy 6 sávos ellenálláson, hogy megkapja az ellenállást, a tűrést és a hőmérsékleti együtthatót — vagy fordítva, értékről sávokra.">
 <meta name="twitter:image" content="https://construction.loonaautomation.com/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona Ellenállás-színkód kalkulátor","url":"https://construction.loonaautomation.com/hu/resistor-colour-code-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona Ellenállás-színkód kalkulátor","url":"https://construction.loonaautomation.com/hu/resistor-colour-code-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/hu/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Melyik végéről olvassak?","acceptedAnswer":{"@type":"Answer","text":"Kezdje azon a végen, ahol a sávok a legsűrűbben csoportosulnak a szélhez közel, és olvasson a tűréssáv felé — az rendszerint arany vagy ezüst, vagy szélesebb hézag választja el. 4 sávos alkatrészeknél, ha mindkét vég hasonlónak tűnik, az első sáv soha nem arany vagy ezüst (ezek nem számjegyszínek), ami eldönti az irányt."}},{"@type":"Question","name":"Mi a különbség a 4 sávos és az 5 sávos ellenállások között?","acceptedAnswer":{"@type":"Answer","text":"Precizitás. Egy 4 sávos alkatrész két értékes jegyet kódol, és ±5% vagy ±10% mellett megfelel. Egy 5 sávos alkatrész három jegyet kódol, így az olyan értékek, mint a 4.99 kΩ, pontosan megadhatók, és a tűrések rendszerint ±1% vagy jobbak (fémréteg-típusok)."}},{"@type":"Question","name":"Mit jelent a 6. sáv?","acceptedAnswer":{"@type":"Answer","text":"A hőmérsékleti együttható: hogy mennyit sodródik az ellenállás a hőmérséklet-változás fokonként, milliomodrész per kelvinben. Az 50 ppm/K azt jelenti, hogy egy 1,000 Ω-os ellenállás fokonként körülbelül 0.05 Ω-ot változik — precíziós és mérőáramkörökben lényeges, a hétköznapiakban ritkán."}},{"@type":"Question","name":"Miért mondja a fordított mód néha, hogy az érték nem jeleníthető meg pontosan?","acceptedAnswer":{"@type":"Answer","text":"Mert egy 4 sávos kód csak két értékes számjegyet tud tárolni. A 4,720 Ω-hoz három kell (4-7-2), ezért pontosan ilyen értékű 4 sávos ellenállás egyszerűen nem létezik — a kalkulátor a legközelebbi ábrázolható értéket mutatja, és ezt ki is írja, ahelyett hogy úgy tenne, mintha létezne."}},{"@type":"Question","name":"Megbízhatok egy régi vagy megégett ellenállás színeiben?","acceptedAnswer":{"@type":"Answer","text":"A hő és az öregedés kifakítja a színeket — a piros, narancs és barna nehezen különböztethető meg, és egy megégett ellenállás értéke amúgy is elsodródhatott. Ha kétségei vannak, mérjen multiméterrel (áramkörön kívül, vagy egy lábát felemelve), ahelyett hogy a sávokban bízna."}},{"@type":"Question","name":"És a csak 3 sávos ellenállások, vagy az SMD kódok?","acceptedAnswer":{"@type":"Answer","text":"Egy 3 sávos ellenállást úgy olvasunk, mint egy 4 sávost, beleértett ±20% tűréssel. Az SMD (felületszerelt) alkatrészek színek helyett nyomtatott számkódokat használnak — ez egy másik rendszer, amelyre ez a kalkulátor nem terjed ki."}}]}</script>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -29,7 +29,7 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/hu/"
     },
     {
       "@type": "ListItem",
@@ -130,7 +130,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <div class="brand">Loona <span>Építőipari kalkulátorok</span></div>
 <nav>
 <a href="../">Kezdőlap</a>
-<a href="https://loonaautomation.github.io/">Loona Automation</a>
+<a href="https://loonaautomation.com/hu/">Loona Automation</a>
 <a href="../about.html">Rólunk</a>
 <a href="../contact.html">Kapcsolat</a>
 </nav>
@@ -178,17 +178,17 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <li><a href="../roof-pitch-calculator/">Tetőhajlás-kalkulátor</a></li>
 <li><a href="../stairs-calculator/">Lépcsőkalkulátor</a></li></ul></div>
 <div><h4>További Loona eszközök</h4><ul>
-<li><a href="https://loonaautomation.github.io/loona-calculators/">Loona Calculators</a></li>
-<li><a href="https://loonaautomation.github.io/loona-qr-codes/">Loona QR Codes</a></li>
-<li><a href="https://loonaautomation.github.io/loona-image-compressor/">Loona Image Compressor</a></li>
-<li><a href="https://loonaautomation.github.io/">Összes Loona eszköz</a></li></ul></div>
+<li><a href="https://calculators.loonaautomation.com/hu/">Loona Calculators</a></li>
+<li><a href="https://qr.loonaautomation.com/">Loona QR Codes</a></li>
+<li><a href="https://image.loonaautomation.com/">Loona Image Compressor</a></li><li><a href="https://design.loonaautomation.com/hu/">Loona Design Studio</a></li>
+<li><a href="https://loonaautomation.com/hu/">Összes Loona eszköz</a></li></ul></div>
 <div><h4>Loona Construction Calculators</h4><ul>
 <li><a href="../about.html">Rólunk</a></li>
 <li><a href="../contact.html">Kapcsolat</a></li>
 <li><a href="../privacy-policy.html">Adatvédelmi irányelvek</a></li>
 <li><a href="../terms.html">Felhasználási feltételek</a></li></ul></div>
 </div>
-<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; a <a href="https://loonaautomation.github.io/">Loona Automation</a> projekt. Ingyenes építőipari kalkulátorok metrikus és angolszász mértékegységben, regisztráció nélkül.
+<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; a <a href="https://loonaautomation.com/hu/">Loona Automation</a> projekt. Ingyenes építőipari kalkulátorok metrikus és angolszász mértékegységben, regisztráció nélkül.
 Kapcsolat: <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
 </div></footer>
 <script>
