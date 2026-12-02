@@ -19,7 +19,7 @@
 <meta name="twitter:title" content="dB変換ツール — 電力比と電圧比からデシベルへ、dBm から mW とワットへ | Loona Construction Calculators">
 <meta name="twitter:description" content="無料のデシベル変換ツール：独自の基準で電力比と電圧比を dB へ、dBm をミリワットとワットへ、電力を dBm と dBW に戻す変換 — 公式と計算例付きです。">
 <meta name="twitter:image" content="https://construction.loonaautomation.com/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona dB Converter","url":"https://construction.loonaautomation.com/ja/db-converter/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona dB Converter","url":"https://construction.loonaautomation.com/ja/db-converter/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/ja/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"なぜ公式が二つあるのですか — 10 log と 20 log？","acceptedAnswer":{"@type":"Answer","text":"デシベルは電力で定義されます。電力比には 10 × log を使います。電力は（同じインピーダンスでは）電圧の二乗に比例するので、二乗は対数の中で二倍の係数になります — したがって電圧比と電流比では 20 × log です。これらを混同することが、最も一般的な dB の間違いです。"}},{"@type":"Question","name":"dBm とは何ですか？素の dB とどう違いますか？","acceptedAnswer":{"@type":"Answer","text":"素の dB は比です — 「何と比べて」が必要です。dBm は基準を1ミリワットに固定するので、絶対的な電力を表します：+30 dBm の送信機は 1 W を出し、−90 dBm の受信信号はミリワットの十億分の一です。dBW は 1 W に対して同じことをします。"}},{"@type":"Question","name":"負の dB または dBm の値はどういう意味ですか？","acceptedAnswer":{"@type":"Answer","text":"dB で負の比は、その値が基準より小さいことを意味します（電力が半分 = −3.01 dB）。負の dBm は 1 mW 未満の電力を意味します — 受信する無線信号では通常のことであり、日常的に −70 から −110 dBm です。"}},{"@type":"Question","name":"dBでのアンプのゲインはどう組み合わさりますか？","acceptedAnswer":{"@type":"Answer","text":"それらは加算されます — それが対数の要点です。+20 dB のプリアンプの後に +26 dB のパワーアンプが続くと、全体で +46 dB になります。3 dB 失うケーブルは 3 を引きます。dB で作業すると、乗算の連鎖が単純な加算と減算に変わります。"}},{"@type":"Question","name":"電圧比のルールは常に有効ですか？","acceptedAnswer":{"@type":"Answer","text":"両方の電圧が同じインピーダンスで測られた場合にのみ、その通りです — ほとんどの音声とRFのチェーンの中では真実です。50 Ω の点の電圧と 600 Ω の点の電圧を 20 log だけで比べると、電力比を誤って述べることになります。インピーダンスが異なる場合は、電力を介して換算してください。"}},{"@type":"Question","name":"dBは、引用される音のレベルとどう関係しますか？","acceptedAnswer":{"@type":"Answer","text":"音圧レベルは、20 µPa（聴覚の閾値）を基準とした dB SPL を使い、圧力比であるため電圧式の 20 log を使います。この変換ツールは電気的な比と dBm を扱います。SPL は基準が異なるだけで、同じ数学です。"}}]}</script>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -29,7 +29,7 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/ja/"
     },
     {
       "@type": "ListItem",
@@ -130,7 +130,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <div class="brand">Loona <span>建設計算機</span></div>
 <nav>
 <a href="../">ホーム</a>
-<a href="https://loonaautomation.github.io/">Loona Automation</a>
+<a href="https://loonaautomation.com/ja/">Loona Automation</a>
 <a href="../about.html">概要</a>
 <a href="../contact.html">お問い合わせ</a>
 </nav>
@@ -179,17 +179,17 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <li><a href="../roof-pitch-calculator/">屋根勾配計算機</a></li>
 <li><a href="../stairs-calculator/">階段計算機</a></li></ul></div>
 <div><h4>その他のLoonaツール</h4><ul>
-<li><a href="https://loonaautomation.github.io/loona-calculators/">Loona Calculators</a></li>
-<li><a href="https://loonaautomation.github.io/loona-qr-codes/">Loona QR Codes</a></li>
-<li><a href="https://loonaautomation.github.io/loona-image-compressor/">Loona Image Compressor</a></li>
-<li><a href="https://loonaautomation.github.io/">すべてのLoonaツール</a></li></ul></div>
+<li><a href="https://calculators.loonaautomation.com/ja/">Loona Calculators</a></li>
+<li><a href="https://qr.loonaautomation.com/">Loona QR Codes</a></li>
+<li><a href="https://image.loonaautomation.com/">Loona Image Compressor</a></li><li><a href="https://design.loonaautomation.com/ja/">Loona Design Studio</a></li>
+<li><a href="https://loonaautomation.com/ja/">すべてのLoonaツール</a></li></ul></div>
 <div><h4>Loona Construction Calculators</h4><ul>
 <li><a href="../about.html">概要</a></li>
 <li><a href="../contact.html">お問い合わせ</a></li>
 <li><a href="../privacy-policy.html">プライバシーポリシー</a></li>
 <li><a href="../terms.html">利用規約</a></li></ul></div>
 </div>
-<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; <a href="https://loonaautomation.github.io/">Loona Automation</a> プロジェクト。メートル法とヤードポンド法の無料建設計算機、登録不要。
+<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; <a href="https://loonaautomation.com/ja/">Loona Automation</a> プロジェクト。メートル法とヤードポンド法の無料建設計算機、登録不要。
 連絡先： <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
 </div></footer>
 <script>

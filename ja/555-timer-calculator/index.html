@@ -19,7 +19,7 @@
 <meta name="twitter:title" content="555タイマー計算機 — 無安定の周波数とデューティサイクル、単安定のパルス幅 | Loona Construction Calculators">
 <meta name="twitter:description" content="無料の555タイマー計算機：無安定モードでは R1、R2、C から周波数、デューティサイクル、HIGH/LOW 時間が得られます。単安定モードでは R と C からパルス幅が得られます — 標準の 1.44 と 1.1 の公式です。">
 <meta name="twitter:image" content="https://construction.loonaautomation.com/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona 555タイマー計算機","url":"https://construction.loonaautomation.com/ja/555-timer-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona 555タイマー計算機","url":"https://construction.loonaautomation.com/ja/555-timer-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/ja/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"なぜ標準の無安定回路はデューティ 50% 未満にできないのですか？","acceptedAnswer":{"@type":"Answer","text":"タイミングコンデンサは R1 + R2 を通して充電しますが、R2 だけを通して放電します。そのため HIGH 時間は常により長い方です。古典的な修正：R2 にダイオードを並列にして充電がバイパスするようにする、別の点から出力を取る、または単に逆の極性が必要な場合は 555 の後にインバーターを続ける。"}},{"@type":"Question","name":"どの抵抗とコンデンサの範囲がよく機能しますか？","acceptedAnswer":{"@type":"Answer","text":"R1 と R2 はおよそ 1 kΩ から 1 MΩ の間に、コンデンサは約 100 pF（0.0001 µF）から数百 µF の間に保ってください。非常に大きな電解コンデンサは、長いタイミングを台無しにするほど漏れます。非常に小さなコンデンサは、基板の浮遊容量に埋もれます。"}},{"@type":"Question","name":"電源電圧は周波数を変えますか？","acceptedAnswer":{"@type":"Answer","text":"ほとんど影響しません — 555はコンデンサの電圧を、与えられた電源の ⅓ と ⅔ と比較するので、分数は相殺されます。実際には温度と部品の許容差（電解コンデンサはしばしば ±20%）の方がはるかに重要です。"}},{"@type":"Question","name":"これらの公式はどれくらい正確ですか？","acceptedAnswer":{"@type":"Answer","text":"それらはデータシートの公式（1.44 / 0.693 / 1.1 を使用）であり、あなたの部品と同じくらい正確です。1% の抵抗と 10% のフィルムコンデンサでは数パーセントの結果が得られます。±20% の電解では ±20% の結果が得られます。精密なタイミングには、測定して調整するか、水晶ベースのタイマーを使ってください。"}},{"@type":"Question","name":"バイポーラ555と CMOS バージョンの違いは何ですか？","acceptedAnswer":{"@type":"Answer","text":"CMOS版（TLC555、LMC555、ICM7555）は低電力で高い周波数で動作し、出力の挙動も穏やかですが、タイミングの公式は同一です。バイポーラの NE555 は出力で約 200 mA をソース／シンクできます。CMOS版はそれより少なくなります — お使いの製品のデータシートを確認してください。"}},{"@type":"Question","name":"555はリレーやモーターを直接駆動できますか？","acceptedAnswer":{"@type":"Answer","text":"バイポーラ555の出力は最大で約 200 mA まで扱え、小型のリレーコイルには十分です（コイルと並列にフライバックダイオードを付けてください）。モーターや大きな負荷にはトランジスタやMOSFETの段が必要です — 555はタイミングを、トランジスタは力を担当します。"}}]}</script>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -29,7 +29,7 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/ja/"
     },
     {
       "@type": "ListItem",
@@ -130,7 +130,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <div class="brand">Loona <span>建設計算機</span></div>
 <nav>
 <a href="../">ホーム</a>
-<a href="https://loonaautomation.github.io/">Loona Automation</a>
+<a href="https://loonaautomation.com/ja/">Loona Automation</a>
 <a href="../about.html">概要</a>
 <a href="../contact.html">お問い合わせ</a>
 </nav>
@@ -178,17 +178,17 @@ t<sub>HIGH</sub> = 0.693 × (R1 + R2) × C &nbsp;·&nbsp; t<sub>LOW</sub> = 0.69
 <li><a href="../roof-pitch-calculator/">屋根勾配計算機</a></li>
 <li><a href="../stairs-calculator/">階段計算機</a></li></ul></div>
 <div><h4>その他のLoonaツール</h4><ul>
-<li><a href="https://loonaautomation.github.io/loona-calculators/">Loona Calculators</a></li>
-<li><a href="https://loonaautomation.github.io/loona-qr-codes/">Loona QR Codes</a></li>
-<li><a href="https://loonaautomation.github.io/loona-image-compressor/">Loona Image Compressor</a></li>
-<li><a href="https://loonaautomation.github.io/">すべてのLoonaツール</a></li></ul></div>
+<li><a href="https://calculators.loonaautomation.com/ja/">Loona Calculators</a></li>
+<li><a href="https://qr.loonaautomation.com/">Loona QR Codes</a></li>
+<li><a href="https://image.loonaautomation.com/">Loona Image Compressor</a></li><li><a href="https://design.loonaautomation.com/ja/">Loona Design Studio</a></li>
+<li><a href="https://loonaautomation.com/ja/">すべてのLoonaツール</a></li></ul></div>
 <div><h4>Loona Construction Calculators</h4><ul>
 <li><a href="../about.html">概要</a></li>
 <li><a href="../contact.html">お問い合わせ</a></li>
 <li><a href="../privacy-policy.html">プライバシーポリシー</a></li>
 <li><a href="../terms.html">利用規約</a></li></ul></div>
 </div>
-<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; <a href="https://loonaautomation.github.io/">Loona Automation</a> プロジェクト。メートル法とヤードポンド法の無料建設計算機、登録不要。
+<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; <a href="https://loonaautomation.com/ja/">Loona Automation</a> プロジェクト。メートル法とヤードポンド法の無料建設計算機、登録不要。
 連絡先： <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
 </div></footer>
 <script>

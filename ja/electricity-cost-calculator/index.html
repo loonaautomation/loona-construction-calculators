@@ -19,7 +19,7 @@
 <meta name="twitter:title" content="電気代計算機 — 機器の一日、一か月、一年の費用 | Loona Construction Calculators">
 <meta name="twitter:description" content="無料の電気代計算機：機器のワット数（またはアンペア × ボルト）、一日の時間、一か月の日数、kWhあたりの価格から、使用した kWh と一日、一か月、一年の費用が得られます — どの通貨でも使えます。">
 <meta name="twitter:image" content="https://construction.loonaautomation.com/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona 電気代計算機","url":"https://construction.loonaautomation.com/ja/electricity-cost-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona 電気代計算機","url":"https://construction.loonaautomation.com/ja/electricity-cost-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/ja/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"kWh あたりの価格はどこで分かりますか？","acceptedAnswer":{"@type":"Answer","text":"電気料金の請求書で：明記された単位料金、またはエネルギー料金の合計を消費した kWh で割ってください。純粋な運転費用が欲しい場合は、単位あたりのエネルギー料金だけを含めてください。基本料金と税金は、この機器が動くかどうかに関わらず適用されます。"}},{"@type":"Question","name":"ラベルにはワットではなくアンペアが表示されています — どうすればいいですか？","acceptedAnswer":{"@type":"Answer","text":"アンペアと電源電圧（ヨーロッパとパキスタンのほとんどで 230 V、北米で 120 V）を入力すれば、計算機が掛け算します：W = A × V。アンペアとボルトの両方を入力した場合、それらがワットの欄より優先されます。"}},{"@type":"Question","name":"冷蔵庫やエアコンの実際の請求が見積もりより低いのはなぜですか？","acceptedAnswer":{"@type":"Answer","text":"それらの機器はサイクルします：コンプレッサーやサーモスタットが負荷のオンとオフを切り替えるので、平均の消費はしばしば定格の 30–70% です。対照的に、ヒーター、やかん、ポンプ、照明は、オンのときはいつでも定格ワットに近い電力を消費するので、見積もりはそれらについては近いものになります。"}},{"@type":"Question","name":"家全体や作業場の費用をどう計算しますか？","acceptedAnswer":{"@type":"Answer","text":"大きな負荷を一つずつ費用計算してください — 暖房、冷房、給湯、ポンプ、照明は通常、請求の 80–90% を占めます — そして結果を合計してください。小さな常時負荷（ルーター、待機中のテレビ）は個別には安いですが、年に 8,760 時間動くので、それらも確認してください。"}},{"@type":"Question","name":"これはどの国と通貨でも使えますか？","acceptedAnswer":{"@type":"Answer","text":"その通りです。計算はどこでも同じで、結果はあなたの kWh あたりの価格の通貨です — ドル、ポンド、ユーロ、ルピー。（パキスタンの段階制の完全な家庭用請求については、公式の節にリンクされた Loona Calculators の電気料金ツールを使ってください。）"}},{"@type":"Question","name":"kWh を平易に言うと何ですか？","acceptedAnswer":{"@type":"Answer","text":"1,000 W の機器を1時間運転すると 1 kWh を使います。100 W の電球は同じ 1 kWh を使うのに10時間かかります — だから費用を決めるのはワット数だけではなく、ワット数 × 時間なのです。"}}]}</script>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -29,7 +29,7 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/ja/"
     },
     {
       "@type": "ListItem",
@@ -130,7 +130,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <div class="brand">Loona <span>建設計算機</span></div>
 <nav>
 <a href="../">ホーム</a>
-<a href="https://loonaautomation.github.io/">Loona Automation</a>
+<a href="https://loonaautomation.com/ja/">Loona Automation</a>
 <a href="../about.html">概要</a>
 <a href="../contact.html">お問い合わせ</a>
 </nav>
@@ -154,7 +154,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <strong>日あたりのエネルギー (kWh)</strong> = ワット ÷ 1,000 × 一日の時間<br>
 <strong>か月あたりのエネルギー</strong> = 日あたりの kWh × 一か月の日数 &nbsp;·&nbsp; <strong>年あたりのエネルギー</strong> = 月間 kWh × 12<br>
 <strong>費用</strong> = kWh × kWhあたりの価格</p>
-<p>一キロワット時は、一キロワットが一時間動作することです — あなたの請求が数えられる単位です。これは、どの国と通貨でも使える一般的な機器の運転費用ツールです。パキスタンの家庭の完全な請求については、そこで適用される段階料金、税金、追加料金を含め、専用のものを使ってください <a href="https://loonaautomation.github.io/loona-calculators/electricity-bill-calculator/">Loona Calculators のパキスタン電気料金計算機</a> 代わりに — 別の仕事のための別のツール。</p>
+<p>一キロワット時は、一キロワットが一時間動作することです — あなたの請求が数えられる単位です。これは、どの国と通貨でも使える一般的な機器の運転費用ツールです。パキスタンの家庭の完全な請求については、そこで適用される段階料金、税金、追加料金を含め、専用のものを使ってください <a href="https://calculators.loonaautomation.com/ja/electricity-bill-calculator/">Loona Calculators のパキスタン電気料金計算機</a> 代わりに — 別の仕事のための別のツール。</p>
 <h3>計算例</h3>
 <div class="exbox">ヒーター：1,500 W、4 時間/日、30 日/月、価格は kWh あたり 0.30。日あたりのエネルギー = 1,500 ÷ 1,000 × 4 = <strong>6 kWh</strong>。か月あたり = 6 × 30 = <strong>180 kWh</strong>。か月あたりの費用 = 180 × 0.30 = <strong>54.00</strong>。日あたり = 6 × 0.30 = 1.80、年あたり = 180 × 12 = 2,160 kWh で費用は 648.00 です。</div>
 
@@ -179,17 +179,17 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <li><a href="../roof-pitch-calculator/">屋根勾配計算機</a></li>
 <li><a href="../stairs-calculator/">階段計算機</a></li></ul></div>
 <div><h4>その他のLoonaツール</h4><ul>
-<li><a href="https://loonaautomation.github.io/loona-calculators/">Loona Calculators</a></li>
-<li><a href="https://loonaautomation.github.io/loona-qr-codes/">Loona QR Codes</a></li>
-<li><a href="https://loonaautomation.github.io/loona-image-compressor/">Loona Image Compressor</a></li>
-<li><a href="https://loonaautomation.github.io/">すべてのLoonaツール</a></li></ul></div>
+<li><a href="https://calculators.loonaautomation.com/ja/">Loona Calculators</a></li>
+<li><a href="https://qr.loonaautomation.com/">Loona QR Codes</a></li>
+<li><a href="https://image.loonaautomation.com/">Loona Image Compressor</a></li><li><a href="https://design.loonaautomation.com/ja/">Loona Design Studio</a></li>
+<li><a href="https://loonaautomation.com/ja/">すべてのLoonaツール</a></li></ul></div>
 <div><h4>Loona Construction Calculators</h4><ul>
 <li><a href="../about.html">概要</a></li>
 <li><a href="../contact.html">お問い合わせ</a></li>
 <li><a href="../privacy-policy.html">プライバシーポリシー</a></li>
 <li><a href="../terms.html">利用規約</a></li></ul></div>
 </div>
-<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; <a href="https://loonaautomation.github.io/">Loona Automation</a> プロジェクト。メートル法とヤードポンド法の無料建設計算機、登録不要。
+<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; <a href="https://loonaautomation.com/ja/">Loona Automation</a> プロジェクト。メートル法とヤードポンド法の無料建設計算機、登録不要。
 連絡先： <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
 </div></footer>
 <script>

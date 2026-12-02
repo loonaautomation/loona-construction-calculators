@@ -19,7 +19,7 @@
 <meta name="twitter:title" content="リアクタンス計算機 — 容量性・誘導性リアクタンス＋共振周波数 | Loona Construction Calculators">
 <meta name="twitter:description" content="無料のリアクタンス計算機：周波数と静電容量（µF）で容量性リアクタンス Xc が、インダクタンス（mH）で誘導性リアクタンス Xl が得られます — 両方を入力すると、正味のリアクタンスと LC 共振周波数が得られます。">
 <meta name="twitter:image" content="https://construction.loonaautomation.com/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona リアクタンス計算機","url":"https://construction.loonaautomation.com/ja/reactance-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona リアクタンス計算機","url":"https://construction.loonaautomation.com/ja/reactance-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/ja/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"リアクタンスと抵抗の違いは何ですか？","acceptedAnswer":{"@type":"Answer","text":"どちらもオームで測られ、どちらも電流に逆らいますが、抵抗は電気エネルギーを熱に変えるのに対し、理想的なリアクタンスはエネルギー（電界や磁界に）を蓄え、サイクルごとに返します。実際のAC回路では、二つはインピーダンス Z = √(R² + X²) として組み合わさります。"}},{"@type":"Question","name":"なぜコンデンサは DC を遮断し AC を通すのですか？","acceptedAnswer":{"@type":"Answer","text":"DC（f = 0）では公式は Xc = 無限大を与えます — 充電されれば電流は流れません。周波数が上がるとコンデンサはますます速く充放電するので、実効的な抵抗はゼロに近づきます。コンデンサがアンプ段間で音声を結合しながら、それぞれ異なるDC電圧を遮断するのはこのためです。"}},{"@type":"Question","name":"共振周波数では何が起こりますか？","acceptedAnswer":{"@type":"Answer","text":"直列LC回路ではリアクタンスが打ち消し合い、電流を制限するのは抵抗だけになります — 電流は鋭くピークに達します。並列LC回路では逆のことが起こり、インピーダンスがピークに達します。チューナー、フィルター、誘導加熱器、金属探知機はすべて、この二つの挙動のどちらかを利用しています。"}},{"@type":"Question","name":"nF、pF、µH の値はどう扱いますか？","acceptedAnswer":{"@type":"Answer","text":"まず換算してください：1 µF = 1,000 nF = 1,000,000 pF なので、10 nF = 0.01 µF です。インダクタンスでは 1 mH = 1,000 µH なので、100 µH = 0.1 mH です。換算した数値を µF / mH の欄に入力してください。"}},{"@type":"Question","name":"リアクタンスはモーターの力率を説明しますか？","acceptedAnswer":{"@type":"Answer","text":"概ね、その通りです：モーターの巻線はインダクタなので、その電流は電圧より遅れます — その遅れが、力率計算機が語る力率の話です。コンデンサは、電源周波数で誘導性リアクタンスを打ち消すために意図的に追加されます。"}},{"@type":"Question","name":"実際のコンデンサとインダクタは理想的ですか？","acceptedAnswer":{"@type":"Answer","text":"いいえ — 実際の部品には等価直列抵抗（ESR）が加わり、インダクタには巻線抵抗とコア損失があります。大まかな検討と、ほとんどの設計の第一段階では、ここの理想的な公式が標準的な出発点です。"}}]}</script>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -29,7 +29,7 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/ja/"
     },
     {
       "@type": "ListItem",
@@ -130,7 +130,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <div class="brand">Loona <span>建設計算機</span></div>
 <nav>
 <a href="../">ホーム</a>
-<a href="https://loonaautomation.github.io/">Loona Automation</a>
+<a href="https://loonaautomation.com/ja/">Loona Automation</a>
 <a href="../about.html">概要</a>
 <a href="../contact.html">お問い合わせ</a>
 </nav>
@@ -178,17 +178,17 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <li><a href="../roof-pitch-calculator/">屋根勾配計算機</a></li>
 <li><a href="../stairs-calculator/">階段計算機</a></li></ul></div>
 <div><h4>その他のLoonaツール</h4><ul>
-<li><a href="https://loonaautomation.github.io/loona-calculators/">Loona Calculators</a></li>
-<li><a href="https://loonaautomation.github.io/loona-qr-codes/">Loona QR Codes</a></li>
-<li><a href="https://loonaautomation.github.io/loona-image-compressor/">Loona Image Compressor</a></li>
-<li><a href="https://loonaautomation.github.io/">すべてのLoonaツール</a></li></ul></div>
+<li><a href="https://calculators.loonaautomation.com/ja/">Loona Calculators</a></li>
+<li><a href="https://qr.loonaautomation.com/">Loona QR Codes</a></li>
+<li><a href="https://image.loonaautomation.com/">Loona Image Compressor</a></li><li><a href="https://design.loonaautomation.com/ja/">Loona Design Studio</a></li>
+<li><a href="https://loonaautomation.com/ja/">すべてのLoonaツール</a></li></ul></div>
 <div><h4>Loona Construction Calculators</h4><ul>
 <li><a href="../about.html">概要</a></li>
 <li><a href="../contact.html">お問い合わせ</a></li>
 <li><a href="../privacy-policy.html">プライバシーポリシー</a></li>
 <li><a href="../terms.html">利用規約</a></li></ul></div>
 </div>
-<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; <a href="https://loonaautomation.github.io/">Loona Automation</a> プロジェクト。メートル法とヤードポンド法の無料建設計算機、登録不要。
+<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; <a href="https://loonaautomation.com/ja/">Loona Automation</a> プロジェクト。メートル法とヤードポンド法の無料建設計算機、登録不要。
 連絡先： <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
 </div></footer>
 <script>

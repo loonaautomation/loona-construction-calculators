@@ -19,7 +19,7 @@
 <meta name="twitter:title" content="バッテリー駆動時間計算機 — バッテリーは負荷をどれくらい動かせますか？（Ah、Wh、時間） | Loona Construction Calculators">
 <meta name="twitter:description" content="無料のバッテリー駆動時間計算機：バッテリーの電圧とアンペア時、負荷のワット数、放電深度、インバーター効率から、使用可能なワット時と時間単位の駆動時間が得られます — 太陽光、UPS、オフグリッドの計画に。">
 <meta name="twitter:image" content="https://construction.loonaautomation.com/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona バッテリー駆動時間計算機","url":"https://construction.loonaautomation.com/ja/battery-runtime-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona バッテリー駆動時間計算機","url":"https://construction.loonaautomation.com/ja/battery-runtime-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/ja/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"なぜ単に Ah を負荷のアンペアで割らないのですか？","acceptedAnswer":{"@type":"Answer","text":"負荷は通常、AC側でワット表記であり、二つの現実的な要因が介在するからです。自分で制限すべき放電深度と、インバーターの損失です。鉛蓄電池システムでは、両方を無視すると駆動時間を 40% 以上過大に見積もります。"}},{"@type":"Question","name":"どの放電深度を使うべきですか？","acceptedAnswer":{"@type":"Answer","text":"鉛蓄電池（AGMとゲルを含む）：妥当な耐用年数には 50%。LiFePO4 リチウム：80–90% が日常的に使われます。バッテリーメーカーのデータシートを確認してください — サイクル寿命は明記された DoD で示され、より深いサイクルは寿命を急激に縮めます。"}},{"@type":"Question","name":"複数のバッテリーをどう組み合わせますか？","acceptedAnswer":{"@type":"Answer","text":"直列では電圧が加わり Ah は同じままです（12 V 100 Ah を二つ直列 = 24 V 100 Ah）。並列では Ah が加わり電圧は同じままです（二つ並列 = 12 V 200 Ah）。どちらの場合も合計のワット時は同じです — バンクの合算した電圧と Ah を入力してください。"}},{"@type":"Question","name":"なぜ実際の駆動時間が短くなったのですか？","acceptedAnswer":{"@type":"Answer","text":"一般的な理由：バッテリーの Ah 定格は、ゆっくりした20時間放電で測られています — 速く引き出すと鉛蓄電池の供給量は減ります（ポイケルト効果）。冷えたバッテリーは保持量が減り、古いバッテリーは衰え、インバーターの待機消費が負荷に加わります。結果は最良のケースとして扱ってください。"}},{"@type":"Question","name":"負荷をDCから直接動かして、インバーターの損失を省けますか？","acceptedAnswer":{"@type":"Answer","text":"負荷がバッテリー電圧を受け入れる場合（照明、多くの 12 V 機器）、効率を 100% に設定してください — 実際には配線を見込んで 95–98% — すると駆動時間はそれに応じて増えます。AC専用の機器をバッテリーに直接つなぐことは決してしないでください。"}},{"@type":"Question","name":"これは太陽光パネル計算機とどう組み合わさりますか？","acceptedAnswer":{"@type":"Answer","text":"太陽光パネル計算機でアレイのサイズを設定し、毎日使うエネルギーを置き換えてください。そしてこのツールを使って、バッテリーバンクが必要な時間をカバーするか確認してください — オフグリッド設計の二つの半分です。"}}]}</script>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -29,7 +29,7 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/ja/"
     },
     {
       "@type": "ListItem",
@@ -130,7 +130,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <div class="brand">Loona <span>建設計算機</span></div>
 <nav>
 <a href="../">ホーム</a>
-<a href="https://loonaautomation.github.io/">Loona Automation</a>
+<a href="https://loonaautomation.com/ja/">Loona Automation</a>
 <a href="../about.html">概要</a>
 <a href="../contact.html">お問い合わせ</a>
 </nav>
@@ -179,17 +179,17 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <li><a href="../roof-pitch-calculator/">屋根勾配計算機</a></li>
 <li><a href="../stairs-calculator/">階段計算機</a></li></ul></div>
 <div><h4>その他のLoonaツール</h4><ul>
-<li><a href="https://loonaautomation.github.io/loona-calculators/">Loona Calculators</a></li>
-<li><a href="https://loonaautomation.github.io/loona-qr-codes/">Loona QR Codes</a></li>
-<li><a href="https://loonaautomation.github.io/loona-image-compressor/">Loona Image Compressor</a></li>
-<li><a href="https://loonaautomation.github.io/">すべてのLoonaツール</a></li></ul></div>
+<li><a href="https://calculators.loonaautomation.com/ja/">Loona Calculators</a></li>
+<li><a href="https://qr.loonaautomation.com/">Loona QR Codes</a></li>
+<li><a href="https://image.loonaautomation.com/">Loona Image Compressor</a></li><li><a href="https://design.loonaautomation.com/ja/">Loona Design Studio</a></li>
+<li><a href="https://loonaautomation.com/ja/">すべてのLoonaツール</a></li></ul></div>
 <div><h4>Loona Construction Calculators</h4><ul>
 <li><a href="../about.html">概要</a></li>
 <li><a href="../contact.html">お問い合わせ</a></li>
 <li><a href="../privacy-policy.html">プライバシーポリシー</a></li>
 <li><a href="../terms.html">利用規約</a></li></ul></div>
 </div>
-<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; <a href="https://loonaautomation.github.io/">Loona Automation</a> プロジェクト。メートル法とヤードポンド法の無料建設計算機、登録不要。
+<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; <a href="https://loonaautomation.com/ja/">Loona Automation</a> プロジェクト。メートル法とヤードポンド法の無料建設計算機、登録不要。
 連絡先： <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
 </div></footer>
 <script>

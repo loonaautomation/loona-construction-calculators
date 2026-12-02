@@ -19,7 +19,7 @@
 <meta name="twitter:title" content="AWG変換ツール — AWGから mm²、直径、kmあたりの抵抗へ（表） | Loona Construction Calculators">
 <meta name="twitter:description" content="無料のAWG変換ツール：AWGゲージから mm とインチでの直径、mm² での断面積、銅とアルミニウムのキロメートルあたりの抵抗へ — または mm² や直径から最も近い AWG を見つけます。">
 <meta name="twitter:image" content="https://construction.loonaautomation.com/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona AWG変換ツール","url":"https://construction.loonaautomation.com/ja/awg-converter/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona AWG変換ツール","url":"https://construction.loonaautomation.com/ja/awg-converter/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/ja/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"なぜ AWG は mm² のステップと一致しないのですか？","acceptedAnswer":{"@type":"Answer","text":"AWGは、19世紀に電線が何回伸線ダイスを通されたかから来ています — 数字が大きいほど細い電線です。そのサイズ（…3.31、5.26、8.37 mm²…）は、メートル法の優先サイズ（…2.5、4、6、10 mm²…）の間に位置するため、すべての換算は等価ではなく最も近い一致です。"}},{"@type":"Question","name":"少なくとも一定の mm² が必要な場合、どの AWG を選びますか？","acceptedAnswer":{"@type":"Answer","text":"断面積があなたの要件以上である AWG を選んでください。例：2.5 mm² が必要な場合、14 AWG は 2.08 mm² しかありません（不十分） — 2.62 mm² の 13 AWG が、それをカバーする最初のサイズです。この変換ツールは面積で最も近いものを表示します。最小要件については、最も近いものがあなたの数値を下回る場合は、一段太くしてください。"}},{"@type":"Question","name":"この変換ツールは許容電流（電線が何アンペア流せるか）を示しますか？","acceptedAnswer":{"@type":"Answer","text":"いいえ — 意図的にです。許容電流は絶縁の種類、施工方法、束ね方、周囲温度に依存し、地元の配線規程の表で定義されるもので、ゲージだけでは決まりません。このページはサイズと抵抗だけを変換します。降下には電線サイズ計算機と電圧降下計算機を、定格にはあなたの規程（または電気工事士）を使ってください。"}},{"@type":"Question","name":"なぜ抵抗は、私が見た一部の表と異なるのですか？","acceptedAnswer":{"@type":"Answer","text":"情報源は、想定する抵抗率（銅では 1.68 と 1.72 ×10⁻⁸ Ω·m の両方が一般的）、温度（20 °C と 25 °C）、導体が単線か撚線かによって異なります。違いは数パーセントです。このページは定数を明記しているので、すべての数値を再現できます。"}},{"@type":"Question","name":"未知の電線のゲージをどう測りますか？","acceptedAnswer":{"@type":"Answer","text":"絶縁を剥がし、ノギスやマイクロメータで導体の直径を測ってください（撚線の場合は、一本の素線を測り、その断面積に素線の本数を掛けるか、印刷された AWG ゲージ板を使ってください）。そして、ここで直径モードを使って最も近いゲージを求めてください。"}},{"@type":"Question","name":"1/0、2/0、3/0、4/0 は何を意味しますか？","acceptedAnswer":{"@type":"Answer","text":"1 AWG より下では、系列は 0（1/0 と表記）、00（2/0）、000（3/0）、0000（4/0）と続きます — 引き込み口、バッテリーケーブル、重いフィーダーに使う、次第に太くなる導体です。"}}]}</script>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -29,7 +29,7 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/ja/"
     },
     {
       "@type": "ListItem",
@@ -130,7 +130,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <div class="brand">Loona <span>建設計算機</span></div>
 <nav>
 <a href="../">ホーム</a>
-<a href="https://loonaautomation.github.io/">Loona Automation</a>
+<a href="https://loonaautomation.com/ja/">Loona Automation</a>
 <a href="../about.html">概要</a>
 <a href="../contact.html">お問い合わせ</a>
 </nav>
@@ -176,17 +176,17 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <li><a href="../roof-pitch-calculator/">屋根勾配計算機</a></li>
 <li><a href="../stairs-calculator/">階段計算機</a></li></ul></div>
 <div><h4>その他のLoonaツール</h4><ul>
-<li><a href="https://loonaautomation.github.io/loona-calculators/">Loona Calculators</a></li>
-<li><a href="https://loonaautomation.github.io/loona-qr-codes/">Loona QR Codes</a></li>
-<li><a href="https://loonaautomation.github.io/loona-image-compressor/">Loona Image Compressor</a></li>
-<li><a href="https://loonaautomation.github.io/">すべてのLoonaツール</a></li></ul></div>
+<li><a href="https://calculators.loonaautomation.com/ja/">Loona Calculators</a></li>
+<li><a href="https://qr.loonaautomation.com/">Loona QR Codes</a></li>
+<li><a href="https://image.loonaautomation.com/">Loona Image Compressor</a></li><li><a href="https://design.loonaautomation.com/ja/">Loona Design Studio</a></li>
+<li><a href="https://loonaautomation.com/ja/">すべてのLoonaツール</a></li></ul></div>
 <div><h4>Loona Construction Calculators</h4><ul>
 <li><a href="../about.html">概要</a></li>
 <li><a href="../contact.html">お問い合わせ</a></li>
 <li><a href="../privacy-policy.html">プライバシーポリシー</a></li>
 <li><a href="../terms.html">利用規約</a></li></ul></div>
 </div>
-<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; <a href="https://loonaautomation.github.io/">Loona Automation</a> プロジェクト。メートル法とヤードポンド法の無料建設計算機、登録不要。
+<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; <a href="https://loonaautomation.com/ja/">Loona Automation</a> プロジェクト。メートル法とヤードポンド法の無料建設計算機、登録不要。
 連絡先： <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
 </div></footer>
 <script>
