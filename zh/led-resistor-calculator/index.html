@@ -19,7 +19,7 @@
 <meta name="twitter:title" content="LED 电阻计算器 — 串联电阻值、标准 E12 规格与功率 | Loona 建筑计算器">
 <meta name="twitter:description" content="免费 LED 电阻计算器：供电电压、LED 正向电压、正向电流和串联 LED 数量给出以欧姆计的电阻、最接近的标准 E12 值、实际电流和电阻功率。">
 <meta name="twitter:image" content="https://construction.loonaautomation.com/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona LED 电阻计算器","url":"https://construction.loonaautomation.com/zh/led-resistor-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona LED 电阻计算器","url":"https://construction.loonaautomation.com/zh/led-resistor-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/zh/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"我的 LED 正向电压是多少？","acceptedAnswer":{"@type":"Answer","text":"最好查数据表。典型范围：红 1.8–2.2 V，橙/黄 2.0–2.2 V，绿 2.2–3.2 V（旧绿约 2.2，现代高亮约 3），蓝和白 3.0–3.4 V，红外约 1.2–1.5 V。对小型指示 LED 拿不准时，2.0 V（红）或 3.2 V（白/蓝）是安全的规划数值。"}},{"@type":"Question","name":"为什么不能把 LED 直接接到电池上？","acceptedAnswer":{"@type":"Answer","text":"LED 的电流在超过其正向电压后随电压爆炸性上升 — 多零点几伏就可能意味着十倍电流、过热和损坏。串联电阻把这道悬崖变成可控的斜坡。"}},{"@type":"Question","name":"可以把多个 LED 并联在一个电阻上吗？","acceptedAnswer":{"@type":"Answer","text":"这是不好的做法：没有两个 LED 的正向电压完全相同，因此一个会抢占电流、运行更热、其 Vf 进一步下降、抢占更多 — 热失控直到损坏。给每个并联 LED（或串联串）配自己的电阻。"}},{"@type":"Question","name":"如果计算值介于两个标准规格之间怎么办？","acceptedAnswer":{"@type":"Answer","text":"始终向上取整到下一个 E12 值。LED 在略低于其额定电流下运行 — 亮度只略有下降（人眼是对数感知的），而寿命和可靠性提高。"}},{"@type":"Question","name":"我需要多大功率的电阻？","acceptedAnswer":{"@type":"Answer","text":"经验法则：至少为计算功耗的两倍，使电阻运行凉爽、数值保持稳定。对常见的 5 V / 20 mA 情况，几乎任何 0.25 W 电阻都足够；对 12 V 电源或功率 LED，查看计算器显示的数字。"}},{"@type":"Question","name":"这适用于 LED 灯带和大功率 LED 吗？","acceptedAnswer":{"@type":"Answer","text":"LED 灯带内置电阻 — 只需提供额定电压。大功率 LED（1 W 及以上）通常由恒流驱动器驱动而不是电阻，因为电阻浪费大量功率，且电流会随 LED 升温漂移。"}}]}</script>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -29,7 +29,7 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/zh/"
     },
     {
       "@type": "ListItem",
@@ -130,7 +130,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <div class="brand">Loona <span>建筑计算器</span></div>
 <nav>
 <a href="../">首页</a>
-<a href="https://loonaautomation.github.io/">Loona Automation</a>
+<a href="https://loonaautomation.com/zh/">Loona Automation</a>
 <a href="../about.html">关于</a>
 <a href="../contact.html">联系我们</a>
 </nav>
@@ -178,17 +178,17 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <li><a href="../roof-pitch-calculator/">屋顶坡度计算器</a></li>
 <li><a href="../stairs-calculator/">楼梯计算器</a></li></ul></div>
 <div><h4>更多 Loona 工具</h4><ul>
-<li><a href="https://loonaautomation.github.io/loona-calculators/">Loona 计算器</a></li>
-<li><a href="https://loonaautomation.github.io/loona-qr-codes/">Loona 二维码</a></li>
-<li><a href="https://loonaautomation.github.io/loona-image-compressor/">Loona 图片压缩</a></li>
-<li><a href="https://loonaautomation.github.io/">全部 Loona 工具</a></li></ul></div>
+<li><a href="https://calculators.loonaautomation.com/zh/">Loona 计算器</a></li>
+<li><a href="https://qr.loonaautomation.com/">Loona 二维码</a></li>
+<li><a href="https://image.loonaautomation.com/">Loona 图片压缩</a></li><li><a href="https://design.loonaautomation.com/zh/">Loona Design Studio</a></li>
+<li><a href="https://loonaautomation.com/zh/">全部 Loona 工具</a></li></ul></div>
 <div><h4>Loona 建筑计算器</h4><ul>
 <li><a href="../about.html">关于</a></li>
 <li><a href="../contact.html">联系我们</a></li>
 <li><a href="../privacy-policy.html">隐私政策</a></li>
 <li><a href="../terms.html">使用条款</a></li></ul></div>
 </div>
-<div class="bar">&copy; 2026 Loona 建筑计算器 &mdash; 一个 <a href="https://loonaautomation.github.io/">Loona Automation</a> 项目。免费建筑计算器，公制和英制单位，无需注册。
+<div class="bar">&copy; 2026 Loona 建筑计算器 &mdash; 一个 <a href="https://loonaautomation.com/zh/">Loona Automation</a> 项目。免费建筑计算器，公制和英制单位，无需注册。
 联系方式： <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
 </div></footer>
 <script>

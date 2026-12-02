@@ -19,7 +19,7 @@
 <meta name="twitter:title" content="电池续航计算器 — 电池能驱动负载多久？（Ah、Wh、小时）| Loona 建筑计算器">
 <meta name="twitter:description" content="免费电池续航计算器：电池伏特和安时、负载瓦特、放电深度和逆变器效率给出可用瓦时和以小时计的续航 — 用于太阳能、UPS 和离网规划。">
 <meta name="twitter:image" content="https://construction.loonaautomation.com/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona 电池续航计算器","url":"https://construction.loonaautomation.com/zh/battery-runtime-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona 电池续航计算器","url":"https://construction.loonaautomation.com/zh/battery-runtime-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/zh/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"为什么不能直接用 Ah 除以负载安培数？","acceptedAnswer":{"@type":"Answer","text":"因为负载通常在交流侧以瓦特计，而两个现实因素介入：您应限制的放电深度，以及逆变器的损耗。在铅酸系统上忽略两者会把续航高估 40% 或更多。"}},{"@type":"Question","name":"应该使用多大的放电深度？","acceptedAnswer":{"@type":"Answer","text":"铅酸（包括 AGM 和凝胶）：为合理使用寿命取 50%。LiFePO4 磷酸铁锂：通常使用 80–90%。核查电池制造商的数据表 — 循环寿命是在标明 DoD 下给出的，更深的循环会急剧缩短寿命。"}},{"@type":"Question","name":"如何组合多块电池？","acceptedAnswer":{"@type":"Answer","text":"串联时电压相加，Ah 不变（两个 12 V 100 Ah 串联 = 24 V 100 Ah）。并联时 Ah 相加，电压不变（两个并联 = 12 V 200 Ah）。两种方式总瓦时相同 — 输入电池组的合并伏特和 Ah。"}},{"@type":"Question","name":"为什么实际续航时间更短？","acceptedAnswer":{"@type":"Answer","text":"常见原因：电池的 Ah 额定值是在缓慢的 20 小时放电下测得的 — 放电更快，铅酸电池输出更少（Peukert 效应）；冷电池容量更小；旧电池衰减；逆变器待机消耗增加负载。把结果当作最好情况。"}},{"@type":"Question","name":"可以让负载直接用直流、省去逆变器损耗吗？","acceptedAnswer":{"@type":"Answer","text":"如果负载接受电池电压（灯具、许多 12 V 电器），把效率设为 100% — 实际上计入线路损耗应设 95–98% — 续航会相应增加。切勿把仅交流电器直接接到电池上。"}},{"@type":"Question","name":"这与太阳能板计算器如何配合？","acceptedAnswer":{"@type":"Answer","text":"用太阳能板计算器确定阵列规模，以替代您每天使用的能量，并用本工具核查电池组能覆盖您需要的小时数 — 这是离网设计的两个部分。"}}]}</script>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -29,7 +29,7 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/zh/"
     },
     {
       "@type": "ListItem",
@@ -130,7 +130,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <div class="brand">Loona <span>建筑计算器</span></div>
 <nav>
 <a href="../">首页</a>
-<a href="https://loonaautomation.github.io/">Loona Automation</a>
+<a href="https://loonaautomation.com/zh/">Loona Automation</a>
 <a href="../about.html">关于</a>
 <a href="../contact.html">联系我们</a>
 </nav>
@@ -179,17 +179,17 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <li><a href="../roof-pitch-calculator/">屋顶坡度计算器</a></li>
 <li><a href="../stairs-calculator/">楼梯计算器</a></li></ul></div>
 <div><h4>更多 Loona 工具</h4><ul>
-<li><a href="https://loonaautomation.github.io/loona-calculators/">Loona 计算器</a></li>
-<li><a href="https://loonaautomation.github.io/loona-qr-codes/">Loona 二维码</a></li>
-<li><a href="https://loonaautomation.github.io/loona-image-compressor/">Loona 图片压缩</a></li>
-<li><a href="https://loonaautomation.github.io/">全部 Loona 工具</a></li></ul></div>
+<li><a href="https://calculators.loonaautomation.com/zh/">Loona 计算器</a></li>
+<li><a href="https://qr.loonaautomation.com/">Loona 二维码</a></li>
+<li><a href="https://image.loonaautomation.com/">Loona 图片压缩</a></li><li><a href="https://design.loonaautomation.com/zh/">Loona Design Studio</a></li>
+<li><a href="https://loonaautomation.com/zh/">全部 Loona 工具</a></li></ul></div>
 <div><h4>Loona 建筑计算器</h4><ul>
 <li><a href="../about.html">关于</a></li>
 <li><a href="../contact.html">联系我们</a></li>
 <li><a href="../privacy-policy.html">隐私政策</a></li>
 <li><a href="../terms.html">使用条款</a></li></ul></div>
 </div>
-<div class="bar">&copy; 2026 Loona 建筑计算器 &mdash; 一个 <a href="https://loonaautomation.github.io/">Loona Automation</a> 项目。免费建筑计算器，公制和英制单位，无需注册。
+<div class="bar">&copy; 2026 Loona 建筑计算器 &mdash; 一个 <a href="https://loonaautomation.com/zh/">Loona Automation</a> 项目。免费建筑计算器，公制和英制单位，无需注册。
 联系方式： <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
 </div></footer>
 <script>

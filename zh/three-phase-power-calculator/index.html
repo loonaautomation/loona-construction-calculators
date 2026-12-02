@@ -19,7 +19,7 @@
 <meta name="twitter:title" content="三相功率计算器 — 根据伏特、安培和功率因数得到 kW、kVA 与 kvar | Loona 建筑计算器">
 <meta name="twitter:description" content="免费三相功率计算器：线电压、线电流和功率因数给出平衡负载的有功功率（kW）、视在功率（kVA）和无功功率（kvar）。">
 <meta name="twitter:image" content="https://construction.loonaautomation.com/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona 三相功率计算器","url":"https://construction.loonaautomation.com/zh/three-phase-power-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona 三相功率计算器","url":"https://construction.loonaautomation.com/zh/three-phase-power-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/zh/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"为什么是 √3 而不是 3？","acceptedAnswer":{"@type":"Answer","text":"因为线电压本身是线对中性线电压的 √3 倍（400 V = √3 × 230 V）。用 √3 × V（线电压）× I 正好把三相各算一次。如果误用 3 × 400 × I，功率会被高估 73%。"}},{"@type":"Question","name":"如果负载不平衡怎么办？","acceptedAnswer":{"@type":"Answer","text":"那样单个 √3 计算不再适用 — 把每一相分别作为单相负载计算（线对中性点 V × 该相电流 × 其 PF），再把三相相加。不平衡还会给中性线加载，而平衡负载数学假设它闲置。"}},{"@type":"Question","name":"三相电机的功率因数是多少？","acceptedAnswer":{"@type":"Answer","text":"满载的感应电机通常运行在 0.8–0.9；轻载时可降到 0.6 或更低。铭牌或电能质量表给出真实数值 — 电流随 PF 变化很大，kW 变化小得多。"}},{"@type":"Question","name":"如何反向换算 — kW 换算为安培？","acceptedAnswer":{"@type":"Answer","text":"变换公式：I = kW × 1,000 ÷ (√3 × V × PF)。瓦特换算安培计算器有三相选项，做的正是这件事，电机电流计算器在此基础上还计入电机效率。"}},{"@type":"Question","name":"用通俗的话说，kvar 是什么？","acceptedAnswer":{"@type":"Answer","text":"电机和变压器每个周期借用并返回的励磁功率。它不做功，但确实占用载流能力 — 这就是为什么用电容器校正它（参阅功率因数计算器）能释放电源容量。"}},{"@type":"Question","name":"400 V 是相电压还是线电压？","acceptedAnswer":{"@type":"Answer","text":"400 V 是线电压；该系统中每相对中性线为 230 V。本计算器需要线电压数值与线电流 — 正是钳形表和系统名称给出的那一对数值。"}}]}</script>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -29,7 +29,7 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/zh/"
     },
     {
       "@type": "ListItem",
@@ -130,7 +130,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <div class="brand">Loona <span>建筑计算器</span></div>
 <nav>
 <a href="../">首页</a>
-<a href="https://loonaautomation.github.io/">Loona Automation</a>
+<a href="https://loonaautomation.com/zh/">Loona Automation</a>
 <a href="../about.html">关于</a>
 <a href="../contact.html">联系我们</a>
 </nav>
@@ -178,17 +178,17 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <li><a href="../roof-pitch-calculator/">屋顶坡度计算器</a></li>
 <li><a href="../stairs-calculator/">楼梯计算器</a></li></ul></div>
 <div><h4>更多 Loona 工具</h4><ul>
-<li><a href="https://loonaautomation.github.io/loona-calculators/">Loona 计算器</a></li>
-<li><a href="https://loonaautomation.github.io/loona-qr-codes/">Loona 二维码</a></li>
-<li><a href="https://loonaautomation.github.io/loona-image-compressor/">Loona 图片压缩</a></li>
-<li><a href="https://loonaautomation.github.io/">全部 Loona 工具</a></li></ul></div>
+<li><a href="https://calculators.loonaautomation.com/zh/">Loona 计算器</a></li>
+<li><a href="https://qr.loonaautomation.com/">Loona 二维码</a></li>
+<li><a href="https://image.loonaautomation.com/">Loona 图片压缩</a></li><li><a href="https://design.loonaautomation.com/zh/">Loona Design Studio</a></li>
+<li><a href="https://loonaautomation.com/zh/">全部 Loona 工具</a></li></ul></div>
 <div><h4>Loona 建筑计算器</h4><ul>
 <li><a href="../about.html">关于</a></li>
 <li><a href="../contact.html">联系我们</a></li>
 <li><a href="../privacy-policy.html">隐私政策</a></li>
 <li><a href="../terms.html">使用条款</a></li></ul></div>
 </div>
-<div class="bar">&copy; 2026 Loona 建筑计算器 &mdash; 一个 <a href="https://loonaautomation.github.io/">Loona Automation</a> 项目。免费建筑计算器，公制和英制单位，无需注册。
+<div class="bar">&copy; 2026 Loona 建筑计算器 &mdash; 一个 <a href="https://loonaautomation.com/zh/">Loona Automation</a> 项目。免费建筑计算器，公制和英制单位，无需注册。
 联系方式： <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
 </div></footer>
 <script>
