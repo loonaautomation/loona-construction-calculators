@@ -19,7 +19,7 @@
 <meta name="twitter:title" content="Kolmivaihetehon laskuri — kW, kVA & kvar volteista, ampeereista ja tehokertoimesta | Loona Construction Calculators">
 <meta name="twitter:description" content="Ilmainen kolmivaihetehon laskuri: vaiheiden välinen jännite, vaihevirta ja tehokerroin antavat pätötehon kilowatteina, näennäistehon kVA:ina ja loistehon kvar:ina tasapainotetuille kuormille.">
 <meta name="twitter:image" content="https://construction.loonaautomation.com/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona Kolmivaihetehon laskuri","url":"https://construction.loonaautomation.com/fi/three-phase-power-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona Kolmivaihetehon laskuri","url":"https://construction.loonaautomation.com/fi/three-phase-power-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Miksi √3 eikä pelkkä 3?","acceptedAnswer":{"@type":"Answer","text":"Koska vaiheiden välinen jännite itsessään on √3 kertaa vaiheen ja nollan välinen jännite (400 V = √3 × 230 V). Kaava √3 × V(vaihe-vaihe) × I laskee kaikki kolme vaihetta tasan kerran. Jos käytät vahingossa kaavaa 3 × 400 × I, yliarvioit tehon 73%:lla."}},{"@type":"Question","name":"Entä jos kuormani on epätasapainossa?","acceptedAnswer":{"@type":"Answer","text":"Silloin yksi √3-laskenta ei enää päde — laske jokainen vaihe erikseen yksivaiheisena kuormana (V vaihe-nolla × kyseisen vaiheen virta × sen tehokerroin) ja laske kolme yhteen. Epätasapaino kuormittaa myös nollaa, jonka tasapainotetun kuorman matematiikka olettaa olevan tyhjäkäynnillä."}},{"@type":"Question","name":"Mikä tehokerroin kolmivaihemoottoreilla on?","acceptedAnswer":{"@type":"Answer","text":"Kuormitettu oikosulkumoottori toimii tyypillisesti arvolla 0.8–0.9; kevyesti kuormitettuna se voi pudota arvoon 0.6 tai alle. Arvokilpi tai sähkönlaatumittari antaa todellisen arvon — virta muuttuu paljon tehokertoimen mukana, kW-arvo paljon vähemmän."}},{"@type":"Question","name":"Miten menen taaksepäin — kW ampeereiksi?","acceptedAnswer":{"@type":"Answer","text":"Järjestä uudelleen: I = kW × 1,000 ÷ (√3 × V × PF). Watts to Amps -laskurissa on kolmivaihevaihtoehto, joka tekee täsmälleen tämän, ja Motor Current -laskuri lisää päälle moottorin hyötysuhteen."}},{"@type":"Question","name":"Mikä on kvar selkokielellä?","acceptedAnswer":{"@type":"Answer","text":"Magnetoiva teho, jonka moottorit ja muuntajat lainaavat ja palauttavat joka jaksolla. Se ei tee työtä, mutta se varaa virrankantokykyä — minkä vuoksi sen korjaaminen kondensaattoreilla (katso Tehokerroinlaskuri) vapauttaa syöttökapasiteettia."}},{"@type":"Question","name":"Onko 400 V vaihe- vai vaiheiden välinen jännite?","acceptedAnswer":{"@type":"Answer","text":"400 V on vaiheiden välinen jännite; jokainen vaihe on 230 V nollaan nähden kyseisessä järjestelmässä. Tämä laskuri tarvitsee vaiheiden välisen jännitteen ja vaihevirran — parin, jonka saat virtapihdillä ja järjestelmän nimellä."}}]}</script>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -29,7 +29,7 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/"
     },
     {
       "@type": "ListItem",
@@ -130,7 +130,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <div class="brand">Loona <span>Rakentamislaskurit</span></div>
 <nav>
 <a href="../">Etusivu</a>
-<a href="https://loonaautomation.github.io/">Loona Automation</a>
+<a href="https://loonaautomation.com/">Loona Automation</a>
 <a href="../about.html">Tietoa</a>
 <a href="../contact.html">Yhteystiedot</a>
 </nav>
@@ -178,17 +178,17 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <li><a href="../roof-pitch-calculator/">Kattokaltevuuslaskuri</a></li>
 <li><a href="../stairs-calculator/">Porraslaskuri</a></li></ul></div>
 <div><h4>Lisää Loona-työkaluja</h4><ul>
-<li><a href="https://loonaautomation.github.io/loona-calculators/">Loona Calculators</a></li>
-<li><a href="https://loonaautomation.github.io/loona-qr-codes/">Loona QR Codes</a></li>
-<li><a href="https://loonaautomation.github.io/loona-image-compressor/">Loona Image Compressor</a></li>
-<li><a href="https://loonaautomation.github.io/">Kaikki Loona-työkalut</a></li></ul></div>
+<li><a href="https://calculators.loonaautomation.com/fi/">Loona Calculators</a></li>
+<li><a href="https://qr.loonaautomation.com/">Loona QR Codes</a></li>
+<li><a href="https://image.loonaautomation.com/">Loona Image Compressor</a></li><li><a href="https://design.loonaautomation.com/fi/">Loona Design Studio</a></li>
+<li><a href="https://loonaautomation.com/fi/">Kaikki Loona-työkalut</a></li></ul></div>
 <div><h4>Loona Rakentamislaskurit</h4><ul>
 <li><a href="../about.html">Tietoa</a></li>
 <li><a href="../contact.html">Yhteystiedot</a></li>
 <li><a href="../privacy-policy.html">Tietosuojakäytäntö</a></li>
 <li><a href="../terms.html">Käyttöehdot</a></li></ul></div>
 </div>
-<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; <a href="https://loonaautomation.github.io/">Loona Automation</a> projekti. Ilmaiset rakentamislaskurit metrisissä ja tuumayksiköissä, ei rekisteröitymistä.
+<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; <a href="https://loonaautomation.com/">Loona Automation</a> projekti. Ilmaiset rakentamislaskurit metrisissä ja tuumayksiköissä, ei rekisteröitymistä.
 Yhteystiedot: <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
 </div></footer>
 <script>

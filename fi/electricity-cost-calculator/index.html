@@ -19,7 +19,7 @@
 <meta name="twitter:title" content="Sähkökustannuslaskuri — Mitä laite maksaa päivässä, kuukaudessa ja vuodessa | Loona Construction Calculators">
 <meta name="twitter:description" content="Ilmainen sähkökustannuslaskuri: laitteen watit (tai ampeerit × voltit), tunnit päivässä, päivät kuukaudessa ja hinta per kWh antavat käytetyt kWh-arvot ja kustannuksen päivässä, kuukaudessa ja vuodessa — missä tahansa valuutassa.">
 <meta name="twitter:image" content="https://construction.loonaautomation.com/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona Sähkökustannuslaskuri","url":"https://construction.loonaautomation.com/fi/electricity-cost-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona Sähkökustannuslaskuri","url":"https://construction.loonaautomation.com/fi/electricity-cost-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Mistä löydän hintani per kWh?","acceptedAnswer":{"@type":"Answer","text":"Sähkölaskussasi: joko ilmoitettu yksikköhinta tai jaa kokonaisenergiamaksu kulutetuilla kilowattitunneilla. Sisällytä vain yksikkökohtaiset energiamaksut, jos haluat puhtaan käyttökustannuksen; perusmaksut ja verot koskevat riippumatta siitä, käykö tämä laite."}},{"@type":"Question","name":"Kilpi näyttää ampeerit, ei watteja — mitä teen?","acceptedAnswer":{"@type":"Answer","text":"Täytä ampeerit ja syöttöjännitteesi (230 V suurimmassa osassa Eurooppaa ja Pakistania, 120 V Pohjois-Amerikassa) ja anna laskurin kertoa ne: W = A × V. Jos täytät sekä ampeerit että voltit, ne ohittavat wattikentän."}},{"@type":"Question","name":"Miksi todellinen laskuni on arviota pienempi jääkaapille tai ilmastointilaitteelle?","acceptedAnswer":{"@type":"Answer","text":"Nuo laitteet käyvät jaksoittain: kompressori tai termostaatti kytkee kuorman päälle ja pois, joten keskimääräinen kulutus on usein 30–70% nimellisarvosta. Lämmittimet, vedenkeittimet, pumput ja valot sen sijaan kuluttavat lähellä nimelliswattejaan aina päällä ollessaan, joten arvio on niille tarkka."}},{"@type":"Question","name":"Miten lasken koko talon tai työpajan hinnan?","acceptedAnswer":{"@type":"Answer","text":"Laske suuret kuormat yksi kerrallaan — lämmitys, jäähdytys, vedenlämmitys, pumput ja valaistus ovat yleensä 80–90% laskusta — ja laske tulokset yhteen. Pienet aina päällä olevat kuormat (reitittimet, valmiustilassa olevat televisiot) ovat yksittäin halpoja, mutta käyvät 8,760 tuntia vuodessa, joten tarkista nekin."}},{"@type":"Question","name":"Toimiiko tämä missä tahansa maassa ja valuutassa?","acceptedAnswer":{"@type":"Answer","text":"Kyllä. Matematiikka on sama kaikkialla, ja tulokset ovat siinä valuutassa, jossa hintasi per kWh on — dollareina, puntina, euroina, rupioina. (Pakistanin täydelliseen porrastettuun kotitalouslaskuun käytä Loona Calculatorsin sähkölaskutyökalua, johon on linkki kaavaosiossa.)"}},{"@type":"Question","name":"Mikä on kWh selkokielellä?","acceptedAnswer":{"@type":"Answer","text":"1,000 W laitteen käyttö 1 tunnin ajan kuluttaa 1 kWh. 100 W lamppu vie 10 tuntia kuluttaakseen saman 1 kWh — siksi watit × tunnit, ei pelkät watit, määräävät kustannukset."}}]}</script>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -29,7 +29,7 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/"
     },
     {
       "@type": "ListItem",
@@ -130,7 +130,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <div class="brand">Loona <span>Rakentamislaskurit</span></div>
 <nav>
 <a href="../">Etusivu</a>
-<a href="https://loonaautomation.github.io/">Loona Automation</a>
+<a href="https://loonaautomation.com/">Loona Automation</a>
 <a href="../about.html">Tietoa</a>
 <a href="../contact.html">Yhteystiedot</a>
 </nav>
@@ -154,7 +154,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <strong>Energia päivässä (kWh)</strong> = Watit ÷ 1,000 × Tunnit päivässä<br>
 <strong>Energia kuukaudessa</strong> = kWh päivässä × Päiviä kuukaudessa &nbsp;·&nbsp; <strong>Energia vuodessa</strong> = kWh kuukaudessa × 12<br>
 <strong>Hinta</strong> = kWh × Hinta per kWh</p>
-<p>Yksi kilowattitunti on yksi kilowatti käynnissä yhden tunnin — se on yksikkö, jolla laskusi lasketaan. Tämä on yleinen laitteiden käyttökustannustyökalu mille tahansa maalle ja valuutalle. Täydelle kotitalouslaskulle Pakistanissa, mukaan lukien siellä sovellettavat porrashinnat, verot ja lisämaksut, käytä erillistä <a href="https://loonaautomation.github.io/loona-calculators/electricity-bill-calculator/">Pakistanin sähkölaskulaskuri Loona Laskureissa</a> sen sijaan — eri työkalu eri työhön.</p>
+<p>Yksi kilowattitunti on yksi kilowatti käynnissä yhden tunnin — se on yksikkö, jolla laskusi lasketaan. Tämä on yleinen laitteiden käyttökustannustyökalu mille tahansa maalle ja valuutalle. Täydelle kotitalouslaskulle Pakistanissa, mukaan lukien siellä sovellettavat porrashinnat, verot ja lisämaksut, käytä erillistä <a href="https://calculators.loonaautomation.com/fi/electricity-bill-calculator/">Pakistanin sähkölaskulaskuri Loona Laskureissa</a> sen sijaan — eri työkalu eri työhön.</p>
 <h3>Laskettu esimerkki</h3>
 <div class="exbox">Lämmitin: 1,500 W, 4 h/päivä, 30 päivää/kuukausi, hinta 0.30 per kWh. Energia päivässä = 1,500 ÷ 1,000 × 4 = <strong>6 kWh</strong>. Kuukaudessa = 6 × 30 = <strong>180 kWh</strong>. Kustannus kuukaudessa = 180 × 0.30 = <strong>54.00</strong>; päivässä = 6 × 0.30 = 1.80; vuodessa = 180 × 12 = 2,160 kWh, hinta 648.00.</div>
 
@@ -179,17 +179,17 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <li><a href="../roof-pitch-calculator/">Kattokaltevuuslaskuri</a></li>
 <li><a href="../stairs-calculator/">Porraslaskuri</a></li></ul></div>
 <div><h4>Lisää Loona-työkaluja</h4><ul>
-<li><a href="https://loonaautomation.github.io/loona-calculators/">Loona Calculators</a></li>
-<li><a href="https://loonaautomation.github.io/loona-qr-codes/">Loona QR Codes</a></li>
-<li><a href="https://loonaautomation.github.io/loona-image-compressor/">Loona Image Compressor</a></li>
-<li><a href="https://loonaautomation.github.io/">Kaikki Loona-työkalut</a></li></ul></div>
+<li><a href="https://calculators.loonaautomation.com/fi/">Loona Calculators</a></li>
+<li><a href="https://qr.loonaautomation.com/">Loona QR Codes</a></li>
+<li><a href="https://image.loonaautomation.com/">Loona Image Compressor</a></li><li><a href="https://design.loonaautomation.com/fi/">Loona Design Studio</a></li>
+<li><a href="https://loonaautomation.com/fi/">Kaikki Loona-työkalut</a></li></ul></div>
 <div><h4>Loona Rakentamislaskurit</h4><ul>
 <li><a href="../about.html">Tietoa</a></li>
 <li><a href="../contact.html">Yhteystiedot</a></li>
 <li><a href="../privacy-policy.html">Tietosuojakäytäntö</a></li>
 <li><a href="../terms.html">Käyttöehdot</a></li></ul></div>
 </div>
-<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; <a href="https://loonaautomation.github.io/">Loona Automation</a> projekti. Ilmaiset rakentamislaskurit metrisissä ja tuumayksiköissä, ei rekisteröitymistä.
+<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; <a href="https://loonaautomation.com/">Loona Automation</a> projekti. Ilmaiset rakentamislaskurit metrisissä ja tuumayksiköissä, ei rekisteröitymistä.
 Yhteystiedot: <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
 </div></footer>
 <script>

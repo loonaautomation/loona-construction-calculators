@@ -19,7 +19,7 @@
 <meta name="twitter:title" content="dB-muunnin — Teho- ja jännitesuhteet desibeleiksi, dBm milliwateiksi ja wateiksi | Loona Construction Calculators">
 <meta name="twitter:description" content="Ilmainen desibelimuunnin: tehosuhteet ja jännitesuhteet desibeleiksi omalla vertailullasi, dBm milliwateiksi ja wateiksi ja teho takaisin arvoiksi dBm ja dBW — kaavat ja läpilasketut esimerkit.">
 <meta name="twitter:image" content="https://construction.loonaautomation.com/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona dB-muunnin","url":"https://construction.loonaautomation.com/fi/db-converter/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona dB-muunnin","url":"https://construction.loonaautomation.com/fi/db-converter/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Miksi kaavoja on kaksi — 10 log ja 20 log?","acceptedAnswer":{"@type":"Answer","text":"Desibelit määritellään teholla. Tehosuhteet käyttävät kaavaa 10 × log. Koska teho on verrannollinen jännitteen neliöön (samalla impedanssilla), neliö muuttuu logaritmissa kertoimeksi kaksi — siksi 20 × log jännite- ja virtasuhteille. Niiden sekoittaminen on yleisin dB-virhe."}},{"@type":"Question","name":"Mikä on dBm, ja miten se eroaa pelkästä dB:stä?","acceptedAnswer":{"@type":"Answer","text":"Pelkkä dB on suhde — se tarvitsee 'mihin verrattuna'. dBm kiinnittää vertailun 1 milliwattiin, joten se ilmaisee absoluuttisen tehon: lähetin arvolla +30 dBm antaa 1 W; vastaanotettu signaali arvolla −90 dBm on miljardisosa milliwatista. dBW tekee saman suhteessa 1 W arvoon."}},{"@type":"Question","name":"Mitä negatiivinen dB- tai dBm-arvo tarkoittaa?","acceptedAnswer":{"@type":"Answer","text":"Negatiivinen suhde desibeleinä tarkoittaa, että arvo on pienempi kuin vertailuarvonsa (puolet tehosta = −3.01 dB). Negatiivinen dBm tarkoittaa alle 1 mW tehoa — normaalia ja odotettua vastaanotetuille radiosignaaleille, jotka ovat tavallisesti −70…−110 dBm."}},{"@type":"Question","name":"Miten vahvistinvahvistukset desibeleinä yhdistyvät?","acceptedAnswer":{"@type":"Answer","text":"Ne summautuvat — se on logaritmien tarkoitus. Esivahvistin +20 dB ja sen jälkeen tehovahvistin +26 dB antavat yhteensä +46 dB; kaapeli, joka hävittää 3 dB, vähentää 3. Työskentely dB-yksiköissä muuttaa kertolaskujen ketjun yksinkertaiseksi yhteen- ja vähennyslaskuksi."}},{"@type":"Question","name":"Pätekö jännitesuhdesääntö aina?","acceptedAnswer":{"@type":"Answer","text":"Vain, kun molemmat jännitteet mitataan saman impedanssin yli — totta useimpien ääni- ja RF-ketjujen sisällä. Jännitteen vertaaminen 50 Ω pisteessä 600 Ω pisteessä olevaan pelkällä 20 log -kaavalla vääristää tehosuhteen; muunna tehon kautta, kun impedanssit eroavat."}},{"@type":"Question","name":"Miten dB liittyy näkemiini äänitasoihin?","acceptedAnswer":{"@type":"Answer","text":"Äänenpainetaso käyttää dB SPL -arvoa, jonka viite on 20 µPa (kuulokynnys), jännitetyylisellä 20 log -laskennalla, koska kyseessä on painesuhde. Tämä muunnin käsittelee sähköisiä suhteita ja dBm-arvoja; SPL on samaa matematiikkaa eri kiinteällä viitteellä."}}]}</script>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -29,7 +29,7 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/"
     },
     {
       "@type": "ListItem",
@@ -130,7 +130,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <div class="brand">Loona <span>Rakentamislaskurit</span></div>
 <nav>
 <a href="../">Etusivu</a>
-<a href="https://loonaautomation.github.io/">Loona Automation</a>
+<a href="https://loonaautomation.com/">Loona Automation</a>
 <a href="../about.html">Tietoa</a>
 <a href="../contact.html">Yhteystiedot</a>
 </nav>
@@ -179,17 +179,17 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <li><a href="../roof-pitch-calculator/">Kattokaltevuuslaskuri</a></li>
 <li><a href="../stairs-calculator/">Porraslaskuri</a></li></ul></div>
 <div><h4>Lisää Loona-työkaluja</h4><ul>
-<li><a href="https://loonaautomation.github.io/loona-calculators/">Loona Calculators</a></li>
-<li><a href="https://loonaautomation.github.io/loona-qr-codes/">Loona QR Codes</a></li>
-<li><a href="https://loonaautomation.github.io/loona-image-compressor/">Loona Image Compressor</a></li>
-<li><a href="https://loonaautomation.github.io/">Kaikki Loona-työkalut</a></li></ul></div>
+<li><a href="https://calculators.loonaautomation.com/fi/">Loona Calculators</a></li>
+<li><a href="https://qr.loonaautomation.com/">Loona QR Codes</a></li>
+<li><a href="https://image.loonaautomation.com/">Loona Image Compressor</a></li><li><a href="https://design.loonaautomation.com/fi/">Loona Design Studio</a></li>
+<li><a href="https://loonaautomation.com/fi/">Kaikki Loona-työkalut</a></li></ul></div>
 <div><h4>Loona Rakentamislaskurit</h4><ul>
 <li><a href="../about.html">Tietoa</a></li>
 <li><a href="../contact.html">Yhteystiedot</a></li>
 <li><a href="../privacy-policy.html">Tietosuojakäytäntö</a></li>
 <li><a href="../terms.html">Käyttöehdot</a></li></ul></div>
 </div>
-<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; <a href="https://loonaautomation.github.io/">Loona Automation</a> projekti. Ilmaiset rakentamislaskurit metrisissä ja tuumayksiköissä, ei rekisteröitymistä.
+<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; <a href="https://loonaautomation.com/">Loona Automation</a> projekti. Ilmaiset rakentamislaskurit metrisissä ja tuumayksiköissä, ei rekisteröitymistä.
 Yhteystiedot: <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
 </div></footer>
 <script>
