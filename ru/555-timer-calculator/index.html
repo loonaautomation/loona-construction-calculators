@@ -19,7 +19,7 @@
 <meta name="twitter:title" content="Калькулятор таймера 555 — частота и коэффициент заполнения в автоколебательном режиме, ширина импульса в ждущем режиме | Loona Construction Calculators">
 <meta name="twitter:description" content="Бесплатный калькулятор таймера 555: в астабильном режиме даёт частоту, коэффициент заполнения и времена HIGH/LOW по R1, R2 и C; в моностабильном режиме даёт ширину импульса по R и C — стандартные формулы 1.44 и 1.1.">
 <meta name="twitter:image" content="https://construction.loonaautomation.com/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Калькулятор таймера 555 от Loona","url":"https://construction.loonaautomation.com/ru/555-timer-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Калькулятор таймера 555 от Loona","url":"https://construction.loonaautomation.com/ru/555-timer-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/ru/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Почему стандартная нестабильная схема не может опуститься ниже 50% коэффициента заполнения?","acceptedAnswer":{"@type":"Answer","text":"Времязадающий конденсатор заряжается через R1 + R2, а разряжается только через R2, поэтому время HIGH всегда больше из двух. Классические исправления: диод параллельно R2, чтобы заряд обходил его, снятие выхода с другой точки или установка инвертора после 555, если вам просто нужна противоположная полярность."}},{"@type":"Question","name":"Какие диапазоны резисторов и конденсаторов работают хорошо?","acceptedAnswer":{"@type":"Answer","text":"Держите R1 и R2 примерно между 1 kΩ и 1 MΩ, а конденсатор — между примерно 100 pF (0.0001 µF) и несколькими сотнями µF. Очень большие электролитические конденсаторы имеют достаточно утечки, чтобы испортить долгие выдержки времени; очень маленькие конденсаторы подавляются паразитной ёмкостью платы."}},{"@type":"Question","name":"Меняет ли напряжение питания частоту?","acceptedAnswer":{"@type":"Answer","text":"Почти никак — 555 сравнивает напряжение конденсатора с ⅓ и ⅔ того питания, которое ему подано, поэтому дроби сокращаются. Температура и допуски компонентов (у электролитических конденсаторов часто ±20%) на практике имеют гораздо большее значение."}},{"@type":"Question","name":"Насколько точны эти формулы?","acceptedAnswer":{"@type":"Answer","text":"Это формулы из технического описания (с использованием 1.44 / 0.693 / 1.1), и они настолько точны, насколько точны ваши компоненты: резистор 1% с плёночным конденсатором 10% даёт результат в несколько процентов; электролитический конденсатор ±20% даёт результат ±20%. Для точного отсчёта времени измеряйте и подстраивайте либо используйте таймер на кварце."}},{"@type":"Question","name":"В чём разница между биполярной версией 555 и версиями CMOS?","acceptedAnswer":{"@type":"Answer","text":"Версии CMOS (TLC555, LMC555, ICM7555) работают с меньшим энергопотреблением и на более высокой частоте и имеют более мягкое поведение выхода, но формулы синхронизации идентичны. Биполярный NE555 может отдавать/принимать на выходе около 200 mA; типы CMOS дают меньше — проверьте паспорт вашего изделия."}},{"@type":"Question","name":"Может ли 555 напрямую управлять реле или двигателем?","acceptedAnswer":{"@type":"Answer","text":"Выход биполярного 555 выдерживает примерно до 200 mA — достаточно для катушки небольшого реле (с обратным диодом параллельно ей). Для двигателей и более крупных нагрузок нужен транзисторный или MOSFET-каскад — 555 обеспечивает синхронизацию, транзистор обеспечивает силу."}}]}</script>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -29,7 +29,7 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/ru/"
     },
     {
       "@type": "ListItem",
@@ -130,7 +130,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <div class="brand">Loona <span>Строительные калькуляторы</span></div>
 <nav>
 <a href="../">Главная</a>
-<a href="https://loonaautomation.github.io/">Loona Automation</a>
+<a href="https://loonaautomation.com/ru/">Loona Automation</a>
 <a href="../about.html">О нас</a>
 <a href="../contact.html">Контакты</a>
 </nav>
@@ -178,17 +178,17 @@ t<sub>ВЫСОКИЙ</sub> = 0.693 × (R1 + R2) × C &nbsp;·&nbsp; t<sub>НИЗ
 <li><a href="../roof-pitch-calculator/">Калькулятор уклона кровли</a></li>
 <li><a href="../stairs-calculator/">Калькулятор лестниц</a></li></ul></div>
 <div><h4>Ещё инструменты Loona</h4><ul>
-<li><a href="https://loonaautomation.github.io/loona-calculators/">Loona Calculators</a></li>
-<li><a href="https://loonaautomation.github.io/loona-qr-codes/">Loona QR Codes</a></li>
-<li><a href="https://loonaautomation.github.io/loona-image-compressor/">Loona Image Compressor</a></li>
-<li><a href="https://loonaautomation.github.io/">Все инструменты Loona</a></li></ul></div>
+<li><a href="https://calculators.loonaautomation.com/ru/">Loona Calculators</a></li>
+<li><a href="https://qr.loonaautomation.com/">Loona QR Codes</a></li>
+<li><a href="https://image.loonaautomation.com/">Loona Image Compressor</a></li><li><a href="https://design.loonaautomation.com/ru/">Loona Design Studio</a></li>
+<li><a href="https://loonaautomation.com/ru/">Все инструменты Loona</a></li></ul></div>
 <div><h4>Loona Construction Calculators</h4><ul>
 <li><a href="../about.html">О нас</a></li>
 <li><a href="../contact.html">Контакты</a></li>
 <li><a href="../privacy-policy.html">Политика конфиденциальности</a></li>
 <li><a href="../terms.html">Условия использования</a></li></ul></div>
 </div>
-<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; проект компании <a href="https://loonaautomation.github.io/">Loona Automation</a> проект. Бесплатные строительные калькуляторы в метрических и имперских единицах, без регистрации.
+<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; проект компании <a href="https://loonaautomation.com/ru/">Loona Automation</a> проект. Бесплатные строительные калькуляторы в метрических и имперских единицах, без регистрации.
 Контакты: <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
 </div></footer>
 <script>

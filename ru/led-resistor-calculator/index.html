@@ -19,7 +19,7 @@
 <meta name="twitter:title" content="Калькулятор резистора для светодиода — значение последовательного резистора, стандартный размер E12 и мощность | Loona Construction Calculators">
 <meta name="twitter:description" content="Бесплатный калькулятор резистора для светодиода: напряжение питания, прямое напряжение светодиода, прямой ток и количество светодиодов, соединённых последовательно, дают сопротивление резистора в омах, ближайшее стандартное значение E12, фактический ток и мощность резистора.">
 <meta name="twitter:image" content="https://construction.loonaautomation.com/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Калькулятор резистора для светодиода от Loona","url":"https://construction.loonaautomation.com/ru/led-resistor-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Калькулятор резистора для светодиода от Loona","url":"https://construction.loonaautomation.com/ru/led-resistor-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/ru/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Какое прямое напряжение у моего светодиода?","acceptedAnswer":{"@type":"Answer","text":"В идеале — из его документации. Типичные диапазоны: красный 1.8–2.2 V, оранжевый/жёлтый 2.0–2.2 V, зелёный 2.2–3.2 V (старый зелёный ~2.2, современный высокой яркости ~3), синий и белый 3.0–3.4 V, инфракрасный ~1.2–1.5 V. Если сомневаетесь, для небольшого индикаторного светодиода безопасными плановыми значениями будут 2.0 V (красный) или 3.2 V (белый/синий)."}},{"@type":"Question","name":"Почему нельзя подключить светодиод напрямую к батарее?","acceptedAnswer":{"@type":"Answer","text":"Ток светодиода взрывообразно растёт с напряжением после превышения прямого напряжения — лишняя доля вольта может означать десятикратный ток, перегрев и выход из строя. Последовательный резистор превращает этот обрыв в управляемый наклон."}},{"@type":"Question","name":"Можно ли подключить светодиоды параллельно к одному резистору?","acceptedAnswer":{"@type":"Answer","text":"Это плохая практика: не бывает двух светодиодов с совершенно одинаковым прямым напряжением, поэтому один забирает больше тока, сильнее нагревается, его Vf падает ещё ниже, и он забирает ещё больше — тепловой разгон, пока он не выйдет из строя. Дайте каждому параллельному светодиоду (или последовательной цепочке) собственный резистор."}},{"@type":"Question","name":"А если рассчитанное значение между стандартными размерами?","acceptedAnswer":{"@type":"Answer","text":"Всегда округляйте вверх до следующего значения E12. Светодиод работает немного ниже номинального тока — яркость снижается лишь слегка (глаз логарифмичен), а срок службы и надёжность растут."}},{"@type":"Question","name":"Какая мощность резистора мне нужна?","acceptedAnswer":{"@type":"Answer","text":"Как минимум вдвое больше расчётной рассеиваемой мощности — таково практическое правило, чтобы резистор работал холодным, а его значение оставалось стабильным. Для обычного случая 5 V / 20 mA почти любого резистора на 0.25 W достаточно; для источников 12 V или мощных светодиодов проверьте цифру, которую показывает калькулятор."}},{"@type":"Question","name":"Работает ли это для светодиодных лент и мощных светодиодов?","acceptedAnswer":{"@type":"Answer","text":"В светодиодные ленты резисторы уже встроены — просто подайте номинальное напряжение. Мощные светодиоды (1 W и выше) обычно питаются от драйвера постоянного тока, а не через резистор, потому что резистор тратит много мощности, а ток дрейфует по мере нагрева светодиода."}}]}</script>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -29,7 +29,7 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/ru/"
     },
     {
       "@type": "ListItem",
@@ -130,7 +130,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <div class="brand">Loona <span>Строительные калькуляторы</span></div>
 <nav>
 <a href="../">Главная</a>
-<a href="https://loonaautomation.github.io/">Loona Automation</a>
+<a href="https://loonaautomation.com/ru/">Loona Automation</a>
 <a href="../about.html">О нас</a>
 <a href="../contact.html">Контакты</a>
 </nav>
@@ -178,17 +178,17 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <li><a href="../roof-pitch-calculator/">Калькулятор уклона кровли</a></li>
 <li><a href="../stairs-calculator/">Калькулятор лестниц</a></li></ul></div>
 <div><h4>Ещё инструменты Loona</h4><ul>
-<li><a href="https://loonaautomation.github.io/loona-calculators/">Loona Calculators</a></li>
-<li><a href="https://loonaautomation.github.io/loona-qr-codes/">Loona QR Codes</a></li>
-<li><a href="https://loonaautomation.github.io/loona-image-compressor/">Loona Image Compressor</a></li>
-<li><a href="https://loonaautomation.github.io/">Все инструменты Loona</a></li></ul></div>
+<li><a href="https://calculators.loonaautomation.com/ru/">Loona Calculators</a></li>
+<li><a href="https://qr.loonaautomation.com/">Loona QR Codes</a></li>
+<li><a href="https://image.loonaautomation.com/">Loona Image Compressor</a></li><li><a href="https://design.loonaautomation.com/ru/">Loona Design Studio</a></li>
+<li><a href="https://loonaautomation.com/ru/">Все инструменты Loona</a></li></ul></div>
 <div><h4>Loona Construction Calculators</h4><ul>
 <li><a href="../about.html">О нас</a></li>
 <li><a href="../contact.html">Контакты</a></li>
 <li><a href="../privacy-policy.html">Политика конфиденциальности</a></li>
 <li><a href="../terms.html">Условия использования</a></li></ul></div>
 </div>
-<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; проект компании <a href="https://loonaautomation.github.io/">Loona Automation</a> проект. Бесплатные строительные калькуляторы в метрических и имперских единицах, без регистрации.
+<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; проект компании <a href="https://loonaautomation.com/ru/">Loona Automation</a> проект. Бесплатные строительные калькуляторы в метрических и имперских единицах, без регистрации.
 Контакты: <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
 </div></footer>
 <script>

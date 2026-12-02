@@ -19,7 +19,7 @@
 <meta name="twitter:title" content="Калькулятор цветовой маркировки резисторов — 4, 5 и 6 полос + обратное преобразование (значение в полосы) | Loona Construction Calculators">
 <meta name="twitter:description" content="Бесплатный калькулятор цветового кода резисторов: выберите цвета полос на резисторе с 4, 5 или 6 полосами, чтобы получить сопротивление, допуск и температурный коэффициент, — или выполните обратный перевод: из значения в полосы.">
 <meta name="twitter:image" content="https://construction.loonaautomation.com/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Калькулятор цветового кода резисторов от Loona","url":"https://construction.loonaautomation.com/ru/resistor-colour-code-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Калькулятор цветового кода резисторов от Loona","url":"https://construction.loonaautomation.com/ru/resistor-colour-code-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/ru/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"С какого конца читать?","acceptedAnswer":{"@type":"Answer","text":"Начинайте с того конца, где полосы сгруппированы ближе всего к краю, и читайте в сторону полосы допуска — обычно золотой, серебряной или отделённой более широким промежутком. На деталях с 4 полосами, если оба конца выглядят одинаково, первая полоса никогда не бывает золотой или серебряной (это не цвета цифр), что и определяет направление."}},{"@type":"Question","name":"В чём разница между резисторами с 4 и 5 полосами?","acceptedAnswer":{"@type":"Answer","text":"Точность. Резистор с 4 полосами кодирует две значащие цифры, и этого достаточно при допуске ±5% или ±10%. Резистор с 5 полосами кодирует три цифры, поэтому значения вроде 4.99 kΩ можно задать точно, а допуски обычно составляют ±1% или лучше (металлоплёночные типы)."}},{"@type":"Question","name":"Что означает 6-я полоса?","acceptedAnswer":{"@type":"Answer","text":"Температурный коэффициент: насколько сопротивление дрейфует на каждый градус изменения температуры, в частях на миллион на кельвин. 50 ppm/K означает, что резистор 1,000 Ω меняется примерно на 0.05 Ω на градус — это важно в прецизионных и измерительных схемах и редко в повседневных."}},{"@type":"Question","name":"Почему обратный режим иногда говорит, что значение нельзя показать точно?","acceptedAnswer":{"@type":"Answer","text":"Потому что 4-полосный код содержит только две значащие цифры. Для 4,720 Ω нужны три (4-7-2), поэтому резистора с 4 полосами с таким точным значением просто не существует — калькулятор показывает ближайшее представимое значение и честно говорит об этом, а не делает вид."}},{"@type":"Question","name":"Можно ли доверять цветам на старом или сгоревшем резисторе?","acceptedAnswer":{"@type":"Answer","text":"Жара и возраст выцветят цвета: красный, оранжевый и коричневый становится трудно различить, а номинал сгоревшего резистора всё равно мог измениться. Если сомневаетесь, измерьте мультиметром (вне цепи или с одной поднятой ножкой), а не полагайтесь на полосы."}},{"@type":"Question","name":"А что с резисторами только с 3 полосами или кодами SMD?","acceptedAnswer":{"@type":"Answer","text":"Резистор с 3 полосами читается как 4-полосный с подразумеваемым допуском ±20%. Компоненты SMD (для поверхностного монтажа) используют печатные цифровые коды вместо цветов — это другая система, не охватываемая этим калькулятором."}}]}</script>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -29,7 +29,7 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/ru/"
     },
     {
       "@type": "ListItem",
@@ -130,7 +130,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <div class="brand">Loona <span>Строительные калькуляторы</span></div>
 <nav>
 <a href="../">Главная</a>
-<a href="https://loonaautomation.github.io/">Loona Automation</a>
+<a href="https://loonaautomation.com/ru/">Loona Automation</a>
 <a href="../about.html">О нас</a>
 <a href="../contact.html">Контакты</a>
 </nav>
@@ -178,17 +178,17 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <li><a href="../roof-pitch-calculator/">Калькулятор уклона кровли</a></li>
 <li><a href="../stairs-calculator/">Калькулятор лестниц</a></li></ul></div>
 <div><h4>Ещё инструменты Loona</h4><ul>
-<li><a href="https://loonaautomation.github.io/loona-calculators/">Loona Calculators</a></li>
-<li><a href="https://loonaautomation.github.io/loona-qr-codes/">Loona QR Codes</a></li>
-<li><a href="https://loonaautomation.github.io/loona-image-compressor/">Loona Image Compressor</a></li>
-<li><a href="https://loonaautomation.github.io/">Все инструменты Loona</a></li></ul></div>
+<li><a href="https://calculators.loonaautomation.com/ru/">Loona Calculators</a></li>
+<li><a href="https://qr.loonaautomation.com/">Loona QR Codes</a></li>
+<li><a href="https://image.loonaautomation.com/">Loona Image Compressor</a></li><li><a href="https://design.loonaautomation.com/ru/">Loona Design Studio</a></li>
+<li><a href="https://loonaautomation.com/ru/">Все инструменты Loona</a></li></ul></div>
 <div><h4>Loona Construction Calculators</h4><ul>
 <li><a href="../about.html">О нас</a></li>
 <li><a href="../contact.html">Контакты</a></li>
 <li><a href="../privacy-policy.html">Политика конфиденциальности</a></li>
 <li><a href="../terms.html">Условия использования</a></li></ul></div>
 </div>
-<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; проект компании <a href="https://loonaautomation.github.io/">Loona Automation</a> проект. Бесплатные строительные калькуляторы в метрических и имперских единицах, без регистрации.
+<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; проект компании <a href="https://loonaautomation.com/ru/">Loona Automation</a> проект. Бесплатные строительные калькуляторы в метрических и имперских единицах, без регистрации.
 Контакты: <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
 </div></footer>
 <script>

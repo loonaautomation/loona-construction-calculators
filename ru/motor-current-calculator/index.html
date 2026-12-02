@@ -19,7 +19,7 @@
 <meta name="twitter:title" content="Калькулятор тока двигателя — расчётный ток полной нагрузки по kW или HP, КПД & PF | Loona Construction Calculators">
 <meta name="twitter:description" content="Бесплатный калькулятор тока двигателя: мощность двигателя в kW или лошадиных силах, напряжение, однофазное или трёхфазное питание, КПД и коэффициент мощности дают расчётный ток полной нагрузки — с честными оговорками о заводской табличке и нормах.">
 <meta name="twitter:image" content="https://construction.loonaautomation.com/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Калькулятор тока двигателя от Loona","url":"https://construction.loonaautomation.com/ru/motor-current-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Калькулятор тока двигателя от Loona","url":"https://construction.loonaautomation.com/ru/motor-current-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/ru/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Почему оценка не точна?","acceptedAnswer":{"@type":"Answer","text":"КПД и коэффициент мощности зависят от конструкции конкретного двигателя и его нагрузки: двигатель при половинной нагрузке потребляет меньше тока, но с худшим коэффициентом мощности. Два двигателя с одинаковой мощностью в kW от разных производителей могут отличаться на 10% по току при полной нагрузке, поэтому стандарты требуют ориентироваться на значение с заводской таблички."}},{"@type":"Question","name":"А если я знаю только лошадиные силы?","acceptedAnswer":{"@type":"Answer","text":"Выберите вариант hp — калькулятор преобразует из расчёта 1 hp = 0.7457 kW. (Для самостоятельного преобразования единиц мощности у Loona Calculators есть специальные конвертеры лошадиных сил ↔ киловатт; здесь преобразование — лишь первый шаг оценки тока.)"}},{"@type":"Question","name":"Какой КПД и коэффициент мощности мне следует предполагать?","acceptedAnswer":{"@type":"Answer","text":"Современные трёхфазные двигатели: КПД примерно 80% для небольших двигателей и до 93–95% для крупных двигателей премиальной эффективности; коэффициент мощности при полной нагрузке обычно 0.8–0.87 для небольших двигателей и 0.85–0.92 для крупных. Заводская табличка или документация лучше любого предположения."}},{"@type":"Question","name":"Какой ток потребляет двигатель при пуске?","acceptedAnswer":{"@type":"Answer","text":"Прямой пуск (DOL) обычно потребляет в 6–8 раз больше тока полной нагрузки в течение нескольких секунд — именно поэтому свет мигает и для цепей двигателей используют автоматы с моторными характеристиками отключения. Пуск «звезда — треугольник» снижает пусковой ток примерно до трети; устройства плавного пуска и частотные преобразователи (VFD) могут ограничить его до 1–1.5×."}},{"@type":"Question","name":"Можно ли использовать этот ток для выбора кабеля и автомата?","acceptedAnswer":{"@type":"Answer","text":"Только как первая оценка. Кабели и защита для двигателей подчиняются специальным правилам кодекса (в США статья 430 NEC использует стандартизированные таблицы тока полной нагрузки, а не заводскую табличку, для выбора размера проводников и допускает более высокие номиналы автоматов, чтобы выдерживать пуск). Квалифицированный электрик применяет эти правила к фактической заводской табличке."}},{"@type":"Question","name":"Меняет ли частотный преобразователь (VFD) ток?","acceptedAnswer":{"@type":"Answer","text":"Со стороны двигателя частотный преобразователь (VFD) подаёт всё, что нужно двигателю; со стороны питания привод потребляет ток со своими собственными характеристиками и гармониками. Определяйте размер питания по номинальному входному току изготовителя привода, а не по этой оценке."}}]}</script>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -29,7 +29,7 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/ru/"
     },
     {
       "@type": "ListItem",
@@ -130,7 +130,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <div class="brand">Loona <span>Строительные калькуляторы</span></div>
 <nav>
 <a href="../">Главная</a>
-<a href="https://loonaautomation.github.io/">Loona Automation</a>
+<a href="https://loonaautomation.com/ru/">Loona Automation</a>
 <a href="../about.html">О нас</a>
 <a href="../contact.html">Контакты</a>
 </nav>
@@ -179,17 +179,17 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <li><a href="../roof-pitch-calculator/">Калькулятор уклона кровли</a></li>
 <li><a href="../stairs-calculator/">Калькулятор лестниц</a></li></ul></div>
 <div><h4>Ещё инструменты Loona</h4><ul>
-<li><a href="https://loonaautomation.github.io/loona-calculators/">Loona Calculators</a></li>
-<li><a href="https://loonaautomation.github.io/loona-qr-codes/">Loona QR Codes</a></li>
-<li><a href="https://loonaautomation.github.io/loona-image-compressor/">Loona Image Compressor</a></li>
-<li><a href="https://loonaautomation.github.io/">Все инструменты Loona</a></li></ul></div>
+<li><a href="https://calculators.loonaautomation.com/ru/">Loona Calculators</a></li>
+<li><a href="https://qr.loonaautomation.com/">Loona QR Codes</a></li>
+<li><a href="https://image.loonaautomation.com/">Loona Image Compressor</a></li><li><a href="https://design.loonaautomation.com/ru/">Loona Design Studio</a></li>
+<li><a href="https://loonaautomation.com/ru/">Все инструменты Loona</a></li></ul></div>
 <div><h4>Loona Construction Calculators</h4><ul>
 <li><a href="../about.html">О нас</a></li>
 <li><a href="../contact.html">Контакты</a></li>
 <li><a href="../privacy-policy.html">Политика конфиденциальности</a></li>
 <li><a href="../terms.html">Условия использования</a></li></ul></div>
 </div>
-<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; проект компании <a href="https://loonaautomation.github.io/">Loona Automation</a> проект. Бесплатные строительные калькуляторы в метрических и имперских единицах, без регистрации.
+<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; проект компании <a href="https://loonaautomation.com/ru/">Loona Automation</a> проект. Бесплатные строительные калькуляторы в метрических и имперских единицах, без регистрации.
 Контакты: <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
 </div></footer>
 <script>

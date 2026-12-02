@@ -19,7 +19,7 @@
 <meta name="twitter:title" content="Калькулятор времени работы от аккумулятора — как долго аккумулятор будет питать нагрузку? (Ah, Wh, часы) | Loona Construction Calculators">
 <meta name="twitter:description" content="Бесплатный калькулятор времени работы от аккумулятора: вольты и ампер-часы аккумулятора, ватты нагрузки, глубина разряда и КПД инвертора дают доступные ватт-часы и время работы в часах — для планирования солнечных систем, ИБП и автономного питания.">
 <meta name="twitter:image" content="https://construction.loonaautomation.com/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Калькулятор времени работы от аккумулятора от Loona","url":"https://construction.loonaautomation.com/ru/battery-runtime-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Калькулятор времени работы от аккумулятора от Loona","url":"https://construction.loonaautomation.com/ru/battery-runtime-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/ru/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Почему бы просто не разделить Ah на амперы нагрузки?","acceptedAnswer":{"@type":"Answer","text":"Потому что нагрузка обычно задана в ваттах на стороне переменного тока, и вмешиваются два реальных фактора: глубина разряда, которой вы должны ограничиться, и потери инвертора. Игнорирование обоих завышает время работы на 40% и более в свинцово-кислотной системе."}},{"@type":"Question","name":"Какую глубину разряда использовать?","acceptedAnswer":{"@type":"Answer","text":"Свинцово-кислотные (включая AGM и гелевые): 50% для разумного срока службы. Литий LiFePO4: обычно используется 80–90%. Сверьтесь с документацией производителя вашего аккумулятора: срок службы в циклах указывается при заданной глубине разряда (DoD), а более глубокое циклирование резко сокращает срок службы."}},{"@type":"Question","name":"Как объединить несколько аккумуляторов?","acceptedAnswer":{"@type":"Answer","text":"При последовательном соединении напряжения складываются, а Ah остаётся тем же (два 12 V 100 Ah последовательно = 24 V 100 Ah). При параллельном соединении складываются Ah, а напряжение остаётся тем же (два параллельно = 12 V 200 Ah). В любом случае общее количество ватт-часов одинаково — вводите суммарные вольты и Ah батареи."}},{"@type":"Question","name":"Почему моё фактическое время работы оказалось короче?","acceptedAnswer":{"@type":"Answer","text":"Распространённые причины: ёмкость аккумулятора в А·ч измеряется при медленном 20-часовом разряде — при более быстрой нагрузке свинцово-кислотный аккумулятор отдаёт меньше (эффект Пейкерта); на холоде аккумуляторы держат меньше; старые аккумуляторы теряют ёмкость; а потребление инвертора в режиме ожидания добавляется к нагрузке. Считайте результат наилучшим сценарием."}},{"@type":"Question","name":"Можно ли питать нагрузку напрямую от постоянного тока и пропустить потери инвертора?","acceptedAnswer":{"@type":"Answer","text":"Если нагрузка допускает напряжение аккумулятора (лампы, многие приборы на 12 V), задайте КПД 100% — точнее 95–98% с учётом проводки — и время работы соответственно увеличится. Никогда не подключайте прибор, рассчитанный только на переменный ток, напрямую к аккумулятору."}},{"@type":"Question","name":"Как это сочетается с калькулятором солнечных панелей?","acceptedAnswer":{"@type":"Answer","text":"Рассчитайте массив с помощью калькулятора солнечных панелей, чтобы восполнять энергию, которую вы потребляете каждый день, а этим инструментом проверьте, что аккумуляторный банк покрывает нужные вам часы, — это две половины автономного проекта."}}]}</script>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -29,7 +29,7 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/ru/"
     },
     {
       "@type": "ListItem",
@@ -130,7 +130,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <div class="brand">Loona <span>Строительные калькуляторы</span></div>
 <nav>
 <a href="../">Главная</a>
-<a href="https://loonaautomation.github.io/">Loona Automation</a>
+<a href="https://loonaautomation.com/ru/">Loona Automation</a>
 <a href="../about.html">О нас</a>
 <a href="../contact.html">Контакты</a>
 </nav>
@@ -179,17 +179,17 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <li><a href="../roof-pitch-calculator/">Калькулятор уклона кровли</a></li>
 <li><a href="../stairs-calculator/">Калькулятор лестниц</a></li></ul></div>
 <div><h4>Ещё инструменты Loona</h4><ul>
-<li><a href="https://loonaautomation.github.io/loona-calculators/">Loona Calculators</a></li>
-<li><a href="https://loonaautomation.github.io/loona-qr-codes/">Loona QR Codes</a></li>
-<li><a href="https://loonaautomation.github.io/loona-image-compressor/">Loona Image Compressor</a></li>
-<li><a href="https://loonaautomation.github.io/">Все инструменты Loona</a></li></ul></div>
+<li><a href="https://calculators.loonaautomation.com/ru/">Loona Calculators</a></li>
+<li><a href="https://qr.loonaautomation.com/">Loona QR Codes</a></li>
+<li><a href="https://image.loonaautomation.com/">Loona Image Compressor</a></li><li><a href="https://design.loonaautomation.com/ru/">Loona Design Studio</a></li>
+<li><a href="https://loonaautomation.com/ru/">Все инструменты Loona</a></li></ul></div>
 <div><h4>Loona Construction Calculators</h4><ul>
 <li><a href="../about.html">О нас</a></li>
 <li><a href="../contact.html">Контакты</a></li>
 <li><a href="../privacy-policy.html">Политика конфиденциальности</a></li>
 <li><a href="../terms.html">Условия использования</a></li></ul></div>
 </div>
-<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; проект компании <a href="https://loonaautomation.github.io/">Loona Automation</a> проект. Бесплатные строительные калькуляторы в метрических и имперских единицах, без регистрации.
+<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; проект компании <a href="https://loonaautomation.com/ru/">Loona Automation</a> проект. Бесплатные строительные калькуляторы в метрических и имперских единицах, без регистрации.
 Контакты: <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
 </div></footer>
 <script>

@@ -19,7 +19,7 @@
 <meta name="twitter:title" content="Конвертер dB — отношения мощности и напряжения в децибелы, dBm в mW и ватты | Loona Construction Calculators">
 <meta name="twitter:description" content="Бесплатный конвертер децибел: отношения мощности и отношения напряжения в dB с вашим собственным опорным значением, dBm в милливатты и ватты и мощность обратно в dBm и dBW — формулы и разобранные примеры.">
 <meta name="twitter:image" content="https://construction.loonaautomation.com/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Конвертер dB от Loona","url":"https://construction.loonaautomation.com/ru/db-converter/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Конвертер dB от Loona","url":"https://construction.loonaautomation.com/ru/db-converter/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/ru/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Почему две формулы — 10 log и 20 log?","acceptedAnswer":{"@type":"Answer","text":"Децибелы определяются через мощность. Для отношений мощности используется 10 × log. Поскольку мощность пропорциональна квадрату напряжения (при одинаковом импедансе), квадрат превращается в коэффициент два в логарифме — отсюда 20 × log для отношений напряжения и тока. Их путаница — самая частая ошибка при работе с dB."}},{"@type":"Question","name":"Что такое dBm и чем он отличается от простого dB?","acceptedAnswer":{"@type":"Answer","text":"Обычный dB — это отношение: ему нужно «по сравнению с чем». dBm фиксирует опорное значение на 1 милливатте, поэтому выражает абсолютную мощность: передатчик на +30 dBm выдаёт 1 W; принятый сигнал на −90 dBm — это миллиардная доля милливатта. dBW делает то же самое относительно 1 W."}},{"@type":"Question","name":"Что означает отрицательное значение dB или dBm?","acceptedAnswer":{"@type":"Answer","text":"Отрицательное отношение в dB означает, что значение меньше своего опорного (половина мощности = −3.01 dB). Отрицательный dBm означает мощность ниже 1 mW — это нормально и ожидаемо для принимаемых радиосигналов, которые обычно составляют от −70 до −110 dBm."}},{"@type":"Question","name":"Как складываются коэффициенты усиления усилителей в dB?","acceptedAnswer":{"@type":"Answer","text":"Они складываются — в этом и смысл логарифмов. Предусилитель с +20 dB, за которым следует усилитель мощности с +26 dB, даёт в сумме +46 dB; кабель, теряющий 3 dB, вычитает 3. Работа в dB превращает цепочку умножений в простое сложение и вычитание."}},{"@type":"Question","name":"Всегда ли действует правило отношения напряжений?","acceptedAnswer":{"@type":"Answer","text":"Только когда оба напряжения измерены на одном и том же импедансе — что верно внутри большинства аудио- и РЧ-цепей. Сравнение напряжения в точке 50 Ω с напряжением в точке 600 Ω только по формуле 20 log искажает отношение мощности; при разных импедансах пересчитывайте через мощность."}},{"@type":"Question","name":"Как dB связаны с уровнями звука, которые я вижу в характеристиках?","acceptedAnswer":{"@type":"Answer","text":"Уровень звукового давления использует dB SPL с опорой на 20 µPa (порог слышимости), с коэффициентом 20 log, как для напряжения, потому что это отношение давлений. Этот конвертер работает с электрическими отношениями и dBm; SPL — та же математика с другой фиксированной опорой."}}]}</script>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -29,7 +29,7 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/ru/"
     },
     {
       "@type": "ListItem",
@@ -130,7 +130,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <div class="brand">Loona <span>Строительные калькуляторы</span></div>
 <nav>
 <a href="../">Главная</a>
-<a href="https://loonaautomation.github.io/">Loona Automation</a>
+<a href="https://loonaautomation.com/ru/">Loona Automation</a>
 <a href="../about.html">О нас</a>
 <a href="../contact.html">Контакты</a>
 </nav>
@@ -179,17 +179,17 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <li><a href="../roof-pitch-calculator/">Калькулятор уклона кровли</a></li>
 <li><a href="../stairs-calculator/">Калькулятор лестниц</a></li></ul></div>
 <div><h4>Ещё инструменты Loona</h4><ul>
-<li><a href="https://loonaautomation.github.io/loona-calculators/">Loona Calculators</a></li>
-<li><a href="https://loonaautomation.github.io/loona-qr-codes/">Loona QR Codes</a></li>
-<li><a href="https://loonaautomation.github.io/loona-image-compressor/">Loona Image Compressor</a></li>
-<li><a href="https://loonaautomation.github.io/">Все инструменты Loona</a></li></ul></div>
+<li><a href="https://calculators.loonaautomation.com/ru/">Loona Calculators</a></li>
+<li><a href="https://qr.loonaautomation.com/">Loona QR Codes</a></li>
+<li><a href="https://image.loonaautomation.com/">Loona Image Compressor</a></li><li><a href="https://design.loonaautomation.com/ru/">Loona Design Studio</a></li>
+<li><a href="https://loonaautomation.com/ru/">Все инструменты Loona</a></li></ul></div>
 <div><h4>Loona Construction Calculators</h4><ul>
 <li><a href="../about.html">О нас</a></li>
 <li><a href="../contact.html">Контакты</a></li>
 <li><a href="../privacy-policy.html">Политика конфиденциальности</a></li>
 <li><a href="../terms.html">Условия использования</a></li></ul></div>
 </div>
-<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; проект компании <a href="https://loonaautomation.github.io/">Loona Automation</a> проект. Бесплатные строительные калькуляторы в метрических и имперских единицах, без регистрации.
+<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; проект компании <a href="https://loonaautomation.com/ru/">Loona Automation</a> проект. Бесплатные строительные калькуляторы в метрических и имперских единицах, без регистрации.
 Контакты: <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
 </div></footer>
 <script>

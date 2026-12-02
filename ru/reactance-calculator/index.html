@@ -19,7 +19,7 @@
 <meta name="twitter:title" content="Калькулятор реактивного сопротивления — ёмкостное и индуктивное сопротивление + резонансная частота | Loona Construction Calculators">
 <meta name="twitter:description" content="Бесплатный калькулятор реактивного сопротивления: частота с ёмкостью (µF) даёт ёмкостное сопротивление Xc, с индуктивностью (mH) — индуктивное сопротивление Xl; введите оба значения, чтобы получить суммарное реактивное сопротивление и резонансную частоту LC-контура.">
 <meta name="twitter:image" content="https://construction.loonaautomation.com/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Калькулятор реактивного сопротивления от Loona","url":"https://construction.loonaautomation.com/ru/reactance-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Калькулятор реактивного сопротивления от Loona","url":"https://construction.loonaautomation.com/ru/reactance-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/ru/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"В чём разница между реактивным сопротивлением и активным сопротивлением?","acceptedAnswer":{"@type":"Answer","text":"Оба измеряются в омах и оба препятствуют току, но активное сопротивление превращает электрическую энергию в тепло, а идеальное реактивное сопротивление запасает энергию (в электрическом или магнитном поле) и возвращает её каждый цикл. В реальной цепи переменного тока они объединяются в полное сопротивление Z = √(R² + X²)."}},{"@type":"Question","name":"Почему конденсатор блокирует постоянный ток, но пропускает переменный?","acceptedAnswer":{"@type":"Answer","text":"На постоянном токе (f = 0) формула даёт Xc = бесконечность — после зарядки ток не течёт. С ростом частоты конденсатор заряжается и разряжается всё быстрее, поэтому его эффективное сопротивление падает к нулю. Поэтому конденсаторы связывают аудиосигнал между каскадами усилителя, блокируя при этом их разные постоянные напряжения."}},{"@type":"Question","name":"Что происходит на резонансной частоте?","acceptedAnswer":{"@type":"Answer","text":"В последовательной LC-цепи реактивные сопротивления компенсируют друг друга, и ток ограничивает только сопротивление — ток резко достигает пика. В параллельной LC-цепи происходит обратное, и пика достигает импеданс. Тюнеры, фильтры, индукционные нагреватели и металлоискатели используют одно из этих двух поведений."}},{"@type":"Question","name":"Что делать со значениями в nF, pF или µH?","acceptedAnswer":{"@type":"Answer","text":"Сначала переведите единицы: 1 µF = 1,000 nF = 1,000,000 pF, то есть 10 nF = 0.01 µF. Для индуктивности: 1 mH = 1,000 µH, то есть 100 µH = 0.1 mH. Введите переведённое значение в поля µF / mH."}},{"@type":"Question","name":"Объясняет ли реактивное сопротивление коэффициент мощности двигателя?","acceptedAnswer":{"@type":"Answer","text":"В значительной степени да: обмотки двигателя — это катушки индуктивности, поэтому его ток отстаёт от напряжения — это отставание и есть история коэффициента мощности, которую рассказывает калькулятор коэффициента мощности. Конденсаторы специально добавляются, чтобы компенсировать индуктивное реактивное сопротивление на частоте питания."}},{"@type":"Question","name":"Являются ли реальные конденсаторы и катушки индуктивности идеальными?","acceptedAnswer":{"@type":"Answer","text":"Нет — реальные детали добавляют эквивалентное последовательное сопротивление (ESR), а у катушек индуктивности есть сопротивление обмотки и потери в сердечнике. Для быстрых оценок и большинства проектных работ первого прохода идеальные формулы здесь являются стандартным отправным пунктом."}}]}</script>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -29,7 +29,7 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/ru/"
     },
     {
       "@type": "ListItem",
@@ -130,7 +130,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <div class="brand">Loona <span>Строительные калькуляторы</span></div>
 <nav>
 <a href="../">Главная</a>
-<a href="https://loonaautomation.github.io/">Loona Automation</a>
+<a href="https://loonaautomation.com/ru/">Loona Automation</a>
 <a href="../about.html">О нас</a>
 <a href="../contact.html">Контакты</a>
 </nav>
@@ -178,17 +178,17 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <li><a href="../roof-pitch-calculator/">Калькулятор уклона кровли</a></li>
 <li><a href="../stairs-calculator/">Калькулятор лестниц</a></li></ul></div>
 <div><h4>Ещё инструменты Loona</h4><ul>
-<li><a href="https://loonaautomation.github.io/loona-calculators/">Loona Calculators</a></li>
-<li><a href="https://loonaautomation.github.io/loona-qr-codes/">Loona QR Codes</a></li>
-<li><a href="https://loonaautomation.github.io/loona-image-compressor/">Loona Image Compressor</a></li>
-<li><a href="https://loonaautomation.github.io/">Все инструменты Loona</a></li></ul></div>
+<li><a href="https://calculators.loonaautomation.com/ru/">Loona Calculators</a></li>
+<li><a href="https://qr.loonaautomation.com/">Loona QR Codes</a></li>
+<li><a href="https://image.loonaautomation.com/">Loona Image Compressor</a></li><li><a href="https://design.loonaautomation.com/ru/">Loona Design Studio</a></li>
+<li><a href="https://loonaautomation.com/ru/">Все инструменты Loona</a></li></ul></div>
 <div><h4>Loona Construction Calculators</h4><ul>
 <li><a href="../about.html">О нас</a></li>
 <li><a href="../contact.html">Контакты</a></li>
 <li><a href="../privacy-policy.html">Политика конфиденциальности</a></li>
 <li><a href="../terms.html">Условия использования</a></li></ul></div>
 </div>
-<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; проект компании <a href="https://loonaautomation.github.io/">Loona Automation</a> проект. Бесплатные строительные калькуляторы в метрических и имперских единицах, без регистрации.
+<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; проект компании <a href="https://loonaautomation.com/ru/">Loona Automation</a> проект. Бесплатные строительные калькуляторы в метрических и имперских единицах, без регистрации.
 Контакты: <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
 </div></footer>
 <script>
