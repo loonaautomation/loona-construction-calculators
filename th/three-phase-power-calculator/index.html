@@ -19,7 +19,7 @@
 <meta name="twitter:title" content="เครื่องคำนวณไฟฟ้าสามเฟส — kW, kVA & kvar จากโวลต์ แอมป์ & ตัวประกอบกำลัง | Loona Construction Calculators">
 <meta name="twitter:description" content="เครื่องคำนวณไฟฟ้าสามเฟสฟรี: แรงดันระหว่างสาย กระแสสาย และตัวประกอบกำลัง ให้กำลังจริงเป็น kW กำลังปรากฏเป็น kVA และกำลังรีแอกทีฟเป็น kvar สำหรับโหลดที่สมดุล">
 <meta name="twitter:image" content="https://construction.loonaautomation.com/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona เครื่องคำนวณไฟฟ้าสามเฟส","url":"https://construction.loonaautomation.com/th/three-phase-power-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona เครื่องคำนวณไฟฟ้าสามเฟส","url":"https://construction.loonaautomation.com/th/three-phase-power-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/th/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"ทำไมต้อง √3 ไม่ใช่แค่ 3?","acceptedAnswer":{"@type":"Answer","text":"เพราะแรงดันระหว่างสายคือ √3 เท่าของแรงดันระหว่างสายกับนิวทรัล (400 V = √3 × 230 V) การใช้ √3 × V(ระหว่างสาย) × I จะนับทั้งสามเฟสเพียงครั้งเดียวพอดี หากคุณเผลอใช้ 3 × 400 × I คุณจะประเมินกำลังสูงเกินจริง 73%"}},{"@type":"Question","name":"ถ้าโหลดของฉันไม่สมดุลจะทำอย่างไร?","acceptedAnswer":{"@type":"Answer","text":"จากนั้นการคำนวณ √3 ครั้งเดียวใช้ไม่ได้อีกต่อไป — ให้คำนวณแต่ละเฟสแยกกันเป็นโหลดเฟสเดียว (V ระหว่างสายกับนิวทรัล × กระแสของเฟสนั้น × PF ของมัน) แล้วบวกทั้งสาม ความไม่สมดุลยังโหลดนิวทรัลด้วย ซึ่งคณิตศาสตร์โหลดสมดุลสมมติว่าไม่มีกระแส"}},{"@type":"Question","name":"มอเตอร์สามเฟสมีตัวประกอบกำลังเท่าใด?","acceptedAnswer":{"@type":"Answer","text":"มอเตอร์เหนี่ยวนำที่มีโหลดโดยทั่วไปทำงานที่ 0.8–0.9 เมื่อมีโหลดเบาอาจลดลงถึง 0.6 หรือต่ำกว่า ป้ายกำกับหรือเครื่องวัดคุณภาพไฟฟ้าจะให้ค่าจริง — กระแสเปลี่ยนมากตาม PF ส่วน kW เปลี่ยนน้อยกว่ามาก"}},{"@type":"Question","name":"ฉันจะแปลงย้อนกลับอย่างไร — kW เป็นแอมป์?","acceptedAnswer":{"@type":"Answer","text":"จัดรูปใหม่: I = kW × 1,000 ÷ (√3 × V × PF) เครื่องคำนวณวัตต์เป็นแอมป์มีตัวเลือกสามเฟสที่ทำสิ่งนี้พอดี และเครื่องคำนวณกระแสมอเตอร์เพิ่มประสิทธิภาพมอเตอร์เข้าไปด้วย"}},{"@type":"Question","name":"kvar ในคำง่าย ๆ คืออะไร?","acceptedAnswer":{"@type":"Answer","text":"กำลังสร้างสนามแม่เหล็กที่มอเตอร์และหม้อแปลงยืมและคืนทุกคาบ มันไม่ทำงานแต่ครอบครองความสามารถในการรับกระแส — นี่คือเหตุผลที่การแก้ไขด้วยตัวเก็บประจุ (ดูเครื่องคำนวณตัวประกอบกำลัง) ช่วยปลดปล่อยความสามารถของแหล่งจ่าย"}},{"@type":"Question","name":"400 V เป็นแรงดันเฟสหรือแรงดันสาย?","acceptedAnswer":{"@type":"Answer","text":"400 V เป็นแรงดันระหว่างสาย แต่ละเฟสอยู่ที่ 230 V เทียบกับนิวทรัลในระบบนั้น เครื่องคำนวณนี้ต้องการค่าแรงดันระหว่างสายคู่กับกระแสสาย — คู่ค่าที่แคลมป์มิเตอร์และชื่อระบบให้คุณ"}}]}</script>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -29,7 +29,7 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/th/"
     },
     {
       "@type": "ListItem",
@@ -130,7 +130,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <div class="brand">Loona <span>เครื่องคำนวณงานก่อสร้าง</span></div>
 <nav>
 <a href="../">หน้าแรก</a>
-<a href="https://loonaautomation.github.io/">Loona Automation</a>
+<a href="https://loonaautomation.com/th/">Loona Automation</a>
 <a href="../about.html">เกี่ยวกับ</a>
 <a href="../contact.html">ติดต่อ</a>
 </nav>
@@ -178,17 +178,17 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <li><a href="../roof-pitch-calculator/">เครื่องคำนวณความลาดชันหลังคา</a></li>
 <li><a href="../stairs-calculator/">เครื่องคำนวณบันได</a></li></ul></div>
 <div><h4>เครื่องมือ Loona เพิ่มเติม</h4><ul>
-<li><a href="https://loonaautomation.github.io/loona-calculators/">Loona Calculators</a></li>
-<li><a href="https://loonaautomation.github.io/loona-qr-codes/">Loona QR Codes</a></li>
-<li><a href="https://loonaautomation.github.io/loona-image-compressor/">Loona Image Compressor</a></li>
-<li><a href="https://loonaautomation.github.io/">เครื่องมือ Loona ทั้งหมด</a></li></ul></div>
+<li><a href="https://calculators.loonaautomation.com/th/">Loona Calculators</a></li>
+<li><a href="https://qr.loonaautomation.com/">Loona QR Codes</a></li>
+<li><a href="https://image.loonaautomation.com/">Loona Image Compressor</a></li><li><a href="https://design.loonaautomation.com/th/">Loona Design Studio</a></li>
+<li><a href="https://loonaautomation.com/th/">เครื่องมือ Loona ทั้งหมด</a></li></ul></div>
 <div><h4>Loona Construction Calculators</h4><ul>
 <li><a href="../about.html">เกี่ยวกับ</a></li>
 <li><a href="../contact.html">ติดต่อ</a></li>
 <li><a href="../privacy-policy.html">นโยบายความเป็นส่วนตัว</a></li>
 <li><a href="../terms.html">ข้อกำหนดการใช้งาน</a></li></ul></div>
 </div>
-<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; a <a href="https://loonaautomation.github.io/">Loona Automation</a> โครงการ เครื่องคำนวณงานก่อสร้างฟรีในหน่วยเมตริกและอิมพีเรียล ไม่ต้องสมัครสมาชิก
+<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; a <a href="https://loonaautomation.com/th/">Loona Automation</a> โครงการ เครื่องคำนวณงานก่อสร้างฟรีในหน่วยเมตริกและอิมพีเรียล ไม่ต้องสมัครสมาชิก
 ติดต่อ: <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
 </div></footer>
 <script>

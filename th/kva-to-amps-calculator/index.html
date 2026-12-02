@@ -19,7 +19,7 @@
 <meta name="twitter:title" content="เครื่องคำนวณ kVA เป็นแอมป์ — เฟสเดียว & สามเฟส บวกแอมป์เป็น kVA | Loona Construction Calculators">
 <meta name="twitter:description" content="เครื่องคำนวณ kVA เป็นแอมป์ฟรีสำหรับแหล่งจ่ายเฟสเดียวและสามเฟส — และย้อนกลับ แอมป์เป็น kVA กำหนดขนาดเครื่องกำเนิดไฟฟ้า หม้อแปลง และกระแสแหล่งจ่ายจาก kVA และแรงดัน">
 <meta name="twitter:image" content="https://construction.loonaautomation.com/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona เครื่องคำนวณ kVA เป็นแอมป์","url":"https://construction.loonaautomation.com/th/kva-to-amps-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona เครื่องคำนวณ kVA เป็นแอมป์","url":"https://construction.loonaautomation.com/th/kva-to-amps-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/th/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"ทำไมเครื่องกำเนิดไฟฟ้าและหม้อแปลงจึงกำหนดเป็น kVA ไม่ใช่ kW?","acceptedAnswer":{"@type":"Answer","text":"เพราะขีดจำกัดของพวกมันคือกระแสและแรงดัน — ความร้อนในขดลวดขึ้นอยู่กับแอมป์ ไม่ใช่ว่ากระแสส่วนนั้นทำงานที่เป็นประโยชน์มากเพียงใด เครื่องกำเนิดไฟฟ้า 50 kVA สามารถจ่าย 50 kW ให้กับโหลดแบบความต้านทาน (PF 1) แต่จ่ายได้เพียง 40 kW ให้โหลดที่ PF 0.8 ที่กระแส 72 A เท่ากันบนเอาต์พุตสามเฟส 400 V"}},{"@type":"Question","name":"ฉันจะรับ kW จาก kVA ได้อย่างไร?","acceptedAnswer":{"@type":"Answer","text":"คูณด้วยตัวประกอบกำลัง: kW = kVA × PF ที่สมมติฐานพิกัดเครื่องกำเนิดไฟฟ้าทั่วไป PF 0.8 ค่า 50 kVA = 40 kW เครื่องคำนวณตัวประกอบกำลังทำงานผ่านสามเหลี่ยมกำลังฉบับเต็ม"}},{"@type":"Question","name":"ฉันใช้แรงดันใดสำหรับสามเฟส?","acceptedAnswer":{"@type":"Answer","text":"แรงดันระหว่างสาย — ค่าที่อยู่ในชื่อของระบบ: 400 V สำหรับระบบ 400/230 V, 480 V, 208 V หรือ 600 V ในอเมริกาเหนือ อย่าใช้ตัวเลข 230 V ระหว่างสายกับนิวทรัลในสูตรสามเฟส"}},{"@type":"Question","name":"1 kVA คือกี่แอมป์?","acceptedAnswer":{"@type":"Answer","text":"ที่ระบบสามเฟส 400 V, 1 kVA = 1.44 A ที่ระบบเฟสเดียว 230 V, 1 kVA = 4.35 A ที่ระบบเฟสเดียว 120 V คือ 8.33 A ให้ระบุแรงดันกำกับทุกครั้งสำหรับตัวเลข kVA เป็นแอมป์"}},{"@type":"Question","name":"เครื่องคำนวณนี้กำหนดขนาดเครื่องกำเนิดไฟฟ้าสำหรับมอเตอร์ได้หรือไม่?","acceptedAnswer":{"@type":"Answer","text":"มันให้กระแสขณะใช้งาน มอเตอร์กินกระแส 6–8× ของกระแสขณะใช้งานขณะสตาร์ท ดังนั้นการกำหนดขนาดเครื่องกำเนิดไฟฟ้าสำหรับโหลดมอเตอร์ต้องตรวจสอบ kVA ตอนสตาร์ทด้วย — กฎทั่วไปคือ kVA ของเครื่องกำเนิดไฟฟ้าควรสูงกว่าความต้องการตอนสตาร์ทของมอเตอร์อย่างสบาย หรือควรติดตั้งซอฟต์สตาร์ทเตอร์"}},{"@type":"Question","name":"ความแตกต่างระหว่าง kVA และ VA คืออะไร?","acceptedAnswer":{"@type":"Answer","text":"เพียงแค่ปรับสเกล: 1 kVA = 1,000 VA เครื่อง UPS ขนาดเล็กมักกำหนดเป็น VA (เช่น 1,500 VA = 1.5 kVA) สูตรที่นี่ทำงานได้หากคุณกรอก VA ÷ 1,000 เป็น kVA"}}]}</script>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -29,7 +29,7 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/th/"
     },
     {
       "@type": "ListItem",
@@ -130,7 +130,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <div class="brand">Loona <span>เครื่องคำนวณงานก่อสร้าง</span></div>
 <nav>
 <a href="../">หน้าแรก</a>
-<a href="https://loonaautomation.github.io/">Loona Automation</a>
+<a href="https://loonaautomation.com/th/">Loona Automation</a>
 <a href="../about.html">เกี่ยวกับ</a>
 <a href="../contact.html">ติดต่อ</a>
 </nav>
@@ -177,17 +177,17 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <li><a href="../roof-pitch-calculator/">เครื่องคำนวณความลาดชันหลังคา</a></li>
 <li><a href="../stairs-calculator/">เครื่องคำนวณบันได</a></li></ul></div>
 <div><h4>เครื่องมือ Loona เพิ่มเติม</h4><ul>
-<li><a href="https://loonaautomation.github.io/loona-calculators/">Loona Calculators</a></li>
-<li><a href="https://loonaautomation.github.io/loona-qr-codes/">Loona QR Codes</a></li>
-<li><a href="https://loonaautomation.github.io/loona-image-compressor/">Loona Image Compressor</a></li>
-<li><a href="https://loonaautomation.github.io/">เครื่องมือ Loona ทั้งหมด</a></li></ul></div>
+<li><a href="https://calculators.loonaautomation.com/th/">Loona Calculators</a></li>
+<li><a href="https://qr.loonaautomation.com/">Loona QR Codes</a></li>
+<li><a href="https://image.loonaautomation.com/">Loona Image Compressor</a></li><li><a href="https://design.loonaautomation.com/th/">Loona Design Studio</a></li>
+<li><a href="https://loonaautomation.com/th/">เครื่องมือ Loona ทั้งหมด</a></li></ul></div>
 <div><h4>Loona Construction Calculators</h4><ul>
 <li><a href="../about.html">เกี่ยวกับ</a></li>
 <li><a href="../contact.html">ติดต่อ</a></li>
 <li><a href="../privacy-policy.html">นโยบายความเป็นส่วนตัว</a></li>
 <li><a href="../terms.html">ข้อกำหนดการใช้งาน</a></li></ul></div>
 </div>
-<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; a <a href="https://loonaautomation.github.io/">Loona Automation</a> โครงการ เครื่องคำนวณงานก่อสร้างฟรีในหน่วยเมตริกและอิมพีเรียล ไม่ต้องสมัครสมาชิก
+<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; a <a href="https://loonaautomation.com/th/">Loona Automation</a> โครงการ เครื่องคำนวณงานก่อสร้างฟรีในหน่วยเมตริกและอิมพีเรียล ไม่ต้องสมัครสมาชิก
 ติดต่อ: <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
 </div></footer>
 <script>

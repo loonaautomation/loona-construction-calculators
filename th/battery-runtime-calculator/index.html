@@ -19,7 +19,7 @@
 <meta name="twitter:title" content="เครื่องคำนวณระยะเวลาใช้งานแบตเตอรี่ — แบตเตอรี่จะจ่ายโหลดได้นานแค่ไหน? (Ah, Wh, ชั่วโมง) | Loona Construction Calculators">
 <meta name="twitter:description" content="เครื่องคำนวณระยะเวลาใช้งานแบตเตอรี่ฟรี: โวลต์และแอมป์-ชั่วโมงของแบตเตอรี่ วัตต์ของโหลด ความลึกการคายประจุ และประสิทธิภาพอินเวอร์เตอร์ ให้ค่าวัตต์-ชั่วโมงที่ใช้ได้และระยะเวลาใช้งานเป็นชั่วโมง — สำหรับการวางแผนโซลาร์ UPS และนอกโครงข่าย">
 <meta name="twitter:image" content="https://construction.loonaautomation.com/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona เครื่องคำนวณระยะเวลาใช้งานแบตเตอรี่","url":"https://construction.loonaautomation.com/th/battery-runtime-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona เครื่องคำนวณระยะเวลาใช้งานแบตเตอรี่","url":"https://construction.loonaautomation.com/th/battery-runtime-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/th/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"ทำไมไม่แค่หาร Ah ด้วยแอมป์ของโหลด?","acceptedAnswer":{"@type":"Answer","text":"เพราะโหลดมักระบุเป็นวัตต์ในด้าน AC และมีปัจจัยจริงสองอย่างเข้ามาเกี่ยวข้อง: ความลึกการคายประจุที่คุณควรจำกัดไว้ และการสูญเสียของอินเวอร์เตอร์ การเพิกเฉยทั้งสองอย่างทำให้ระยะเวลาใช้งานเกินจริง 40% หรือมากกว่าในระบบตะกั่ว-กรด"}},{"@type":"Question","name":"ฉันควรใช้ความลึกการคายประจุเท่าใด?","acceptedAnswer":{"@type":"Answer","text":"กรดตะกั่ว (รวม AGM และเจล): 50% เพื่ออายุใช้งานที่เหมาะสม ลิเธียม LiFePO4: 80–90% ถูกใช้เป็นประจำ ให้ตรวจสอบแผ่นข้อมูลของผู้ผลิตแบตเตอรี่ของคุณ — อายุรอบการใช้งานระบุไว้ที่ DoD ที่กำหนด และการคายประจุลึกกว่าทำให้อายุสั้นลงอย่างรวดเร็ว"}},{"@type":"Question","name":"ฉันรวมแบตเตอรี่หลายก้อนเข้าด้วยกันอย่างไร?","acceptedAnswer":{"@type":"Answer","text":"แบบอนุกรม แรงดันรวมกันและ Ah คงเดิม (12 V 100 Ah สองก้อนอนุกรมกัน = 24 V 100 Ah) แบบขนาน Ah รวมกันและแรงดันคงเดิม (สองก้อนขนานกัน = 12 V 200 Ah) ไม่ว่าอย่างไรวัตต์-ชั่วโมงรวมก็เท่ากัน — กรอกโวลต์และ Ah รวมของชุดแบตเตอรี่"}},{"@type":"Question","name":"ทำไมระยะเวลาใช้งานจริงของฉันจึงสั้นกว่า?","acceptedAnswer":{"@type":"Answer","text":"สาเหตุทั่วไป: ค่า Ah ของแบตเตอรี่วัดที่การคายประจุช้า 20 ชั่วโมง — หากดึงกระแสเร็วกว่า แบตเตอรี่ตะกั่ว-กรดจะจ่ายได้น้อยลง (ปรากฏการณ์ Peukert) แบตเตอรี่เย็นเก็บประจุได้น้อยลง แบตเตอรี่เก่าเสื่อมสภาพ และการกินกระแสสแตนด์บายของอินเวอร์เตอร์เพิ่มภาระให้โหลด ให้ถือว่าผลลัพธ์เป็นกรณีที่ดีที่สุด"}},{"@type":"Question","name":"ฉันจ่ายโหลดตรงจาก DC และข้ามการสูญเสียของอินเวอร์เตอร์ได้หรือไม่?","acceptedAnswer":{"@type":"Answer","text":"หากโหลดยอมรับแรงดันแบตเตอรี่ (ไฟ เครื่องใช้ 12 V หลายอย่าง) ให้ตั้งค่าประสิทธิภาพเป็น 100% — จริง ๆ 95–98% เพื่อเผื่อการเดินสาย — และระยะเวลาใช้งานเพิ่มขึ้นตามลำดับ ห้ามเชื่อมต่อเครื่องใช้ AC อย่างเดียวโดยตรงกับแบตเตอรี่เด็ดขาด"}},{"@type":"Question","name":"เครื่องมือนี้จับคู่กับเครื่องคำนวณแผงโซลาร์เซลล์อย่างไร?","acceptedAnswer":{"@type":"Answer","text":"กำหนดขนาดระบบแผงด้วยเครื่องคำนวณแผงโซลาร์เซลล์เพื่อทดแทนพลังงานที่คุณใช้ในแต่ละวัน และใช้เครื่องมือนี้ตรวจสอบว่าชุดแบตเตอรี่ครอบคลุมชั่วโมงที่คุณต้องการ — สองครึ่งของการออกแบบระบบนอกโครงข่าย"}}]}</script>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -29,7 +29,7 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/th/"
     },
     {
       "@type": "ListItem",
@@ -130,7 +130,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <div class="brand">Loona <span>เครื่องคำนวณงานก่อสร้าง</span></div>
 <nav>
 <a href="../">หน้าแรก</a>
-<a href="https://loonaautomation.github.io/">Loona Automation</a>
+<a href="https://loonaautomation.com/th/">Loona Automation</a>
 <a href="../about.html">เกี่ยวกับ</a>
 <a href="../contact.html">ติดต่อ</a>
 </nav>
@@ -179,17 +179,17 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <li><a href="../roof-pitch-calculator/">เครื่องคำนวณความลาดชันหลังคา</a></li>
 <li><a href="../stairs-calculator/">เครื่องคำนวณบันได</a></li></ul></div>
 <div><h4>เครื่องมือ Loona เพิ่มเติม</h4><ul>
-<li><a href="https://loonaautomation.github.io/loona-calculators/">Loona Calculators</a></li>
-<li><a href="https://loonaautomation.github.io/loona-qr-codes/">Loona QR Codes</a></li>
-<li><a href="https://loonaautomation.github.io/loona-image-compressor/">Loona Image Compressor</a></li>
-<li><a href="https://loonaautomation.github.io/">เครื่องมือ Loona ทั้งหมด</a></li></ul></div>
+<li><a href="https://calculators.loonaautomation.com/th/">Loona Calculators</a></li>
+<li><a href="https://qr.loonaautomation.com/">Loona QR Codes</a></li>
+<li><a href="https://image.loonaautomation.com/">Loona Image Compressor</a></li><li><a href="https://design.loonaautomation.com/th/">Loona Design Studio</a></li>
+<li><a href="https://loonaautomation.com/th/">เครื่องมือ Loona ทั้งหมด</a></li></ul></div>
 <div><h4>Loona Construction Calculators</h4><ul>
 <li><a href="../about.html">เกี่ยวกับ</a></li>
 <li><a href="../contact.html">ติดต่อ</a></li>
 <li><a href="../privacy-policy.html">นโยบายความเป็นส่วนตัว</a></li>
 <li><a href="../terms.html">ข้อกำหนดการใช้งาน</a></li></ul></div>
 </div>
-<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; a <a href="https://loonaautomation.github.io/">Loona Automation</a> โครงการ เครื่องคำนวณงานก่อสร้างฟรีในหน่วยเมตริกและอิมพีเรียล ไม่ต้องสมัครสมาชิก
+<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; a <a href="https://loonaautomation.com/th/">Loona Automation</a> โครงการ เครื่องคำนวณงานก่อสร้างฟรีในหน่วยเมตริกและอิมพีเรียล ไม่ต้องสมัครสมาชิก
 ติดต่อ: <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
 </div></footer>
 <script>

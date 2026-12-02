@@ -19,7 +19,7 @@
 <meta name="twitter:title" content="เครื่องคำนวณตัวจับเวลา 555 — ความถี่และรอบการทำงานแบบ Astable ความกว้างพัลส์แบบ Monostable | Loona Construction Calculators">
 <meta name="twitter:description" content="เครื่องคำนวณตัวจับเวลา 555 ฟรี: โหมด astable ให้ความถี่ รอบการทำงาน และเวลา HIGH/LOW จาก R1, R2 และ C โหมด monostable ให้ความกว้างพัลส์จาก R และ C — สูตรมาตรฐาน 1.44 และ 1.1">
 <meta name="twitter:image" content="https://construction.loonaautomation.com/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona เครื่องคำนวณตัวจับเวลา 555","url":"https://construction.loonaautomation.com/th/555-timer-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona เครื่องคำนวณตัวจับเวลา 555","url":"https://construction.loonaautomation.com/th/555-timer-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/th/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"ทำไมวงจร astable มาตรฐานจึงต่ำกว่า 50% duty ไม่ได้?","acceptedAnswer":{"@type":"Answer","text":"ตัวเก็บประจุจับเวลาชาร์จผ่าน R1 + R2 แต่คายประจุผ่าน R2 เท่านั้น ดังนั้นเวลา HIGH จึงยาวกว่าอีกค่าหนึ่งเสมอ วิธีแก้แบบคลาสสิก: ไดโอดคร่อม R2 เพื่อให้ประจุข้ามมัน การนำเอาต์พุตจากจุดอื่น หรือต่อ 555 ด้วยอินเวอร์เตอร์หากคุณแค่ต้องการขั้วตรงข้าม"}},{"@type":"Question","name":"ช่วงค่าตัวต้านทานและตัวเก็บประจุใดทำงานได้ดี?","acceptedAnswer":{"@type":"Answer","text":"ให้ R1 และ R2 อยู่ประมาณระหว่าง 1 kΩ และ 1 MΩ และตัวเก็บประจุอยู่ระหว่างประมาณ 100 pF (0.0001 µF) และสองสามร้อย µF ตัวเก็บประจุอิเล็กโทรไลต์ขนาดใหญ่มากรั่วมากพอที่จะทำลายการตั้งเวลานาน ๆ ตัวเก็บประจุขนาดเล็กมากถูกกลบด้วยความจุแอบแฝงบนแผงวงจร"}},{"@type":"Question","name":"แรงดันแหล่งจ่ายเปลี่ยนความถี่หรือไม่?","acceptedAnswer":{"@type":"Answer","text":"แทบไม่มีผลเลย — 555 เปรียบเทียบแรงดันของตัวเก็บประจุกับ ⅓ และ ⅔ ของแรงดันแหล่งจ่ายที่ได้รับ ดังนั้นเศษส่วนจึงหักล้างกัน อุณหภูมิและค่าความคลาดเคลื่อนของชิ้นส่วน (ตัวเก็บประจุแบบอิเล็กโทรไลต์มักอยู่ที่ ±20%) มีผลมากกว่าในทางปฏิบัติมาก"}},{"@type":"Question","name":"สูตรเหล่านี้แม่นยำแค่ไหน?","acceptedAnswer":{"@type":"Answer","text":"พวกมันคือสูตรจากเอกสารข้อมูล (ใช้ 1.44 / 0.693 / 1.1) และแม่นยำเท่ากับชิ้นส่วนของคุณ: ตัวต้านทาน 1% กับตัวเก็บประจุฟิล์ม 10% ให้ผลลัพธ์ผิดเพี้ยนเล็กน้อยระดับไม่กี่เปอร์เซ็นต์ ตัวเก็บประจุอิเล็กโทรไลต์ ±20% ให้ผลลัพธ์ ±20% สำหรับการจับเวลาที่แม่นยำ ให้วัดและปรับแต่ง หรือใช้ตัวจับเวลาที่ใช้คริสตัล"}},{"@type":"Question","name":"ความแตกต่างระหว่าง 555 แบบไบโพลาร์และรุ่น CMOS คืออะไร?","acceptedAnswer":{"@type":"Answer","text":"รุ่น CMOS (TLC555, LMC555, ICM7555) ทำงานด้วยกำลังต่ำกว่าและความถี่สูงกว่า และมีพฤติกรรมเอาต์พุตที่นุ่มนวลกว่า แต่สูตรจับเวลาเหมือนกันทุกอย่าง NE555 แบบไบโพลาร์สามารถจ่าย/รับกระแสที่เอาต์พุตได้ประมาณ 200 mA ส่วนแบบ CMOS ได้น้อยกว่า — โปรดตรวจสอบเอกสารข้อมูลของรุ่นของคุณ"}},{"@type":"Question","name":"555 ขับรีเลย์หรือมอเตอร์โดยตรงได้หรือไม่?","acceptedAnswer":{"@type":"Answer","text":"เอาต์พุตของ 555 แบบไบโพลาร์รับกระแสได้ถึงประมาณ 200 mA เพียงพอสำหรับขดลวดรีเลย์ขนาดเล็ก (พร้อมไดโอดฟลายแบ็กคร่อมไว้) มอเตอร์และโหลดที่ใหญ่กว่าต้องใช้ภาคทรานซิสเตอร์หรือ MOSFET — 555 ทำหน้าที่จับเวลา ส่วนทรานซิสเตอร์ทำหน้าที่จ่ายกำลัง"}}]}</script>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -29,7 +29,7 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/th/"
     },
     {
       "@type": "ListItem",
@@ -130,7 +130,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <div class="brand">Loona <span>เครื่องคำนวณงานก่อสร้าง</span></div>
 <nav>
 <a href="../">หน้าแรก</a>
-<a href="https://loonaautomation.github.io/">Loona Automation</a>
+<a href="https://loonaautomation.com/th/">Loona Automation</a>
 <a href="../about.html">เกี่ยวกับ</a>
 <a href="../contact.html">ติดต่อ</a>
 </nav>
@@ -178,17 +178,17 @@ t<sub>HIGH</sub> = 0.693 × (R1 + R2) × C &nbsp;·&nbsp; t<sub>LOW</sub> = 0.69
 <li><a href="../roof-pitch-calculator/">เครื่องคำนวณความลาดชันหลังคา</a></li>
 <li><a href="../stairs-calculator/">เครื่องคำนวณบันได</a></li></ul></div>
 <div><h4>เครื่องมือ Loona เพิ่มเติม</h4><ul>
-<li><a href="https://loonaautomation.github.io/loona-calculators/">Loona Calculators</a></li>
-<li><a href="https://loonaautomation.github.io/loona-qr-codes/">Loona QR Codes</a></li>
-<li><a href="https://loonaautomation.github.io/loona-image-compressor/">Loona Image Compressor</a></li>
-<li><a href="https://loonaautomation.github.io/">เครื่องมือ Loona ทั้งหมด</a></li></ul></div>
+<li><a href="https://calculators.loonaautomation.com/th/">Loona Calculators</a></li>
+<li><a href="https://qr.loonaautomation.com/">Loona QR Codes</a></li>
+<li><a href="https://image.loonaautomation.com/">Loona Image Compressor</a></li><li><a href="https://design.loonaautomation.com/th/">Loona Design Studio</a></li>
+<li><a href="https://loonaautomation.com/th/">เครื่องมือ Loona ทั้งหมด</a></li></ul></div>
 <div><h4>Loona Construction Calculators</h4><ul>
 <li><a href="../about.html">เกี่ยวกับ</a></li>
 <li><a href="../contact.html">ติดต่อ</a></li>
 <li><a href="../privacy-policy.html">นโยบายความเป็นส่วนตัว</a></li>
 <li><a href="../terms.html">ข้อกำหนดการใช้งาน</a></li></ul></div>
 </div>
-<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; a <a href="https://loonaautomation.github.io/">Loona Automation</a> โครงการ เครื่องคำนวณงานก่อสร้างฟรีในหน่วยเมตริกและอิมพีเรียล ไม่ต้องสมัครสมาชิก
+<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; a <a href="https://loonaautomation.com/th/">Loona Automation</a> โครงการ เครื่องคำนวณงานก่อสร้างฟรีในหน่วยเมตริกและอิมพีเรียล ไม่ต้องสมัครสมาชิก
 ติดต่อ: <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
 </div></footer>
 <script>
