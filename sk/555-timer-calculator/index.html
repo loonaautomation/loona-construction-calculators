@@ -19,7 +19,7 @@
 <meta name="twitter:title" content="Kalkulačka časovača 555 — astabilná frekvencia a pracovný cyklus, monostabilná šírka impulzu | Loona Construction Calculators">
 <meta name="twitter:description" content="Bezplatná kalkulačka časovača 555: astabilný režim dáva frekvenciu, pracovný cyklus a časy HIGH/LOW z R1, R2 a C; monostabilný režim dáva šírku impulzu z R a C — štandardné vzorce 1.44 a 1.1.">
 <meta name="twitter:image" content="https://construction.loonaautomation.com/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona kalkulačka časovača 555","url":"https://construction.loonaautomation.com/sk/555-timer-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona kalkulačka časovača 555","url":"https://construction.loonaautomation.com/sk/555-timer-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/sk/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Prečo štandardný astabilný obvod nemôže klesnúť pod striedu 50%?","acceptedAnswer":{"@type":"Answer","text":"Časovací kondenzátor sa nabíja cez R1 + R2, ale vybíja sa len cez R2, takže čas HIGH je vždy dlhší z tých dvoch. Klasické riešenia: dióda cez R2, aby ju nabíjanie obišlo, odber výstupu z iného bodu, alebo zaradenie invertora za obvod 555, ak jednoducho potrebujete opačnú polaritu."}},{"@type":"Question","name":"Aké rozsahy rezistorov a kondenzátorov fungujú dobre?","acceptedAnswer":{"@type":"Answer","text":"Udržujte R1 a R2 približne medzi 1 kΩ a 1 MΩ a kondenzátor medzi približne 100 pF (0.0001 µF) a niekoľko sto µF. Veľmi veľké elektrolytické kondenzátory unikajú natoľko, že zničia dlhé časovania; veľmi malé kondenzátory sú prehlúšené rozptylovou kapacitou na doske."}},{"@type":"Question","name":"Mení napájacie napätie frekvenciu?","acceptedAnswer":{"@type":"Answer","text":"Takmer vôbec — 555 porovnáva napätie kondenzátora s ⅓ a ⅔ akéhokoľvek napájania, ktoré dostane, takže sa podiely vyrušia. Teplota a tolerancie súčiastok (elektrolytické kondenzátory majú často ±20%) sú v praxi oveľa dôležitejšie."}},{"@type":"Question","name":"Ako presné sú tieto vzorce?","acceptedAnswer":{"@type":"Answer","text":"Sú to vzorce z údajových listov (s použitím 1.44 / 0.693 / 1.1) a sú také presné ako vaše súčiastky: 1% rezistor s 10% fóliovým kondenzátorom dáva výsledok s presnosťou niekoľkých percent; elektrolytický kondenzátor s toleranciou ±20% dáva výsledok ±20%. Na presné časovanie merajte a dolaďujte, alebo použite časovač na báze kryštálu."}},{"@type":"Question","name":"Aký je rozdiel medzi bipolárnou verziou 555 a verziou CMOS?","acceptedAnswer":{"@type":"Answer","text":"Verzie CMOS (TLC555, LMC555, ICM7555) bežia s nižšou spotrebou a vyššou frekvenciou a majú jemnejšie správanie výstupu, ale časovacie vzorce sú rovnaké. Bipolárny NE555 môže na výstupe dodávať/odoberť približne 200 mA; typy CMOS zvládnu menej — skontrolujte technický list vášho typu."}},{"@type":"Question","name":"Môže 555 poháňať relé alebo motor priamo?","acceptedAnswer":{"@type":"Answer","text":"Bipolárny výstup 555 zvládne približne 200 mA, čo stačí na malú cievku relé (s ochrannou diódou zapojenou paralelne). Motory a väčšie záťaže potrebujú stupeň s tranzistorom alebo MOSFET — 555 zabezpečuje časovanie, tranzistor zabezpečuje silu."}}]}</script>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -29,7 +29,7 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/sk/"
     },
     {
       "@type": "ListItem",
@@ -130,7 +130,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <div class="brand">Loona <span>Stavebné kalkulačky</span></div>
 <nav>
 <a href="../">Domov</a>
-<a href="https://loonaautomation.github.io/">Loona Automation</a>
+<a href="https://loonaautomation.com/sk/">Loona Automation</a>
 <a href="../about.html">O nás</a>
 <a href="../contact.html">Kontakt</a>
 </nav>
@@ -178,17 +178,17 @@ t<sub>HIGH</sub> = 0.693 × (R1 + R2) × C &nbsp;·&nbsp; t<sub>LOW</sub> = 0.69
 <li><a href="../roof-pitch-calculator/">Kalkulačka sklonu strechy</a></li>
 <li><a href="../stairs-calculator/">Kalkulačka schodov</a></li></ul></div>
 <div><h4>Viac nástrojov Loona</h4><ul>
-<li><a href="https://loonaautomation.github.io/loona-calculators/">Loona Calculators</a></li>
-<li><a href="https://loonaautomation.github.io/loona-qr-codes/">Loona QR Codes</a></li>
-<li><a href="https://loonaautomation.github.io/loona-image-compressor/">Loona Image Compressor</a></li>
-<li><a href="https://loonaautomation.github.io/">Všetky nástroje Loona</a></li></ul></div>
+<li><a href="https://calculators.loonaautomation.com/sk/">Loona Calculators</a></li>
+<li><a href="https://qr.loonaautomation.com/">Loona QR Codes</a></li>
+<li><a href="https://image.loonaautomation.com/">Loona Image Compressor</a></li><li><a href="https://design.loonaautomation.com/sk/">Loona Design Studio</a></li>
+<li><a href="https://loonaautomation.com/sk/">Všetky nástroje Loona</a></li></ul></div>
 <div><h4>Loona Construction Calculators</h4><ul>
 <li><a href="../about.html">O nás</a></li>
 <li><a href="../contact.html">Kontakt</a></li>
 <li><a href="../privacy-policy.html">Zásady ochrany osobných údajov</a></li>
 <li><a href="../terms.html">Podmienky používania</a></li></ul></div>
 </div>
-<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; projekt <a href="https://loonaautomation.github.io/">Loona Automation</a> projekt. Bezplatné stavebné kalkulačky v metrických a imperiálnych jednotkách, bez registrácie.
+<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; projekt <a href="https://loonaautomation.com/sk/">Loona Automation</a> projekt. Bezplatné stavebné kalkulačky v metrických a imperiálnych jednotkách, bez registrácie.
 Kontakt: <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
 </div></footer>
 <script>
