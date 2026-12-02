@@ -19,7 +19,7 @@
 <meta name="twitter:title" content="리액턴스 계산기 — 용량성 및 유도성 리액턴스 + 공진 주파수 | Loona Construction Calculators">
 <meta name="twitter:description" content="무료 리액턴스 계산기: 주파수와 커패시턴스 (µF)에서 용량성 리액턴스 Xc를, 인덕턴스 (mH)에서 유도성 리액턴스 Xl을 알려 줘요. 둘 다 입력하면 순 리액턴스와 LC 공진 주파수를 얻을 수 있어요.">
 <meta name="twitter:image" content="https://construction.loonaautomation.com/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona 리액턴스 계산기","url":"https://construction.loonaautomation.com/ko/reactance-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona 리액턴스 계산기","url":"https://construction.loonaautomation.com/ko/reactance-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/ko/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"리액턴스와 저항의 차이는 무엇인가요?","acceptedAnswer":{"@type":"Answer","text":"둘 다 옴 단위로 재고 둘 다 전류에 저항해요. 하지만 저항은 전기 에너지를 열로 바꾸는 반면, 이상적인 리액턴스는 에너지 (전기장이나 자기장)를 저장했다가 매 주기 돌려줘요. 실제 AC 회로에서는 둘이 합쳐져 임피던스 Z = √(R² + X²)가 돼요."}},{"@type":"Question","name":"커패시터는 왜 DC는 막고 AC는 통과시키나요?","acceptedAnswer":{"@type":"Answer","text":"DC (f = 0)에서는 공식상 Xc = 무한대가 돼요. 충전이 끝나면 전류가 흐르지 않아요. 주파수가 올라가면 커패시터가 점점 더 빠르게 충전과 방전을 반복해서, 실질적인 저항이 제로에 가까워져요. 그래서 커패시터가 앰프 단 사이의 오디오는 통과시키면서 서로 다른 DC 전압은 차단할 수 있는 거예요."}},{"@type":"Question","name":"공진 주파수에서는 무슨 일이 일어나나요?","acceptedAnswer":{"@type":"Answer","text":"직렬 LC 회로에서는 리액턴스가 상쇄되고 저항만 전류를 제한해서 전류가 급격히 피크를 이뤄요. 병렬 LC 회로에서는 반대로 임피던스가 피크를 이뤄요. 튜너, 필터, 유도가열기, 금속 탐지기가 모두 이 두 동작 중 하나를 이용해요."}},{"@type":"Question","name":"nF, pF, µH 값은 어떻게 다루나요?","acceptedAnswer":{"@type":"Answer","text":"먼저 변환하세요. 1 µF = 1,000 nF = 1,000,000 pF라서 10 nF = 0.01 µF예요. 인덕턴스는 1 mH = 1,000 µH라서 100 µH = 0.1 mH예요. 변환한 수치를 µF / mH 입력 칸에 넣으세요."}},{"@type":"Question","name":"리액턴스로 모터 역률을 설명할 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"대체로 그래요. 모터의 권선은 인덕터라서 전류가 전압보다 뒤처져요. 그 뒤처짐이 바로 역률 계산기가 말하는 역률 이야기예요. 커패시터는 공급 주파수에서 유도성 리액턴스를 상쇄하려고 의도적으로 추가해요."}},{"@type":"Question","name":"실제 커패시터와 인덕터도 이상적일까요?","acceptedAnswer":{"@type":"Answer","text":"아니에요. 실제 부품은 등가 직렬 저항 (ESR)을 더하고, 인덕터는 권선 저항과 코어 손실이 있어요. 대략적인 계산과 대부분의 설계 첫 검토에는 여기의 이상적인 공식이 표준 출발점이에요."}}]}</script>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -29,7 +29,7 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/ko/"
     },
     {
       "@type": "ListItem",
@@ -130,7 +130,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <div class="brand">Loona <span>건설 계산기</span></div>
 <nav>
 <a href="../">홈</a>
-<a href="https://loonaautomation.github.io/">Loona Automation</a>
+<a href="https://loonaautomation.com/ko/">Loona Automation</a>
 <a href="../about.html">소개</a>
 <a href="../contact.html">연락처</a>
 </nav>
@@ -178,17 +178,17 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <li><a href="../roof-pitch-calculator/">지붕 경사 계산기</a></li>
 <li><a href="../stairs-calculator/">계단 계산기</a></li></ul></div>
 <div><h4>Loona 도구 더 보기</h4><ul>
-<li><a href="https://loonaautomation.github.io/loona-calculators/">Loona Calculators</a></li>
-<li><a href="https://loonaautomation.github.io/loona-qr-codes/">Loona QR Codes</a></li>
-<li><a href="https://loonaautomation.github.io/loona-image-compressor/">Loona Image Compressor</a></li>
-<li><a href="https://loonaautomation.github.io/">Loona 도구 전체</a></li></ul></div>
+<li><a href="https://calculators.loonaautomation.com/ko/">Loona Calculators</a></li>
+<li><a href="https://qr.loonaautomation.com/">Loona QR Codes</a></li>
+<li><a href="https://image.loonaautomation.com/">Loona Image Compressor</a></li><li><a href="https://design.loonaautomation.com/ko/">Loona Design Studio</a></li>
+<li><a href="https://loonaautomation.com/ko/">Loona 도구 전체</a></li></ul></div>
 <div><h4>Loona Construction Calculators</h4><ul>
 <li><a href="../about.html">소개</a></li>
 <li><a href="../contact.html">연락처</a></li>
 <li><a href="../privacy-policy.html">개인정보 처리방침</a></li>
 <li><a href="../terms.html">이용약관</a></li></ul></div>
 </div>
-<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; <a href="https://loonaautomation.github.io/">Loona Automation</a> 의 프로젝트입니다. 미터법과 야드파운드법 단위의 무료 건설 계산기, 가입도 필요 없어요.
+<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; <a href="https://loonaautomation.com/ko/">Loona Automation</a> 의 프로젝트입니다. 미터법과 야드파운드법 단위의 무료 건설 계산기, 가입도 필요 없어요.
 문의: <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
 </div></footer>
 <script>

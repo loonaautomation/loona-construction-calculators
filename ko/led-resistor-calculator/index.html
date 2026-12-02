@@ -19,7 +19,7 @@
 <meta name="twitter:title" content="LED 저항 계산기 — 직렬 저항 값, 표준 E12 규격과 와트수 | Loona Construction Calculators">
 <meta name="twitter:description" content="무료 LED 저항 계산기: 공급 전압, LED 순방향 전압, 순방향 전류, 직렬 LED 개수를 입력하면 옴 단위 저항 값, 가장 가까운 표준 E12 값, 실제 전류, 저항 와트수를 알려 줘요.">
 <meta name="twitter:image" content="https://construction.loonaautomation.com/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona LED 저항 계산기","url":"https://construction.loonaautomation.com/ko/led-resistor-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona LED 저항 계산기","url":"https://construction.loonaautomation.com/ko/led-resistor-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/ko/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"내 LED의 순방향 전압은 얼마인가요?","acceptedAnswer":{"@type":"Answer","text":"가능하면 데이터시트에서 확인하세요. 일반적인 범위: 빨강 1.8–2.2 V, 주황/노랑 2.0–2.2 V, 초록 2.2–3.2 V (옛날 초록은 ~2.2, 요즘 고휘도는 ~3), 파랑과 흰색 3.0–3.4 V, 적외선 ~1.2–1.5 V예요. 작은 표시용 LED라 확신이 없으면 2.0 V (빨강)나 3.2 V (흰색/파랑)가 안전한 계획 수치예요."}},{"@type":"Question","name":"LED를 배터리에 직접 연결하면 왜 안 되나요?","acceptedAnswer":{"@type":"Answer","text":"LED 전류는 순방향 전압을 넘어서면 전압에 따라 폭발적으로 늘어나요. 아주 작은 초과 전압이 전류 열 배, 과열, 고장으로 이어질 수 있어요. 직렬 저항이 그 가파른 절벽을 조절 가능한 경사로 바꿔 줘요."}},{"@type":"Question","name":"저항 하나로 LED를 병렬로 연결할 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"좋지 않은 방법이에요. 순방향 전압이 정확히 같은 LED는 두 개도 없기 때문에, 하나가 전류를 독차지하고, 더 뜨거워지고, Vf가 더 떨어지고, 더 독차지하는 악순환, 즉 열 폭주가 일어나 결국 고장 나요. 병렬 LED (또는 직렬 문자열)마다 전용 저항을 주세요."}},{"@type":"Question","name":"계산값이 표준 크기 사이에 있으면 어떻게 하나요?","acceptedAnswer":{"@type":"Answer","text":"항상 다음 E12 값으로 올림하세요. LED는 정격 전류보다 약간 낮게 동작해요. 밝기는 아주 조금만 줄고 (눈은 로그 스케일로 느껴요), 수명과 신뢰성은 좋아져요."}},{"@type":"Question","name":"저항 와트수는 얼마나 커야 하나요?","acceptedAnswer":{"@type":"Answer","text":"경험상 계산된 소비 전력의 최소 두 배로 잡으세요. 그래야 저항이 시원하게 동작하고 값이 안정적으로 유지돼요. 흔한 5 V / 20 mA 조건에서는 0.25 W 저항이면 거의 무엇이든 충분해요. 12 V 전원이나 파워 LED는 계산기가 보여 주는 수치를 확인하세요."}},{"@type":"Question","name":"LED 스트립과 고출력 LED에도 쓸 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"LED 스트립은 저항이 내장되어 있어요. 정격 전압만 공급하면 돼요. 고출력 LED (1 W 이상)는 보통 저항이 아니라 정전류 드라이버로 구동해요. 저항은 전력을 많이 낭비하고, LED가 데워지면 전류가 drift하기 때문이에요."}}]}</script>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -29,7 +29,7 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/ko/"
     },
     {
       "@type": "ListItem",
@@ -130,7 +130,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <div class="brand">Loona <span>건설 계산기</span></div>
 <nav>
 <a href="../">홈</a>
-<a href="https://loonaautomation.github.io/">Loona Automation</a>
+<a href="https://loonaautomation.com/ko/">Loona Automation</a>
 <a href="../about.html">소개</a>
 <a href="../contact.html">연락처</a>
 </nav>
@@ -178,17 +178,17 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <li><a href="../roof-pitch-calculator/">지붕 경사 계산기</a></li>
 <li><a href="../stairs-calculator/">계단 계산기</a></li></ul></div>
 <div><h4>Loona 도구 더 보기</h4><ul>
-<li><a href="https://loonaautomation.github.io/loona-calculators/">Loona Calculators</a></li>
-<li><a href="https://loonaautomation.github.io/loona-qr-codes/">Loona QR Codes</a></li>
-<li><a href="https://loonaautomation.github.io/loona-image-compressor/">Loona Image Compressor</a></li>
-<li><a href="https://loonaautomation.github.io/">Loona 도구 전체</a></li></ul></div>
+<li><a href="https://calculators.loonaautomation.com/ko/">Loona Calculators</a></li>
+<li><a href="https://qr.loonaautomation.com/">Loona QR Codes</a></li>
+<li><a href="https://image.loonaautomation.com/">Loona Image Compressor</a></li><li><a href="https://design.loonaautomation.com/ko/">Loona Design Studio</a></li>
+<li><a href="https://loonaautomation.com/ko/">Loona 도구 전체</a></li></ul></div>
 <div><h4>Loona Construction Calculators</h4><ul>
 <li><a href="../about.html">소개</a></li>
 <li><a href="../contact.html">연락처</a></li>
 <li><a href="../privacy-policy.html">개인정보 처리방침</a></li>
 <li><a href="../terms.html">이용약관</a></li></ul></div>
 </div>
-<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; <a href="https://loonaautomation.github.io/">Loona Automation</a> 의 프로젝트입니다. 미터법과 야드파운드법 단위의 무료 건설 계산기, 가입도 필요 없어요.
+<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; <a href="https://loonaautomation.com/ko/">Loona Automation</a> 의 프로젝트입니다. 미터법과 야드파운드법 단위의 무료 건설 계산기, 가입도 필요 없어요.
 문의: <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
 </div></footer>
 <script>

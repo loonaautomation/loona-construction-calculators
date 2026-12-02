@@ -19,7 +19,7 @@
 <meta name="twitter:title" content="555 타이머 계산기 — 비안정 주파수와 듀티 사이클, 단안정 펄스 폭 | Loona Construction Calculators">
 <meta name="twitter:description" content="무료 555 타이머 계산기: 비안정 모드는 R1, R2, C에서 주파수, 듀티 사이클, HIGH/LOW 시간을 알려 주고, 단안정 모드는 R과 C에서 펄스 폭을 알려 줘요. 표준 1.44 및 1.1 공식이에요.">
 <meta name="twitter:image" content="https://construction.loonaautomation.com/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona 555 타이머 계산기","url":"https://construction.loonaautomation.com/ko/555-timer-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona 555 타이머 계산기","url":"https://construction.loonaautomation.com/ko/555-timer-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/ko/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"표준 astable 회로는 왜 듀티 50% 아래로 내려가지 못하나요?","acceptedAnswer":{"@type":"Answer","text":"타이밍 커패시터는 R1 + R2를 통해 충전되지만 방전은 R2로만 이뤄져서 HIGH 시간이 언제나 더 길어요. 전형적인 해결책은 R2에 다이오드를 병렬로 달아 충전이 우회하게 하거나, 다른 지점에서 출력을 뽑거나, 단순히 반대 극성이 필요하면 555 뒤에 인버터를 붙이는 거예요."}},{"@type":"Question","name":"저항과 커패시터는 어느 범위가 잘 맞나요?","acceptedAnswer":{"@type":"Answer","text":"R1과 R2는 대략 1 kΩ에서 1 MΩ 사이로, 커패시터는 약 100 pF (0.0001 µF)에서 수백 µF 사이로 유지하세요. 아주 큰 전해 커패시터는 누설이 커서 긴 타이밍을 망치고, 아주 작은 커패시터는 보드의 부유 커패시턴스에 묻혀 버려요."}},{"@type":"Question","name":"공급 전압이 주파수를 바꾸나요?","acceptedAnswer":{"@type":"Answer","text":"거의 영향을 주지 않아요. 555는 커패시터 전압을 공급 전압이 무엇이든 그 ⅓ 및 ⅔와 비교하기 때문에 비율이 상쇄돼요. 실제로는 온도와 부품 오차 (전해 커패시터는 흔히 ±20%)가 훨씬 더 중요해요."}},{"@type":"Question","name":"이 공식들은 얼마나 정확할까요?","acceptedAnswer":{"@type":"Answer","text":"데이터시트 공식(1.44 / 0.693 / 1.1 사용)이에요. 정확도는 부품만큼만 좋아요. 1% 저항과 10% 필름 커패시터면 몇 퍼센트 수준의 결과가 나오고, ±20% 전해 커패시터면 ±20% 결과가 나와요. 정밀한 타이밍이 필요하면 측정해서 다듬거나 수정 발진 기반 타이머를 쓰세요."}},{"@type":"Question","name":"바이폴라 555와 CMOS 버전의 차이는 무엇인가요?","acceptedAnswer":{"@type":"Answer","text":"CMOS 버전 (TLC555, LMC555, ICM7555)은 더 낮은 전력과 더 높은 주파수에서 동작하고 출력 동작도 더 부드럽지만, 타이밍 공식은 동일해요. 바이폴라 NE555는 출력에서 약 200 mA를 공급/흡수할 수 있고, CMOS 타입은 그보다 적어요. 사용 중인 제품의 데이터시트를 확인하세요."}},{"@type":"Question","name":"555가 릴레이나 모터를 직접 구동할 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"바이폴라 555 출력은 대략 200 mA까지 감당해서 작은 릴레이 코일 정도는 구동할 수 있어요 (코일에 플라이백 다이오드를 병렬로 거세요). 모터나 더 큰 부하는 트랜지스터나 MOSFET 단이 필요해요. 555는 타이밍을, 트랜지스터는 힘을 담당해요."}}]}</script>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -29,7 +29,7 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/ko/"
     },
     {
       "@type": "ListItem",
@@ -130,7 +130,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <div class="brand">Loona <span>건설 계산기</span></div>
 <nav>
 <a href="../">홈</a>
-<a href="https://loonaautomation.github.io/">Loona Automation</a>
+<a href="https://loonaautomation.com/ko/">Loona Automation</a>
 <a href="../about.html">소개</a>
 <a href="../contact.html">연락처</a>
 </nav>
@@ -178,17 +178,17 @@ t<sub>HIGH</sub> = 0.693 × (R1 + R2) × C &nbsp;·&nbsp; t<sub>LOW</sub> = 0.69
 <li><a href="../roof-pitch-calculator/">지붕 경사 계산기</a></li>
 <li><a href="../stairs-calculator/">계단 계산기</a></li></ul></div>
 <div><h4>Loona 도구 더 보기</h4><ul>
-<li><a href="https://loonaautomation.github.io/loona-calculators/">Loona Calculators</a></li>
-<li><a href="https://loonaautomation.github.io/loona-qr-codes/">Loona QR Codes</a></li>
-<li><a href="https://loonaautomation.github.io/loona-image-compressor/">Loona Image Compressor</a></li>
-<li><a href="https://loonaautomation.github.io/">Loona 도구 전체</a></li></ul></div>
+<li><a href="https://calculators.loonaautomation.com/ko/">Loona Calculators</a></li>
+<li><a href="https://qr.loonaautomation.com/">Loona QR Codes</a></li>
+<li><a href="https://image.loonaautomation.com/">Loona Image Compressor</a></li><li><a href="https://design.loonaautomation.com/ko/">Loona Design Studio</a></li>
+<li><a href="https://loonaautomation.com/ko/">Loona 도구 전체</a></li></ul></div>
 <div><h4>Loona Construction Calculators</h4><ul>
 <li><a href="../about.html">소개</a></li>
 <li><a href="../contact.html">연락처</a></li>
 <li><a href="../privacy-policy.html">개인정보 처리방침</a></li>
 <li><a href="../terms.html">이용약관</a></li></ul></div>
 </div>
-<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; <a href="https://loonaautomation.github.io/">Loona Automation</a> 의 프로젝트입니다. 미터법과 야드파운드법 단위의 무료 건설 계산기, 가입도 필요 없어요.
+<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; <a href="https://loonaautomation.com/ko/">Loona Automation</a> 의 프로젝트입니다. 미터법과 야드파운드법 단위의 무료 건설 계산기, 가입도 필요 없어요.
 문의: <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
 </div></footer>
 <script>
