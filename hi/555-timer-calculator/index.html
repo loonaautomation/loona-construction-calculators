@@ -19,7 +19,7 @@
 <meta name="twitter:title" content="555 टाइमर कैलकुलेटर — एस्टेबल आवृत्ति और ड्यूटी साइकिल, मोनोस्टेबल पल्स चौड़ाई | Loona Construction Calculators">
 <meta name="twitter:description" content="मुफ़्त 555 टाइमर कैलकुलेटर: एस्टेबल मोड R1, R2 और C से आवृत्ति, ड्यूटी साइकिल और HIGH/LOW समय देता है; मोनोस्टेबल मोड R और C से पल्स चौड़ाई देता है — मानक 1.44 और 1.1 सूत्र।">
 <meta name="twitter:image" content="https://construction.loonaautomation.com/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona 555 टाइमर कैलकुलेटर","url":"https://construction.loonaautomation.com/hi/555-timer-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona 555 टाइमर कैलकुलेटर","url":"https://construction.loonaautomation.com/hi/555-timer-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/hi/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"मानक एस्टेबल सर्किट 50% ड्यूटी से नीचे क्यों नहीं जा सकता?","acceptedAnswer":{"@type":"Answer","text":"समय संधारित्र R1 + R2 से चार्ज होता है लेकिन केवल R2 से डिस्चार्ज होता है, इसलिए HIGH समय हमेशा दोनों में से लंबा होता है। क्लासिक ठीक करने के तरीके: R2 पर डायोड ताकि चार्ज उसे बायपास करे, आउटपुट अलग बिंदु से लेना, या 555 के पीछे इन्वर्टर लगाना यदि आपको बस विपरीत ध्रुवता चाहिए।"}},{"@type":"Question","name":"कौन सी रेज़िस्टर और संधारित्र सीमाएँ अच्छी तरह काम करती हैं?","acceptedAnswer":{"@type":"Answer","text":"R1 और R2 को लगभग 1 kΩ और 1 MΩ के बीच रखें, और संधारित्र को लगभग 100 pF (0.0001 µF) और कुछ सौ µF के बीच। बहुत बड़े इलेक्ट्रोलाइटिक लंबे समय को बर्बाद करने के लिए पर्याप्त रिसते हैं; बहुत छोटे संधारित्र बोर्ड पर आवारा धारिता से दब जाते हैं।"}},{"@type":"Question","name":"क्या सप्लाई वोल्टेज आवृत्ति बदलता है?","acceptedAnswer":{"@type":"Answer","text":"लगभग बिल्कुल नहीं — 555 संधारित्र वोल्टेज की तुलना उसे दी गई किसी भी सप्लाई के ⅓ और ⅔ से करता है, इसलिए भिन्न निरस्त हो जाते हैं। व्यवहार में तापमान और घटक सहनशीलताएँ (इलेक्ट्रोलाइटिक अक्सर ±20% होते हैं) कहीं अधिक मायने रखती हैं।"}},{"@type":"Question","name":"ये सूत्र कितने सटीक हैं?","acceptedAnswer":{"@type":"Answer","text":"वे डेटाशीट सूत्र हैं (1.44 / 0.693 / 1.1 उपयोग करके) और आपके घटकों जितने सटीक हैं: 10% फिल्म संधारित्र वाला 1% रेज़िस्टर कुछ-प्रतिशत परिणाम देता है; ±20% इलेक्ट्रोलाइटिक ±20% परिणाम देता है। परिशुद्ध समय के लिए, मापें और ट्रिम करें, या क्रिस्टल-आधारित टाइमर उपयोग करें।"}},{"@type":"Question","name":"बाइपोलर 555 और CMOS संस्करणों के बीच अंतर क्या है?","acceptedAnswer":{"@type":"Answer","text":"CMOS संस्करण (TLC555, LMC555, ICM7555) कम पावर और उच्च आवृत्ति पर चलते हैं और उनका आउटपुट व्यवहार नरम होता है, लेकिन समय सूत्र समान हैं। बाइपोलर NE555 आउटपुट पर लगभग 200 mA सोर्स/सिंक कर सकता है; CMOS प्रकार कम संभालते हैं — अपने के लिए डेटाशीट देखें।"}},{"@type":"Question","name":"क्या 555 रिले या मोटर को सीधे चला सकता है?","acceptedAnswer":{"@type":"Answer","text":"बाइपोलर 555 आउटपुट लगभग 200 mA तक संभालता है, छोटी रिले कॉइल के लिए पर्याप्त (उसके आर-पार फ्लाईबैक डायोड के साथ)। मोटरों और बड़े लोड को ट्रांजिस्टर या MOSFET चरण चाहिए — 555 समय देता है, ट्रांजिस्टर ताकत देता है।"}}]}</script>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -29,7 +29,7 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/hi/"
     },
     {
       "@type": "ListItem",
@@ -130,7 +130,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <div class="brand">Loona <span>निर्माण कैलकुलेटर</span></div>
 <nav>
 <a href="../">होम</a>
-<a href="https://loonaautomation.github.io/">Loona Automation</a>
+<a href="https://loonaautomation.com/hi/">Loona Automation</a>
 <a href="../about.html">परिचय</a>
 <a href="../contact.html">संपर्क</a>
 </nav>
@@ -178,17 +178,17 @@ t<sub>HIGH</sub> = 0.693 × (R1 + R2) × C &nbsp;·&nbsp; t<sub>LOW</sub> = 0.69
 <li><a href="../roof-pitch-calculator/">छत ढलान कैलकुलेटर</a></li>
 <li><a href="../stairs-calculator/">सीढ़ी कैलकुलेटर</a></li></ul></div>
 <div><h4>अधिक Loona टूल</h4><ul>
-<li><a href="https://loonaautomation.github.io/loona-calculators/">Loona Calculators</a></li>
-<li><a href="https://loonaautomation.github.io/loona-qr-codes/">Loona QR Codes</a></li>
-<li><a href="https://loonaautomation.github.io/loona-image-compressor/">Loona Image Compressor</a></li>
-<li><a href="https://loonaautomation.github.io/">सभी Loona टूल</a></li></ul></div>
+<li><a href="https://calculators.loonaautomation.com/hi/">Loona Calculators</a></li>
+<li><a href="https://qr.loonaautomation.com/">Loona QR Codes</a></li>
+<li><a href="https://image.loonaautomation.com/">Loona Image Compressor</a></li><li><a href="https://design.loonaautomation.com/hi/">Loona Design Studio</a></li>
+<li><a href="https://loonaautomation.com/hi/">सभी Loona टूल</a></li></ul></div>
 <div><h4>Loona Construction Calculators</h4><ul>
 <li><a href="../about.html">परिचय</a></li>
 <li><a href="../contact.html">संपर्क</a></li>
 <li><a href="../privacy-policy.html">गोपनीयता नीति</a></li>
 <li><a href="../terms.html">उपयोग की शर्तें</a></li></ul></div>
 </div>
-<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; a <a href="https://loonaautomation.github.io/">Loona Automation</a> परियोजना। मीट्रिक और इंपीरियल इकाइयों में मुफ़्त निर्माण कैलकुलेटर, कोई साइनअप नहीं।
+<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; a <a href="https://loonaautomation.com/hi/">Loona Automation</a> परियोजना। मीट्रिक और इंपीरियल इकाइयों में मुफ़्त निर्माण कैलकुलेटर, कोई साइनअप नहीं।
 संपर्क: <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
 </div></footer>
 <script>

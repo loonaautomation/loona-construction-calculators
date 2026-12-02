@@ -19,7 +19,7 @@
 <meta name="twitter:title" content="रिएक्टेंस कैलकुलेटर — धारितीय और प्रेरणिक प्रतिघात + अनुनाद आवृत्ति | Loona Construction Calculators">
 <meta name="twitter:description" content="मुफ़्त प्रतिघात कैलकुलेटर: धारिता (µF) के साथ आवृत्ति से धारितीय प्रतिघात Xc, प्रेरण (mH) के साथ प्रेरणिक प्रतिघात Xl मिलता है — शुद्ध प्रतिघात और LC अनुनाद आवृत्ति के लिए दोनों दर्ज करें।">
 <meta name="twitter:image" content="https://construction.loonaautomation.com/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona रिएक्टेंस कैलकुलेटर","url":"https://construction.loonaautomation.com/hi/reactance-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona रिएक्टेंस कैलकुलेटर","url":"https://construction.loonaautomation.com/hi/reactance-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/hi/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"प्रतिघात और प्रतिरोध के बीच अंतर क्या है?","acceptedAnswer":{"@type":"Answer","text":"दोनों ओम में मापे जाते हैं और दोनों करंट का विरोध करते हैं, लेकिन प्रतिरोध विद्युत ऊर्जा को ऊष्मा में बदलता है, जबकि आदर्श प्रतिघात ऊर्जा संग्रहीत करता है (विद्युत या चुंबकीय क्षेत्र में) और प्रत्येक चक्र में वापस करता है। वास्तविक AC सर्किट में दोनों प्रतिबाधा के रूप में मिलते हैं, Z = √(R² + X²)।"}},{"@type":"Question","name":"संधारित्र DC को क्यों रोकता है लेकिन AC को गुजरने देता है?","acceptedAnswer":{"@type":"Answer","text":"DC (f = 0) पर सूत्र Xc = अनंत देता है — एक बार चार्ज होने पर, कोई करंट नहीं बहता। आवृत्ति बढ़ने पर संधारित्र तेज़ी से चार्ज और डिस्चार्ज होता है, इसलिए उसका प्रभावी विरोध शून्य की ओर गिरता है। इसीलिए संधारित्र एम्पलीफायर चरणों के बीच ऑडियो जोड़ते हैं जबकि उनके भिन्न DC वोल्टेज रोकते हैं।"}},{"@type":"Question","name":"अनुनाद आवृत्ति पर क्या होता है?","acceptedAnswer":{"@type":"Answer","text":"श्रृंखला LC सर्किट में प्रतिघात निरस्त हो जाते हैं और केवल प्रतिरोध करंट सीमित करता है — करंट तीव्रता से चरम पर होता है। समानांतर LC सर्किट में उल्टा होता है और प्रतिबाधा चरम पर होती है। ट्यूनर, फिल्टर, इंडक्शन हीटर और मेटल डिटेक्टर सभी दो व्यवहारों में से एक का उपयोग करते हैं।"}},{"@type":"Question","name":"मैं nF, pF या µH मान कैसे संभालूँ?","acceptedAnswer":{"@type":"Answer","text":"पहले बदलें: 1 µF = 1,000 nF = 1,000,000 pF, इसलिए 10 nF = 0.01 µF। प्रेरण के लिए, 1 mH = 1,000 µH, इसलिए 100 µH = 0.1 mH। बदला हुआ आंकड़ा µF / mH बॉक्सों में दर्ज करें।"}},{"@type":"Question","name":"क्या प्रतिघात मोटर पावर फैक्टर समझाता है?","acceptedAnswer":{"@type":"Answer","text":"बड़े पैमाने पर, हाँ: मोटर की वाइंडिंग प्रेरक होती हैं, इसलिए उसका करंट वोल्टेज से पीछे रहता है — वह अंतराल Power Factor Calculator द्वारा बताई गई पावर फैक्टर कहानी है। संधारित्र जानबूझकर सप्लाई आवृत्ति पर प्रेरणिक प्रतिघात निरस्त करने के लिए जोड़े जाते हैं।"}},{"@type":"Question","name":"क्या वास्तविक संधारित्र और प्रेरक आदर्श होते हैं?","acceptedAnswer":{"@type":"Answer","text":"नहीं — वास्तविक पुर्जे समकक्ष श्रृंखला प्रतिरोध (ESR) जोड़ते हैं, और प्रेरकों में वाइंडिंग प्रतिरोध और कोर हानियाँ होती हैं। मोटे अनुमान और अधिकांश डिज़ाइन-पहले-पास कार्य के लिए यहाँ के आदर्श सूत्र मानक शुरुआती बिंदु हैं।"}}]}</script>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -29,7 +29,7 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/hi/"
     },
     {
       "@type": "ListItem",
@@ -130,7 +130,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <div class="brand">Loona <span>निर्माण कैलकुलेटर</span></div>
 <nav>
 <a href="../">होम</a>
-<a href="https://loonaautomation.github.io/">Loona Automation</a>
+<a href="https://loonaautomation.com/hi/">Loona Automation</a>
 <a href="../about.html">परिचय</a>
 <a href="../contact.html">संपर्क</a>
 </nav>
@@ -178,17 +178,17 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <li><a href="../roof-pitch-calculator/">छत ढलान कैलकुलेटर</a></li>
 <li><a href="../stairs-calculator/">सीढ़ी कैलकुलेटर</a></li></ul></div>
 <div><h4>अधिक Loona टूल</h4><ul>
-<li><a href="https://loonaautomation.github.io/loona-calculators/">Loona Calculators</a></li>
-<li><a href="https://loonaautomation.github.io/loona-qr-codes/">Loona QR Codes</a></li>
-<li><a href="https://loonaautomation.github.io/loona-image-compressor/">Loona Image Compressor</a></li>
-<li><a href="https://loonaautomation.github.io/">सभी Loona टूल</a></li></ul></div>
+<li><a href="https://calculators.loonaautomation.com/hi/">Loona Calculators</a></li>
+<li><a href="https://qr.loonaautomation.com/">Loona QR Codes</a></li>
+<li><a href="https://image.loonaautomation.com/">Loona Image Compressor</a></li><li><a href="https://design.loonaautomation.com/hi/">Loona Design Studio</a></li>
+<li><a href="https://loonaautomation.com/hi/">सभी Loona टूल</a></li></ul></div>
 <div><h4>Loona Construction Calculators</h4><ul>
 <li><a href="../about.html">परिचय</a></li>
 <li><a href="../contact.html">संपर्क</a></li>
 <li><a href="../privacy-policy.html">गोपनीयता नीति</a></li>
 <li><a href="../terms.html">उपयोग की शर्तें</a></li></ul></div>
 </div>
-<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; a <a href="https://loonaautomation.github.io/">Loona Automation</a> परियोजना। मीट्रिक और इंपीरियल इकाइयों में मुफ़्त निर्माण कैलकुलेटर, कोई साइनअप नहीं।
+<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; a <a href="https://loonaautomation.com/hi/">Loona Automation</a> परियोजना। मीट्रिक और इंपीरियल इकाइयों में मुफ़्त निर्माण कैलकुलेटर, कोई साइनअप नहीं।
 संपर्क: <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
 </div></footer>
 <script>
