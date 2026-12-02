@@ -19,7 +19,7 @@
 <meta name="twitter:title" content="555 Zamanlayıcı Hesaplayıcısı — Kararsız (Astable) Frekans ve Görev Döngüsü, Monostable Darbe Genişliği | Loona Construction Calculators">
 <meta name="twitter:description" content="Ücretsiz 555 zamanlayıcı hesaplayıcısı: astable mod, R1, R2 ve C'den frekans, görev döngüsü ve YÜKSEK/DÜŞÜK sürelerini verir; monostable mod, R ve C'den darbe genişliğini verir — standart 1.44 ve 1.1 formülleri.">
 <meta name="twitter:image" content="https://construction.loonaautomation.com/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona 555 Zamanlayıcı Hesaplayıcısı","url":"https://construction.loonaautomation.com/tr/555-timer-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona 555 Zamanlayıcı Hesaplayıcısı","url":"https://construction.loonaautomation.com/tr/555-timer-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/tr/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Standart astable devresi neden %50 görev döngüsünün altına inemez?","acceptedAnswer":{"@type":"Answer","text":"Zamanlama kapasitörü R1 + R2 üzerinden şarj olur ancak yalnızca R2 üzerinden deşarj olur; bu yüzden YÜKSEK süresi, ikisinden her zaman daha uzun olanıdır. Klasik çözümler: şarjın onu atlaması için R2 üzerine bir diyot, çıkışı farklı bir noktadan almak veya yalnızca zıt kutba ihtiyacınız varsa 555'i bir invertörle izlemek."}},{"@type":"Question","name":"Hangi direnç ve kapasitör aralıkları iyi çalışır?","acceptedAnswer":{"@type":"Answer","text":"R1 ve R2'yi kabaca 1 kΩ ile 1 MΩ arasında ve kapasitörü yaklaşık 100 pF (0.0001 µF) ile birkaç yüz µF arasında tutun. Çok büyük elektrolitikler, uzun zamanlamaları bozacak kadar sızıntı yapar; çok küçük kapasitörler, kart üzerindeki kaçak kapasitans tarafından boğulur."}},{"@type":"Question","name":"Besleme voltajı frekansı değiştirir mi?","acceptedAnswer":{"@type":"Answer","text":"Neredeyse hiç — 555, kapasitör voltajını kendisine verilen beslemenin ⅓ ve ⅔'si ile karşılaştırır, bu yüzden kesirler birbirini götürür. Sıcaklık ve bileşen toleransları (elektrolitikler genellikle ±%20'dir) pratikte çok daha önemlidir."}},{"@type":"Question","name":"Bu formüller ne kadar doğru?","acceptedAnswer":{"@type":"Answer","text":"Bunlar veri sayfası formülleridir (1.44 / 0.693 / 1.1 kullanarak) ve bileşenleriniz kadar doğrudur: %10 film kapasitörlü %1 bir direnç, yüzde birkaçlık bir sonuç verir; ±%20 bir elektrolitik, ±%20 bir sonuç verir. Hassas zamanlama için ölçün ve ayarlayın veya kristal tabanlı bir zamanlayıcı kullanın."}},{"@type":"Question","name":"Bipolar 555 ve CMOS sürümleri arasındaki fark nedir?","acceptedAnswer":{"@type":"Answer","text":"CMOS sürümleri (TLC555, LMC555, ICM7555) daha düşük güçte ve daha yüksek frekansta çalışır ve daha yumuşak çıkış davranışına sahiptir, ancak zamanlama formülleri aynıdır. Bipolar NE555, çıkışta yaklaşık 200 mA kaynaklayabilir/emebilir; CMOS tipleri daha azını yönetir — sizinkinin veri sayfasına bakın."}},{"@type":"Question","name":"Bir 555, bir röleyi veya motoru doğrudan sürebilir mi?","acceptedAnswer":{"@type":"Answer","text":"Bipolar bir 555 çıkışı, kabaca 200 mA'e kadar dayanır; küçük bir röle bobini için yeterlidir (üzerinde bir geri dönüş diyotuyla). Motorlar ve daha büyük yükler bir transistör veya MOSFET katı gerektirir — 555 zamanlamayı sağlar, transistör gücü sağlar."}}]}</script>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -29,7 +29,7 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/tr/"
     },
     {
       "@type": "ListItem",
@@ -130,7 +130,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <div class="brand">Loona <span>İnşaat Hesaplayıcıları</span></div>
 <nav>
 <a href="../">Ana Sayfa</a>
-<a href="https://loonaautomation.github.io/">Loona Automation</a>
+<a href="https://loonaautomation.com/tr/">Loona Automation</a>
 <a href="../about.html">Hakkında</a>
 <a href="../contact.html">İletişim</a>
 </nav>
@@ -178,17 +178,17 @@ t<sub>YÜKSEK</sub> = 0.693 × (R1 + R2) × C &nbsp;·&nbsp; t<sub>DÜŞÜK</sub
 <li><a href="../roof-pitch-calculator/">Çatı Eğimi Hesaplayıcısı</a></li>
 <li><a href="../stairs-calculator/">Merdiven Hesaplayıcısı</a></li></ul></div>
 <div><h4>Diğer Loona Araçları</h4><ul>
-<li><a href="https://loonaautomation.github.io/loona-calculators/">Loona Calculators</a></li>
-<li><a href="https://loonaautomation.github.io/loona-qr-codes/">Loona QR Codes</a></li>
-<li><a href="https://loonaautomation.github.io/loona-image-compressor/">Loona Image Compressor</a></li>
-<li><a href="https://loonaautomation.github.io/">Tüm Loona Araçları</a></li></ul></div>
+<li><a href="https://calculators.loonaautomation.com/tr/">Loona Calculators</a></li>
+<li><a href="https://qr.loonaautomation.com/">Loona QR Codes</a></li>
+<li><a href="https://image.loonaautomation.com/">Loona Image Compressor</a></li><li><a href="https://design.loonaautomation.com/tr/">Loona Design Studio</a></li>
+<li><a href="https://loonaautomation.com/tr/">Tüm Loona Araçları</a></li></ul></div>
 <div><h4>Loona Construction Calculators</h4><ul>
 <li><a href="../about.html">Hakkında</a></li>
 <li><a href="../contact.html">İletişim</a></li>
 <li><a href="../privacy-policy.html">Gizlilik Politikası</a></li>
 <li><a href="../terms.html">Kullanım Şartları</a></li></ul></div>
 </div>
-<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; <a href="https://loonaautomation.github.io/">Loona Automation</a> projesi. Metrik ve emperyal birimlerde ücretsiz inşaat hesaplayıcıları, kayıt yok.
+<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; <a href="https://loonaautomation.com/tr/">Loona Automation</a> projesi. Metrik ve emperyal birimlerde ücretsiz inşaat hesaplayıcıları, kayıt yok.
 İletişim: <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
 </div></footer>
 <script>

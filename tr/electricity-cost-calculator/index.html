@@ -19,7 +19,7 @@
 <meta name="twitter:title" content="Elektrik Maliyeti Hesaplayıcısı — Bir Cihazın Günlük, Aylık ve Yıllık Maliyeti | Loona Construction Calculators">
 <meta name="twitter:description" content="Ücretsiz elektrik maliyeti hesaplayıcısı: cihaz wattları (veya amper × volt), günlük saatler, aylık günler ve kWh başına fiyat; kullanılan kWh'yi ve günlük, aylık ve yıllık maliyeti verir — herhangi bir para birimi.">
 <meta name="twitter:image" content="https://construction.loonaautomation.com/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona Elektrik Maliyeti Hesaplayıcısı","url":"https://construction.loonaautomation.com/tr/electricity-cost-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona Elektrik Maliyeti Hesaplayıcısı","url":"https://construction.loonaautomation.com/tr/electricity-cost-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/tr/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"kWh başına fiyatımı nerede bulurum?","acceptedAnswer":{"@type":"Answer","text":"Elektrik faturanızda: ya belirtilen bir birim tarifesi ya da toplam enerji bedelini tüketilen kWh'ye bölün. Yalnızca saf çalışma maliyetini istiyorsanız birim başına enerji bedellerini dahil edin; sabit bedeller ve vergiler, bu cihaz çalışsa da çalışmasa da uygulanır."}},{"@type":"Question","name":"Etiket wattı değil amperi gösteriyor — ne yapmalıyım?","acceptedAnswer":{"@type":"Answer","text":"Amperleri ve besleme voltajınızı (Avrupa ve Pakistan'ın çoğunda 230 V, Kuzey Amerika'da 120 V) doldurun ve çarpmayı hesaplayıcıya bırakın: W = A × V. Hem amperleri hem voltları doldurursanız, bunlar watt kutusunu geçersiz kılar."}},{"@type":"Question","name":"Bir buzdolabı veya klima için gerçek faturam neden tahminden daha düşük?","acceptedAnswer":{"@type":"Answer","text":"Bu cihazlar döngü yapar: kompresör veya termostat yükü açıp kapatır; bu yüzden ortalama çekiş genellikle değerin %30–70'idir. Buna karşılık ısıtıcılar, su ısıtıcıları, pompalar ve lambalar, açık oldukları her an nominal wattlarına yakın çeker; bu yüzden tahmin onlar için yakındır."}},{"@type":"Question","name":"Bütün bir evin veya atölyenin maliyetini nasıl hesaplarım?","acceptedAnswer":{"@type":"Answer","text":"Büyük yükleri tek tek maliyetlendirin — ısıtma, soğutma, su ısıtma, pompalar ve aydınlatma genellikle bir faturanın %80–90'ıdır — ve sonuçları toplayın. Küçük, her zaman açık yükler (yönlendiriciler, beklemedeki TV'ler) tek tek ucuzdur ama yılda 8,760 saat çalışır; onları da kontrol edin."}},{"@type":"Question","name":"Bu, herhangi bir ülke ve para birimi için çalışır mı?","acceptedAnswer":{"@type":"Answer","text":"Evet. Matematik her yerde aynıdır ve sonuçlar, kWh başına fiyatınız hangi para birimindeyse ondadır — dolar, sterlin, euro, rupi. (Pakistan'ın tam dilim tabanlı ev faturası için, formül bölümünde bağlantısı verilen Loona Calculators elektrik faturası aracını kullanın.)"}},{"@type":"Question","name":"Basit terimlerle kWh nedir?","acceptedAnswer":{"@type":"Answer","text":"1,000 W bir cihazı 1 saat çalıştırmak 1 kWh kullanır. 100 W bir ampulün aynı 1 kWh'yi kullanması 10 saat sürer — watt × saatin, tek başına wattın değil, maliyeti belirlemesinin nedeni budur."}}]}</script>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -29,7 +29,7 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/tr/"
     },
     {
       "@type": "ListItem",
@@ -130,7 +130,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <div class="brand">Loona <span>İnşaat Hesaplayıcıları</span></div>
 <nav>
 <a href="../">Ana Sayfa</a>
-<a href="https://loonaautomation.github.io/">Loona Automation</a>
+<a href="https://loonaautomation.com/tr/">Loona Automation</a>
 <a href="../about.html">Hakkında</a>
 <a href="../contact.html">İletişim</a>
 </nav>
@@ -154,7 +154,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <strong>Günlük enerji (kWh)</strong> = Watt ÷ 1,000 × Günlük saat<br>
 <strong>Aylık enerji</strong> = Günlük kWh × Aylık gün &nbsp;·&nbsp; <strong>Yıllık enerji</strong> = Aylık kWh × 12<br>
 <strong>Maliyet</strong> = kWh × kWh başına fiyat</p>
-<p>Bir kilovat-saat, bir kilovatın bir saat çalışmasıdır — faturanızın sayıldığı birimdir. Bu, herhangi bir ülke ve para birimi için genel bir cihaz çalışma maliyeti aracıdır. Orada uygulanan kademe tarifeleri, vergiler ve ek ücretler dahil, Pakistan'da eksiksiz bir ev faturası için özel olanı kullanın <a href="https://loonaautomation.github.io/loona-calculators/electricity-bill-calculator/">Loona Calculators üzerinde Pakistan Elektrik Faturası Hesaplayıcısı</a> bunun yerine — farklı bir iş için farklı bir araç.</p>
+<p>Bir kilovat-saat, bir kilovatın bir saat çalışmasıdır — faturanızın sayıldığı birimdir. Bu, herhangi bir ülke ve para birimi için genel bir cihaz çalışma maliyeti aracıdır. Orada uygulanan kademe tarifeleri, vergiler ve ek ücretler dahil, Pakistan'da eksiksiz bir ev faturası için özel olanı kullanın <a href="https://calculators.loonaautomation.com/tr/electricity-bill-calculator/">Loona Calculators üzerinde Pakistan Elektrik Faturası Hesaplayıcısı</a> bunun yerine — farklı bir iş için farklı bir araç.</p>
 <h3>Çözülmüş örnek</h3>
 <div class="exbox">Isıtıcı: 1,500 W, günde 4 sa, ayda 30 gün, kWh başına fiyat 0.30. Günlük enerji = 1,500 ÷ 1,000 × 4 = <strong>6 kWh</strong>. Aylık = 6 × 30 = <strong>180 kWh</strong>. Aylık maliyet = 180 × 0.30 = <strong>54.00</strong>; günlük = 6 × 0.30 = 1.80; yıllık = 180 × 12 = 2,160 kWh, maliyeti 648.00.</div>
 
@@ -179,17 +179,17 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <li><a href="../roof-pitch-calculator/">Çatı Eğimi Hesaplayıcısı</a></li>
 <li><a href="../stairs-calculator/">Merdiven Hesaplayıcısı</a></li></ul></div>
 <div><h4>Diğer Loona Araçları</h4><ul>
-<li><a href="https://loonaautomation.github.io/loona-calculators/">Loona Calculators</a></li>
-<li><a href="https://loonaautomation.github.io/loona-qr-codes/">Loona QR Codes</a></li>
-<li><a href="https://loonaautomation.github.io/loona-image-compressor/">Loona Image Compressor</a></li>
-<li><a href="https://loonaautomation.github.io/">Tüm Loona Araçları</a></li></ul></div>
+<li><a href="https://calculators.loonaautomation.com/tr/">Loona Calculators</a></li>
+<li><a href="https://qr.loonaautomation.com/">Loona QR Codes</a></li>
+<li><a href="https://image.loonaautomation.com/">Loona Image Compressor</a></li><li><a href="https://design.loonaautomation.com/tr/">Loona Design Studio</a></li>
+<li><a href="https://loonaautomation.com/tr/">Tüm Loona Araçları</a></li></ul></div>
 <div><h4>Loona Construction Calculators</h4><ul>
 <li><a href="../about.html">Hakkında</a></li>
 <li><a href="../contact.html">İletişim</a></li>
 <li><a href="../privacy-policy.html">Gizlilik Politikası</a></li>
 <li><a href="../terms.html">Kullanım Şartları</a></li></ul></div>
 </div>
-<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; <a href="https://loonaautomation.github.io/">Loona Automation</a> projesi. Metrik ve emperyal birimlerde ücretsiz inşaat hesaplayıcıları, kayıt yok.
+<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; <a href="https://loonaautomation.com/tr/">Loona Automation</a> projesi. Metrik ve emperyal birimlerde ücretsiz inşaat hesaplayıcıları, kayıt yok.
 İletişim: <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
 </div></footer>
 <script>
