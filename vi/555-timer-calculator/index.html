@@ -19,7 +19,7 @@
 <meta name="twitter:title" content="Máy tính mạch hẹn giờ 555 — Tần số Astable & chu kỳ làm việc, độ rộng xung Monostable | Loona Construction Calculators">
 <meta name="twitter:description" content="Máy tính mạch hẹn giờ 555 miễn phí: chế độ astable cho tần số, chu kỳ làm việc và thời gian CAO/THẤP từ R1, R2 và C; chế độ monostable cho độ rộng xung từ R và C — các công thức tiêu chuẩn 1.44 và 1.1.">
 <meta name="twitter:image" content="https://construction.loonaautomation.com/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona Máy tính mạch hẹn giờ 555","url":"https://construction.loonaautomation.com/vi/555-timer-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona Máy tính mạch hẹn giờ 555","url":"https://construction.loonaautomation.com/vi/555-timer-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/vi/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Tại sao mạch astable tiêu chuẩn không thể xuống dưới 50% chu kỳ?","acceptedAnswer":{"@type":"Answer","text":"Tụ định thời nạp qua R1 + R2 nhưng xả chỉ qua R2, nên thời gian CAO luôn dài hơn trong hai thời gian. Các cách sửa cổ điển: một diode qua R2 để dòng nạp vòng qua nó, lấy đầu ra từ một điểm khác, hoặc nối tiếp 555 với một bộ nghịch đảo nếu bạn đơn giản cần cực tính ngược."}},{"@type":"Question","name":"Các dải điện trở và tụ điện nào hoạt động tốt?","acceptedAnswer":{"@type":"Answer","text":"Giữ R1 và R2 khoảng giữa 1 kΩ và 1 MΩ, và tụ khoảng giữa 100 pF (0.0001 µF) và vài trăm µF. Tụ hóa rất lớn rò đủ để phá hỏng định thời dài; tụ rất nhỏ bị điện dung ký sinh trên mạch lấn át."}},{"@type":"Question","name":"Điện áp nguồn có thay đổi tần số không?","acceptedAnswer":{"@type":"Answer","text":"Hầu như không — 555 so sánh điện áp tụ điện với ⅓ và ⅔ của bất kỳ nguồn nào cấp cho nó, nên các phân số triệt tiêu nhau. Dung sai nhiệt độ và linh kiện (tụ hóa thường ±20%) quan trọng hơn nhiều trong thực tế."}},{"@type":"Question","name":"Các công thức này chính xác đến đâu?","acceptedAnswer":{"@type":"Answer","text":"Chúng là các công thức datasheet (dùng 1.44 / 0.693 / 1.1) và chính xác như linh kiện của bạn: một điện trở 1% với tụ màng 10% cho kết quả vài phần trăm; một tụ hóa ±20% cho kết quả ±20%. Với định thời chính xác, hãy đo và tinh chỉnh, hoặc dùng bộ định thời thạch anh."}},{"@type":"Question","name":"Sự khác biệt giữa phiên bản 555 lưỡng cực và CMOS là gì?","acceptedAnswer":{"@type":"Answer","text":"Các phiên bản CMOS (TLC555, LMC555, ICM7555) chạy ở công suất thấp hơn và tần số cao hơn và có hành vi đầu ra nhẹ nhàng hơn, nhưng công thức định thời giống hệt. NE555 lưỡng cực có thể cấp/hút khoảng 200 mA ở đầu ra; các loại CMOS chịu ít hơn — hãy kiểm tra bảng dữ liệu của loại của bạn."}},{"@type":"Question","name":"555 lái trực tiếp rơ-le hoặc động cơ được không?","acceptedAnswer":{"@type":"Answer","text":"Đầu ra 555 lưỡng cực chịu được tới khoảng 200 mA, đủ cho cuộn rơ-le nhỏ (với một diode dập mắc song song). Động cơ và tải lớn hơn cần một tầng transistor hoặc MOSFET — 555 lo phần định thời, transistor lo phần sức mạnh."}}]}</script>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -29,7 +29,7 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/vi/"
     },
     {
       "@type": "ListItem",
@@ -130,7 +130,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <div class="brand">Loona <span>Máy tính xây dựng</span></div>
 <nav>
 <a href="../">Trang chủ</a>
-<a href="https://loonaautomation.github.io/">Loona Automation</a>
+<a href="https://loonaautomation.com/vi/">Loona Automation</a>
 <a href="../about.html">Giới thiệu</a>
 <a href="../contact.html">Liên hệ</a>
 </nav>
@@ -178,17 +178,17 @@ t<sub>HIGH</sub> = 0.693 × (R1 + R2) × C &nbsp;·&nbsp; t<sub>LOW</sub> = 0.69
 <li><a href="../roof-pitch-calculator/">Máy tính độ dốc mái</a></li>
 <li><a href="../stairs-calculator/">Máy tính cầu thang</a></li></ul></div>
 <div><h4>Thêm công cụ Loona</h4><ul>
-<li><a href="https://loonaautomation.github.io/loona-calculators/">Loona Calculators</a></li>
-<li><a href="https://loonaautomation.github.io/loona-qr-codes/">Loona QR Codes</a></li>
-<li><a href="https://loonaautomation.github.io/loona-image-compressor/">Loona Image Compressor</a></li>
-<li><a href="https://loonaautomation.github.io/">Tất cả Công cụ Loona</a></li></ul></div>
+<li><a href="https://calculators.loonaautomation.com/vi/">Loona Calculators</a></li>
+<li><a href="https://qr.loonaautomation.com/">Loona QR Codes</a></li>
+<li><a href="https://image.loonaautomation.com/">Loona Image Compressor</a></li><li><a href="https://design.loonaautomation.com/vi/">Loona Design Studio</a></li>
+<li><a href="https://loonaautomation.com/vi/">Tất cả Công cụ Loona</a></li></ul></div>
 <div><h4>Loona Construction Calculators</h4><ul>
 <li><a href="../about.html">Giới thiệu</a></li>
 <li><a href="../contact.html">Liên hệ</a></li>
 <li><a href="../privacy-policy.html">Chính sách quyền riêng tư</a></li>
 <li><a href="../terms.html">Điều khoản sử dụng</a></li></ul></div>
 </div>
-<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; a <a href="https://loonaautomation.github.io/">Loona Automation</a> dự án. Máy tính xây dựng miễn phí theo hệ mét và imperial, không cần đăng ký.
+<div class="bar">&copy; 2026 Loona Construction Calculators &mdash; a <a href="https://loonaautomation.com/vi/">Loona Automation</a> dự án. Máy tính xây dựng miễn phí theo hệ mét và imperial, không cần đăng ký.
 Liên hệ: <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
 </div></footer>
 <script>
