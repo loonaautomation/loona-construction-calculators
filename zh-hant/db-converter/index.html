@@ -19,7 +19,7 @@
 <meta name="twitter:title" content="dB 換算器 — 功率和電壓比換算分貝、dBm 換算 mW 和瓦特 | Loona 建築計算器">
 <meta name="twitter:description" content="免費分貝換算器：功率比和電壓比按您自己的參考換算為 dB，dBm 換算為毫瓦和瓦特，功率反向換算為 dBm 和 dBW — 附公式和計算示例。">
 <meta name="twitter:image" content="https://construction.loonaautomation.com/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona dB 換算器","url":"https://construction.loonaautomation.com/zh-hant/db-converter/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona dB 換算器","url":"https://construction.loonaautomation.com/zh-hant/db-converter/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/zh-hant/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"為什麼有兩個公式 — 10 log 和 20 log？","acceptedAnswer":{"@type":"Answer","text":"分貝以功率定義。功率比用 10 × log。由於功率與電壓的平方成正比（在同一阻抗下），平方在對數中變成兩倍係數 — 因此電壓和電流比用 20 × log。混淆兩者是最常見的 dB 錯誤。"}},{"@type":"Question","name":"什麼是 dBm，它與普通的 dB 有什麼區別？","acceptedAnswer":{"@type":"Answer","text":"普通 dB 是比值 — 它需要一個參照物件。dBm 把參考固定為 1 毫瓦，因此表示絕對功率：發射機在 +30 dBm 時輸出 1 W；接收訊號在 −90 dBm 時是十億分之一毫瓦。dBW 以 1 W 為同樣的參照。"}},{"@type":"Question","name":"負的 dB 或 dBm 值是什麼意思？","acceptedAnswer":{"@type":"Answer","text":"以 dB 表示的負比值意味著該值小於其參考值（一半功率 = −3.01 dB）。負 dBm 表示功率低於 1 mW — 對接收到的無線電訊號來說正常且預期如此，它們通常為 −70 到 −110 dBm。"}},{"@type":"Question","name":"放大器以 dB 表示的增益如何疊加？","acceptedAnswer":{"@type":"Answer","text":"它們相加 — 這正是對數的意義。+20 dB 的前置放大器接 +26 dB 的功率放大器，總計 +46 dB；損失 3 dB 的電纜減去 3。用 dB 工作把一連串乘法變成簡單的加減法。"}},{"@type":"Question","name":"電壓比規則總是成立嗎？","acceptedAnswer":{"@type":"Answer","text":"僅當兩個電壓都是在同一阻抗上測量時 — 在大多數音訊和射頻鏈路內部如此。把 50 Ω 點的電壓與 600 Ω 點的電壓僅用 20 log 比較會誤述功率比；阻抗不同時應透過功率換算。"}},{"@type":"Question","name":"dB 與常見的聲級數值有什麼關係？","acceptedAnswer":{"@type":"Answer","text":"聲壓級使用以 20 µPa（聽閾）為參考的 dB SPL，因為它是壓力比，所以使用電壓式的 20 log。本換算器處理電比值和 dBm；SPL 是同樣的數學，只是固定參考不同。"}}]}</script>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -29,7 +29,7 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/zh-hant/"
     },
     {
       "@type": "ListItem",
@@ -130,7 +130,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <div class="brand">Loona <span>建築計算器</span></div>
 <nav>
 <a href="../">首頁</a>
-<a href="https://loonaautomation.github.io/">Loona Automation</a>
+<a href="https://loonaautomation.com/zh-hant/">Loona Automation</a>
 <a href="../about.html">關於</a>
 <a href="../contact.html">聯絡我們</a>
 </nav>
@@ -179,17 +179,17 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <li><a href="../roof-pitch-calculator/">屋頂坡度計算器</a></li>
 <li><a href="../stairs-calculator/">樓梯計算器</a></li></ul></div>
 <div><h4>更多 Loona 工具</h4><ul>
-<li><a href="https://loonaautomation.github.io/loona-calculators/">Loona 計算器</a></li>
-<li><a href="https://loonaautomation.github.io/loona-qr-codes/">Loona 二維碼</a></li>
-<li><a href="https://loonaautomation.github.io/loona-image-compressor/">Loona 圖片壓縮</a></li>
-<li><a href="https://loonaautomation.github.io/">全部 Loona 工具</a></li></ul></div>
+<li><a href="https://calculators.loonaautomation.com/zh-hant/">Loona 計算器</a></li>
+<li><a href="https://qr.loonaautomation.com/">Loona 二維碼</a></li>
+<li><a href="https://image.loonaautomation.com/">Loona 圖片壓縮</a></li><li><a href="https://design.loonaautomation.com/zh-hant/">Loona Design Studio</a></li>
+<li><a href="https://loonaautomation.com/zh-hant/">全部 Loona 工具</a></li></ul></div>
 <div><h4>Loona 建築計算器</h4><ul>
 <li><a href="../about.html">關於</a></li>
 <li><a href="../contact.html">聯絡我們</a></li>
 <li><a href="../privacy-policy.html">隱私政策</a></li>
 <li><a href="../terms.html">使用條款</a></li></ul></div>
 </div>
-<div class="bar">&copy; 2026 Loona 建築計算器 &mdash; 一個 <a href="https://loonaautomation.github.io/">Loona Automation</a> 專案。免費建築計算器，公制和英制單位，無需註冊。
+<div class="bar">&copy; 2026 Loona 建築計算器 &mdash; 一個 <a href="https://loonaautomation.com/zh-hant/">Loona Automation</a> 專案。免費建築計算器，公制和英制單位，無需註冊。
 聯絡方式： <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
 </div></footer>
 <script>

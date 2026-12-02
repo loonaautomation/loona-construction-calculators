@@ -19,7 +19,7 @@
 <meta name="twitter:title" content="電池續航計算器 — 電池能驅動負載多久？（Ah、Wh、小時）| Loona 建築計算器">
 <meta name="twitter:description" content="免費電池續航計算器：電池伏特和安時、負載瓦特、放電深度和逆變器效率給出可用瓦時和以小時計的續航 — 用於太陽能、UPS 和離網規劃。">
 <meta name="twitter:image" content="https://construction.loonaautomation.com/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona 電池續航計算器","url":"https://construction.loonaautomation.com/zh-hant/battery-runtime-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona 電池續航計算器","url":"https://construction.loonaautomation.com/zh-hant/battery-runtime-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/zh-hant/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"為什麼不能直接用 Ah 除以負載安培數？","acceptedAnswer":{"@type":"Answer","text":"因為負載通常在交流側以瓦特計，而兩個現實因素介入：您應限制的放電深度，以及逆變器的損耗。在鉛酸系統上忽略兩者會把續航高估 40% 或更多。"}},{"@type":"Question","name":"應該使用多大的放電深度？","acceptedAnswer":{"@type":"Answer","text":"鉛酸（包括 AGM 和凝膠）：為合理使用壽命取 50%。LiFePO4 磷酸鐵鋰：通常使用 80–90%。核查電池製造商的資料表 — 迴圈壽命是在標明 DoD 下給出的，更深的迴圈會急劇縮短壽命。"}},{"@type":"Question","name":"如何組合多塊電池？","acceptedAnswer":{"@type":"Answer","text":"串聯時電壓相加，Ah 不變（兩個 12 V 100 Ah 串聯 = 24 V 100 Ah）。並聯時 Ah 相加，電壓不變（兩個並聯 = 12 V 200 Ah）。兩種方式總瓦時相同 — 輸入電池組的合併伏特和 Ah。"}},{"@type":"Question","name":"為什麼實際續航時間更短？","acceptedAnswer":{"@type":"Answer","text":"常見原因：電池的 Ah 額定值是在緩慢的 20 小時放電下測得的 — 放電更快，鉛酸電池輸出更少（Peukert 效應）；冷電池容量更小；舊電池衰減；逆變器待機消耗增加負載。把結果當作最好情況。"}},{"@type":"Question","name":"可以讓負載直接用直流、省去逆變器損耗嗎？","acceptedAnswer":{"@type":"Answer","text":"如果負載接受電池電壓（燈具、許多 12 V 電器），把效率設為 100% — 實際上計入線路損耗應設 95–98% — 續航會相應增加。切勿把僅交流電器直接接到電池上。"}},{"@type":"Question","name":"這與太陽能板計算器如何配合？","acceptedAnswer":{"@type":"Answer","text":"用太陽能板計算器確定陣列規模，以替代您每天使用的能量，並用本工具核查電池組能覆蓋您需要的小時數 — 這是離網設計的兩個部分。"}}]}</script>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -29,7 +29,7 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/zh-hant/"
     },
     {
       "@type": "ListItem",
@@ -130,7 +130,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <div class="brand">Loona <span>建築計算器</span></div>
 <nav>
 <a href="../">首頁</a>
-<a href="https://loonaautomation.github.io/">Loona Automation</a>
+<a href="https://loonaautomation.com/zh-hant/">Loona Automation</a>
 <a href="../about.html">關於</a>
 <a href="../contact.html">聯絡我們</a>
 </nav>
@@ -179,17 +179,17 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <li><a href="../roof-pitch-calculator/">屋頂坡度計算器</a></li>
 <li><a href="../stairs-calculator/">樓梯計算器</a></li></ul></div>
 <div><h4>更多 Loona 工具</h4><ul>
-<li><a href="https://loonaautomation.github.io/loona-calculators/">Loona 計算器</a></li>
-<li><a href="https://loonaautomation.github.io/loona-qr-codes/">Loona 二維碼</a></li>
-<li><a href="https://loonaautomation.github.io/loona-image-compressor/">Loona 圖片壓縮</a></li>
-<li><a href="https://loonaautomation.github.io/">全部 Loona 工具</a></li></ul></div>
+<li><a href="https://calculators.loonaautomation.com/zh-hant/">Loona 計算器</a></li>
+<li><a href="https://qr.loonaautomation.com/">Loona 二維碼</a></li>
+<li><a href="https://image.loonaautomation.com/">Loona 圖片壓縮</a></li><li><a href="https://design.loonaautomation.com/zh-hant/">Loona Design Studio</a></li>
+<li><a href="https://loonaautomation.com/zh-hant/">全部 Loona 工具</a></li></ul></div>
 <div><h4>Loona 建築計算器</h4><ul>
 <li><a href="../about.html">關於</a></li>
 <li><a href="../contact.html">聯絡我們</a></li>
 <li><a href="../privacy-policy.html">隱私政策</a></li>
 <li><a href="../terms.html">使用條款</a></li></ul></div>
 </div>
-<div class="bar">&copy; 2026 Loona 建築計算器 &mdash; 一個 <a href="https://loonaautomation.github.io/">Loona Automation</a> 專案。免費建築計算器，公制和英制單位，無需註冊。
+<div class="bar">&copy; 2026 Loona 建築計算器 &mdash; 一個 <a href="https://loonaautomation.com/zh-hant/">Loona Automation</a> 專案。免費建築計算器，公制和英制單位，無需註冊。
 聯絡方式： <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
 </div></footer>
 <script>

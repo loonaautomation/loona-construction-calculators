@@ -19,7 +19,7 @@
 <meta name="twitter:title" content="電費計算器 — 一臺電器每天、每月、每年的費用 | Loona 建築計算器">
 <meta name="twitter:description" content="免費電費計算器：電器瓦特（或安培 × 伏特）、每日小時數、每月天數和每 kWh 價格給出用電 kWh 以及每天、每月、每年的費用 — 任何貨幣。">
 <meta name="twitter:image" content="https://construction.loonaautomation.com/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona 電費計算器","url":"https://construction.loonaautomation.com/zh-hant/electricity-cost-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona 電費計算器","url":"https://construction.loonaautomation.com/zh-hant/electricity-cost-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/zh-hant/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"在哪裡檢視每 kWh 的價格？","acceptedAnswer":{"@type":"Answer","text":"在您的電費賬單上：要麼有標明的每單位費率，要麼把總電費除以用電 kWh。如果想得到純粹的執行成本，只計入按單位收取的電費；基本費和稅費無論該電器是否執行都會產生。"}},{"@type":"Question","name":"標籤上標的是安培而不是瓦特 — 怎麼辦？","acceptedAnswer":{"@type":"Answer","text":"填入安培數和供電電壓（歐洲大部分地區和巴基斯坦 230 V，北美 120 V），讓計算器相乘：W = A × V。如果安培和伏特都填寫，它們將覆蓋瓦特輸入框。"}},{"@type":"Question","name":"為什麼冰箱或空調的實際電費比估算低？","acceptedAnswer":{"@type":"Answer","text":"這些電器會迴圈工作：壓縮機或恆溫器把負載開開關關，因此平均用電量通常是額定值的 30–70%。相比之下，取暖器、水壺、泵和燈具在開啟時用電接近額定瓦特，因此對它們來說估算很接近。"}},{"@type":"Question","name":"如何為整棟房子或車間估價？","acceptedAnswer":{"@type":"Answer","text":"逐個計算大負載的成本 — 供暖、製冷、熱水、泵和照明通常佔賬單的 80–90% — 然後把結果相加。小的常開負載（路由器、待機電視）單個便宜，但一年執行 8,760 小時，所以也要檢查它們。"}},{"@type":"Question","name":"這適用於任何國家和貨幣嗎？","acceptedAnswer":{"@type":"Answer","text":"是的。數學在任何地方都相同，結果以您每 kWh 價格的貨幣表示 — 美元、英鎊、歐元、盧比。（對於巴基斯坦完整的分段制家庭賬單，使用公式部分連結的 Loona 計算器電費工具。）"}},{"@type":"Question","name":"用通俗的話說，kWh 是什麼？","acceptedAnswer":{"@type":"Answer","text":"一臺 1,000 W 的電器執行 1 小時用 1 kWh。一個 100 W 的燈泡需要 10 小時才用同樣的 1 kWh — 這就是為什麼瓦特 × 小時而不是瓦特本身決定費用。"}}]}</script>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -29,7 +29,7 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/zh-hant/"
     },
     {
       "@type": "ListItem",
@@ -130,7 +130,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <div class="brand">Loona <span>建築計算器</span></div>
 <nav>
 <a href="../">首頁</a>
-<a href="https://loonaautomation.github.io/">Loona Automation</a>
+<a href="https://loonaautomation.com/zh-hant/">Loona Automation</a>
 <a href="../about.html">關於</a>
 <a href="../contact.html">聯絡我們</a>
 </nav>
@@ -154,7 +154,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <strong>每日用電量（kWh）</strong> = 瓦特 ÷ 1,000 × 每日小時數<br>
 <strong>每月用電量</strong> = 每日 kWh × 每月天數 &nbsp;·&nbsp; <strong>每年用電量</strong> = 每月 kWh × 12<br>
 <strong>成本</strong> = kWh × 每 kWh 價格</p>
-<p>一千瓦時是一千瓦執行一小時 — 它是您的賬單計費單位。這是一個適用於任何國家和貨幣的通用電器執行成本工具。對於巴基斯坦的完整家庭賬單，包括那裡適用的分段費率、稅費和附加費，請使用專門的 <a href="https://loonaautomation.github.io/loona-calculators/electricity-bill-calculator/">Loona 計算器上的巴基斯坦電費計算器</a> 改用其他工具 — 不同的工作用不同的工具。</p>
+<p>一千瓦時是一千瓦執行一小時 — 它是您的賬單計費單位。這是一個適用於任何國家和貨幣的通用電器執行成本工具。對於巴基斯坦的完整家庭賬單，包括那裡適用的分段費率、稅費和附加費，請使用專門的 <a href="https://calculators.loonaautomation.com/zh-hant/electricity-bill-calculator/">Loona 計算器上的巴基斯坦電費計算器</a> 改用其他工具 — 不同的工作用不同的工具。</p>
 <h3>計算示例</h3>
 <div class="exbox">取暖器：1,500 W，每天 4 小時，每月 30 天，每 kWh 0.30。每日用電 = 1,500 ÷ 1,000 × 4 = <strong>6 kWh</strong>. 每月 = 6 × 30 = <strong>180 kWh</strong>. 每月費用 = 180 × 0.30 = <strong>54.00</strong>；每天 = 6 × 0.30 = 1.80；每年 = 180 × 12 = 2,160 kWh，費用 648.00。</div>
 
@@ -179,17 +179,17 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <li><a href="../roof-pitch-calculator/">屋頂坡度計算器</a></li>
 <li><a href="../stairs-calculator/">樓梯計算器</a></li></ul></div>
 <div><h4>更多 Loona 工具</h4><ul>
-<li><a href="https://loonaautomation.github.io/loona-calculators/">Loona 計算器</a></li>
-<li><a href="https://loonaautomation.github.io/loona-qr-codes/">Loona 二維碼</a></li>
-<li><a href="https://loonaautomation.github.io/loona-image-compressor/">Loona 圖片壓縮</a></li>
-<li><a href="https://loonaautomation.github.io/">全部 Loona 工具</a></li></ul></div>
+<li><a href="https://calculators.loonaautomation.com/zh-hant/">Loona 計算器</a></li>
+<li><a href="https://qr.loonaautomation.com/">Loona 二維碼</a></li>
+<li><a href="https://image.loonaautomation.com/">Loona 圖片壓縮</a></li><li><a href="https://design.loonaautomation.com/zh-hant/">Loona Design Studio</a></li>
+<li><a href="https://loonaautomation.com/zh-hant/">全部 Loona 工具</a></li></ul></div>
 <div><h4>Loona 建築計算器</h4><ul>
 <li><a href="../about.html">關於</a></li>
 <li><a href="../contact.html">聯絡我們</a></li>
 <li><a href="../privacy-policy.html">隱私政策</a></li>
 <li><a href="../terms.html">使用條款</a></li></ul></div>
 </div>
-<div class="bar">&copy; 2026 Loona 建築計算器 &mdash; 一個 <a href="https://loonaautomation.github.io/">Loona Automation</a> 專案。免費建築計算器，公制和英制單位，無需註冊。
+<div class="bar">&copy; 2026 Loona 建築計算器 &mdash; 一個 <a href="https://loonaautomation.com/zh-hant/">Loona Automation</a> 專案。免費建築計算器，公制和英制單位，無需註冊。
 聯絡方式： <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
 </div></footer>
 <script>

@@ -19,7 +19,7 @@
 <meta name="twitter:title" content="555 定時器計算器 — 無穩態頻率與佔空比、單穩態脈衝寬度 | Loona 建築計算器">
 <meta name="twitter:description" content="免費 555 定時器計算器：無穩態模式根據 R1、R2 和 C 給出頻率、佔空比和高/低電平時間；單穩態模式根據 R 和 C 給出脈衝寬度 — 標準 1.44 和 1.1 公式。">
 <meta name="twitter:image" content="https://construction.loonaautomation.com/og-image.jpg">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona 555 定時器計算器","url":"https://construction.loonaautomation.com/zh-hant/555-timer-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.github.io/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Loona 555 定時器計算器","url":"https://construction.loonaautomation.com/zh-hant/555-timer-calculator/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"Loona Automation","url":"https://loonaautomation.com/zh-hant/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"為什麼標準無穩態電路的佔空比不能低於 50%？","acceptedAnswer":{"@type":"Answer","text":"定時電容透過 R1 + R2 充電，但只透過 R2 放電，因此高電平時間始終更長。經典解決方法：在 R2 兩端並聯二極體使充電繞過它、從不同點取輸出，或在 555 後接一個反相器（如果您只是需要相反的極性）。"}},{"@type":"Question","name":"什麼電阻和電容範圍效果好？","acceptedAnswer":{"@type":"Answer","text":"R1 和 R2 大致保持在 1 kΩ 到 1 MΩ 之間，電容在約 100 pF（0.0001 µF）到幾百 µF 之間。非常大的電解電容洩漏足以毀掉長定時；非常小的電容會被電路板上的雜散電容淹沒。"}},{"@type":"Question","name":"供電電壓會改變頻率嗎？","acceptedAnswer":{"@type":"Answer","text":"幾乎沒有影響 — 555 將電容器電壓與所給電源的 ⅓ 和 ⅔ 比較，因此這些分數相消。實際上溫度和元件容差（電解電容常為 ±20%）重要得多。"}},{"@type":"Question","name":"這些公式有多準確？","acceptedAnswer":{"@type":"Answer","text":"它們是資料表公式（使用 1.44 / 0.693 / 1.1），精度與您的元件一樣：1% 電阻配 10% 薄膜電容給出幾個百分點的結果；±20% 的電解電容給出 ±20% 的結果。對於精確定時，請測量調整，或使用晶體定時器。"}},{"@type":"Question","name":"雙極型 555 和 CMOS 版本有什麼區別？","acceptedAnswer":{"@type":"Answer","text":"CMOS 版本（TLC555、LMC555、ICM7555）以更低的功耗和更高的頻率執行，輸出行為更平緩，但定時公式相同。雙極型 NE555 在輸出端可提供/吸收約 200 mA；CMOS 型號較少 — 檢視您型號的資料表。"}},{"@type":"Question","name":"555 能直接驅動繼電器或電機嗎？","acceptedAnswer":{"@type":"Answer","text":"雙極型 555 輸出可處理約 200 mA，足以驅動小型繼電器線圈（需並聯續流二極體）。電機和更大的負載需要電晶體或 MOSFET 級 — 555 提供定時，電晶體提供動力。"}}]}</script>
 <script type="application/ld+json">{
   "@context": "https://schema.org",
@@ -29,7 +29,7 @@
       "@type": "ListItem",
       "position": 1,
       "name": "Loona Automation",
-      "item": "https://loonaautomation.github.io/"
+      "item": "https://loonaautomation.com/zh-hant/"
     },
     {
       "@type": "ListItem",
@@ -130,7 +130,7 @@ footer .bar{border-top:1px solid rgba(255,255,255,.15);padding-top:12px;font-siz
 <div class="brand">Loona <span>建築計算器</span></div>
 <nav>
 <a href="../">首頁</a>
-<a href="https://loonaautomation.github.io/">Loona Automation</a>
+<a href="https://loonaautomation.com/zh-hant/">Loona Automation</a>
 <a href="../about.html">關於</a>
 <a href="../contact.html">聯絡我們</a>
 </nav>
@@ -178,17 +178,17 @@ t<sub>HIGH</sub> = 0.693 × (R1 + R2) × C &nbsp;·&nbsp; t<sub>LOW</sub> = 0.69
 <li><a href="../roof-pitch-calculator/">屋頂坡度計算器</a></li>
 <li><a href="../stairs-calculator/">樓梯計算器</a></li></ul></div>
 <div><h4>更多 Loona 工具</h4><ul>
-<li><a href="https://loonaautomation.github.io/loona-calculators/">Loona 計算器</a></li>
-<li><a href="https://loonaautomation.github.io/loona-qr-codes/">Loona 二維碼</a></li>
-<li><a href="https://loonaautomation.github.io/loona-image-compressor/">Loona 圖片壓縮</a></li>
-<li><a href="https://loonaautomation.github.io/">全部 Loona 工具</a></li></ul></div>
+<li><a href="https://calculators.loonaautomation.com/zh-hant/">Loona 計算器</a></li>
+<li><a href="https://qr.loonaautomation.com/">Loona 二維碼</a></li>
+<li><a href="https://image.loonaautomation.com/">Loona 圖片壓縮</a></li><li><a href="https://design.loonaautomation.com/zh-hant/">Loona Design Studio</a></li>
+<li><a href="https://loonaautomation.com/zh-hant/">全部 Loona 工具</a></li></ul></div>
 <div><h4>Loona 建築計算器</h4><ul>
 <li><a href="../about.html">關於</a></li>
 <li><a href="../contact.html">聯絡我們</a></li>
 <li><a href="../privacy-policy.html">隱私政策</a></li>
 <li><a href="../terms.html">使用條款</a></li></ul></div>
 </div>
-<div class="bar">&copy; 2026 Loona 建築計算器 &mdash; 一個 <a href="https://loonaautomation.github.io/">Loona Automation</a> 專案。免費建築計算器，公制和英制單位，無需註冊。
+<div class="bar">&copy; 2026 Loona 建築計算器 &mdash; 一個 <a href="https://loonaautomation.com/zh-hant/">Loona Automation</a> 專案。免費建築計算器，公制和英制單位，無需註冊。
 聯絡方式： <a href="mailto:loonaautomation@gmail.com">loonaautomation@gmail.com</a></div>
 </div></footer>
 <script>
